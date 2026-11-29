@@ -222420,6 +222420,65 @@
             "insecure": false
           }
         }
+      },
+      {
+        "key": "142.171.48.179:28167:c495c82b-dca0-42df-a91b-a53db34185b8:/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-62",
+          "server": "142.171.48.179",
+          "server_port": 28167,
+          "uuid": "c495c82b-dca0-42df-a91b-a53db34185b8",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/",
+            "headers": {
+              "Host": "gw.alicdn.com"
+            }
+          }
+        }
+      },
+      {
+        "key": "142.171.48.179:28167:fc79f3e9-1d39-4c55-b67b-d6234d5395e9:/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-63",
+          "server": "142.171.48.179",
+          "server_port": 28167,
+          "uuid": "fc79f3e9-1d39-4c55-b67b-d6234d5395e9",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/",
+            "headers": {
+              "Host": "gw.alicdn.com"
+            }
+          }
+        }
+      },
+      {
+        "key": "sg-vm.5577472.xyz:443:367d1b1c-65b0-4b6c-a969-6eabc66e5824:/vmess-argo",
+        "node": {
+          "type": "vmess",
+          "tag": "node-264",
+          "server": "sg-vm.5577472.xyz",
+          "server_port": 443,
+          "uuid": "367d1b1c-65b0-4b6c-a969-6eabc66e5824",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/vmess-argo",
+            "headers": {
+              "Host": "sg-vm.5577472.xyz"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "sg-vm.5577472.xyz",
+            "insecure": false
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -226665,5 +226724,5 @@
       }
     ]
   },
-  "updated": "2026-11-29T07:18:45Z"
+  "updated": "2026-11-29T14:26:53Z"
 }
