@@ -144085,6 +144085,80 @@
             "service_name": ""
           }
         }
+      },
+      {
+        "key": "13.143.239.223:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-24",
+          "server": "13.143.239.223",
+          "server_port": 443,
+          "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+          "tls": {
+            "enabled": true,
+            "server_name": "15b171g.nl7.h1clayd.click",
+            "reality": {
+              "enabled": true,
+              "public_key": "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE",
+              "short_id": "50a749f0eccb628c"
+            },
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "5b79e8a94241"
+          }
+        }
+      },
+      {
+        "key": "194.156.117.6:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-78",
+          "server": "194.156.117.6",
+          "server_port": 443,
+          "uuid": "5c22376c-beb2-441d-a5b6-cc91e996af49",
+          "tls": {
+            "enabled": true,
+            "server_name": "v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com"
+          }
+        }
+      },
+      {
+        "key": "188.225.74.36:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-76",
+          "server": "188.225.74.36",
+          "server_port": 443,
+          "uuid": "59053de5-a704-4cd5-b595-4298745f1fe4",
+          "tls": {
+            "enabled": true,
+            "server_name": "kk-22542220.testkknegr.online",
+            "alpn": [
+              "h2"
+            ],
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "vlgrpc"
+          }
+        }
       }
     ],
     "trojan_ws": [
@@ -229936,5 +230010,5 @@
       }
     ]
   },
-  "updated": "2026-11-29T22:20:58Z"
+  "updated": "2026-11-29T22:22:26Z"
 }
