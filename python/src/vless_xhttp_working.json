@@ -1,11 +1,218 @@
 {
   "_asn_key": "a5fc5701fb167280",
-  "last_tested": "2026-11-29T14:37:46Z",
+  "last_tested": "2026-11-29T22:20:57Z",
   "nodes": [
     {
       "type": "vless",
       "tag": "node-1",
-      "server": "172.64.155.209",
+      "server": "104.18.32.47",
+      "server_port": 8443,
+      "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30",
+      "transport": {
+        "type": "xhttp",
+        "path": "/"
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "sinavm2.soft10.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "_last_ok_ts": 1795990630.629215,
+      "_country": null
+    },
+    {
+      "type": "vless",
+      "tag": "node-2",
+      "server": "104.18.32.47",
+      "server_port": 8443,
+      "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30",
+      "transport": {
+        "type": "xhttp",
+        "path": "/"
+      },
+      "_dedup_key": "104.18.32.47:8443:55b3fd10-3658-40a2-8951-ec90932d1d30",
+      "tls": {
+        "enabled": true,
+        "server_name": "sinavm2.soft10.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "_sub_ids": [
+        "100",
+        "102",
+        "110",
+        "13",
+        "201",
+        "23",
+        "26",
+        "29",
+        "3"
+      ],
+      "_last_ok_ts": 1795990630.629215,
+      "_country": null
+    },
+    {
+      "type": "vless",
+      "tag": "node-3",
+      "server": "188.114.97.6",
+      "server_port": 443,
+      "uuid": "e58384f2-76ba-400b-ae0a-8271b4c9c310",
+      "transport": {
+        "type": "xhttp",
+        "path": "/api/v1/stream",
+        "mode": "auto",
+        "host": [
+          "crm.dpdns.org"
+        ]
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "crm.dpdns.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "_last_ok_ts": 1795990630.629215,
+      "_country": null
+    },
+    {
+      "type": "vless",
+      "tag": "node-4",
+      "server": "188.114.97.6",
+      "server_port": 443,
+      "uuid": "e58384f2-76ba-400b-ae0a-8271b4c9c310",
+      "transport": {
+        "type": "xhttp",
+        "path": "/api/v1/stream",
+        "mode": "auto",
+        "host": [
+          "crm.dpdns.org"
+        ]
+      },
+      "_dedup_key": "188.114.97.6:443:e58384f2-76ba-400b-ae0a-8271b4c9c310",
+      "tls": {
+        "enabled": true,
+        "server_name": "crm.dpdns.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "_sub_ids": [
+        "100",
+        "102",
+        "107",
+        "110",
+        "201",
+        "23",
+        "26",
+        "3"
+      ],
+      "_last_ok_ts": 1795990630.629215,
+      "_country": null
+    },
+    {
+      "type": "vless",
+      "tag": "node-5",
+      "server": "188.114.98.0",
+      "server_port": 443,
+      "uuid": "e58384f2-76ba-400b-ae0a-8271b4c9c310",
+      "transport": {
+        "type": "xhttp",
+        "path": "/api/v1/stream",
+        "mode": "auto",
+        "host": [
+          "crm.dpdns.org"
+        ]
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "crm.dpdns.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "_last_ok_ts": 1795990630.629215,
+      "_country": null
+    },
+    {
+      "type": "vless",
+      "tag": "node-6",
+      "server": "188.114.98.0",
+      "server_port": 443,
+      "uuid": "e58384f2-76ba-400b-ae0a-8271b4c9c310",
+      "transport": {
+        "type": "xhttp",
+        "path": "/api/v1/stream",
+        "mode": "auto",
+        "host": [
+          "crm.dpdns.org"
+        ]
+      },
+      "_dedup_key": "188.114.98.0:443:e58384f2-76ba-400b-ae0a-8271b4c9c310",
+      "tls": {
+        "enabled": true,
+        "server_name": "crm.dpdns.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "_sub_ids": [
+        "1",
+        "100",
+        "107",
+        "110",
+        "201",
+        "23",
+        "26",
+        "29",
+        "3",
+        "300"
+      ],
+      "_last_ok_ts": 1795990630.629215,
+      "_country": null
+    },
+    {
+      "type": "vless",
+      "tag": "node-7",
+      "server": "air-ro-cdn.velona.click",
+      "server_port": 443,
+      "uuid": "6345ee32-7b62-4584-902d-07cfe588a02e",
+      "transport": {
+        "type": "xhttp",
+        "path": "/-Am6ZebeQs9wFGCRtEbRorhaZHW5Yujf/",
+        "mode": "packet-up",
+        "host": [
+          "air-ro-cdn.velona.click"
+        ]
+      },
+      "_dedup_key": "air-ro-cdn.velona.click:443:6345ee32-7b62-4584-902d-07cfe588a02e",
+      "tls": {
+        "enabled": true,
+        "server_name": "air-ro-cdn.velona.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "_sub_ids": [
+        "23"
+      ],
+      "_last_ok_ts": 1795990630.629215,
+      "_country": null
+    },
+    {
+      "type": "vless",
+      "tag": "node-8",
+      "server": "chatgpt.com",
       "server_port": 8443,
       "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30",
       "transport": {
@@ -13,7 +220,29 @@
         "path": "/",
         "mode": "auto"
       },
-      "_dedup_key": "172.64.155.209:8443:55b3fd10-3658-40a2-8951-ec90932d1d30",
+      "tls": {
+        "enabled": true,
+        "server_name": "sinavm2.soft10.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "_last_ok_ts": 1795990630.629215,
+      "_country": null
+    },
+    {
+      "type": "vless",
+      "tag": "node-9",
+      "server": "chatgpt.com",
+      "server_port": 8443,
+      "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30",
+      "transport": {
+        "type": "xhttp",
+        "path": "/",
+        "mode": "auto"
+      },
+      "_dedup_key": "chatgpt.com:8443:55b3fd10-3658-40a2-8951-ec90932d1d30",
       "tls": {
         "enabled": true,
         "server_name": "sinavm2.soft10.ir",
@@ -30,22 +259,167 @@
         "105",
         "110",
         "13",
+        "14",
         "201",
         "21",
         "23",
-        "24",
         "26",
         "29",
         "3",
-        "300",
-        "9"
+        "300"
       ],
-      "_last_ok_ts": 1795962827.27761,
+      "_last_ok_ts": 1795990630.629215,
       "_country": null
     },
     {
       "type": "vless",
-      "tag": "🇨🇾node-2",
+      "tag": "node-10",
+      "server": "ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
+      "server_port": 443,
+      "uuid": "d2f2639b-ff62-4553-abce-d75e231b300c",
+      "transport": {
+        "type": "xhttp",
+        "path": "/7jC8xzABUFu62iKiAPsd5ZFUETO",
+        "mode": "auto",
+        "host": [
+          "ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc"
+        ]
+      },
+      "_dedup_key": "ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443:d2f2639b-ff62-4553-abce-d75e231b300c",
+      "tls": {
+        "enabled": true,
+        "server_name": "ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "_sub_ids": [
+        "102"
+      ],
+      "_last_ok_ts": 1795990630.629215,
+      "_country": null
+    },
+    {
+      "type": "vless",
+      "tag": "node-11",
+      "server": "sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
+      "server_port": 443,
+      "uuid": "d2f2639b-ff62-4553-abce-d75e231b300c",
+      "transport": {
+        "type": "xhttp",
+        "path": "/7jC8xzABUFu62iKiAPsd5ZFUETO",
+        "mode": "auto",
+        "host": [
+          "sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc"
+        ]
+      },
+      "_dedup_key": "sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443:d2f2639b-ff62-4553-abce-d75e231b300c",
+      "tls": {
+        "enabled": true,
+        "server_name": "sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "_sub_ids": [
+        "102",
+        "23"
+      ],
+      "_last_ok_ts": 1795990630.629215,
+      "_country": null
+    },
+    {
+      "type": "vless",
+      "tag": "node-12",
+      "server": "ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
+      "server_port": 443,
+      "uuid": "d2f2639b-ff62-4553-abce-d75e231b300c",
+      "transport": {
+        "type": "xhttp",
+        "path": "/7jC8xzABUFu62iKiAPsd5ZFUETO",
+        "mode": "auto",
+        "host": [
+          "ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc"
+        ]
+      },
+      "_dedup_key": "ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443:d2f2639b-ff62-4553-abce-d75e231b300c",
+      "tls": {
+        "enabled": true,
+        "server_name": "ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "_sub_ids": [
+        "102"
+      ],
+      "_last_ok_ts": 1795990630.629215,
+      "_country": null
+    },
+    {
+      "type": "vless",
+      "tag": "node-13",
+      "server": "sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
+      "server_port": 443,
+      "uuid": "d2f2639b-ff62-4553-abce-d75e231b300c",
+      "transport": {
+        "type": "xhttp",
+        "path": "/7jC8xzABUFu62iKiAPsd5ZFUETO",
+        "mode": "auto",
+        "host": [
+          "sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc"
+        ]
+      },
+      "_dedup_key": "sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443:d2f2639b-ff62-4553-abce-d75e231b300c",
+      "tls": {
+        "enabled": true,
+        "server_name": "sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "_sub_ids": [
+        "102"
+      ],
+      "_last_ok_ts": 1795990630.629215,
+      "_country": null
+    },
+    {
+      "type": "vless",
+      "tag": "node-14",
+      "server": "ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
+      "server_port": 443,
+      "uuid": "d2f2639b-ff62-4553-abce-d75e231b300c",
+      "transport": {
+        "type": "xhttp",
+        "path": "/7jC8xzABUFu62iKiAPsd5ZFUETO",
+        "mode": "auto",
+        "host": [
+          "ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc"
+        ]
+      },
+      "_dedup_key": "ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc:443:d2f2639b-ff62-4553-abce-d75e231b300c",
+      "tls": {
+        "enabled": true,
+        "server_name": "ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "_sub_ids": [
+        "102"
+      ],
+      "_last_ok_ts": 1795990630.629215,
+      "_country": null
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇾node-15",
       "server": "45.88.176.223",
       "server_port": 443,
       "uuid": "d73e3cdc-a80b-4e73-a11b-cc467d7a84f8",
@@ -82,12 +456,12 @@
         "300",
         "9"
       ],
-      "_last_ok_ts": 1795962827.27761,
+      "_last_ok_ts": 1795990630.629215,
       "_country": "CY"
     },
     {
       "type": "vless",
-      "tag": "🇩🇪node-3",
+      "tag": "🇩🇪node-16",
       "server": "91.107.191.188",
       "server_port": 443,
       "uuid": "56b7fb67-aae8-435d-9fb1-545dcfb2fb7e",
@@ -127,12 +501,75 @@
         "300",
         "9"
       ],
-      "_last_ok_ts": 1795962827.27761,
+      "_last_ok_ts": 1795990630.629215,
       "_country": "DE"
     },
     {
       "type": "vless",
-      "tag": "🇩🇪node-4",
+      "tag": "🇩🇪node-17",
+      "server": "92.223.124.62",
+      "server_port": 443,
+      "uuid": "59984494-aa53-4d1e-8a4e-ae94d3f58aa0",
+      "transport": {
+        "type": "xhttp",
+        "path": "/sakeneko?ed=2048",
+        "mode": "auto",
+        "host": [
+          "my-site-44imwqft.gcorecdn.com"
+        ]
+      },
+      "_dedup_key": "92.223.124.62:443:59984494-aa53-4d1e-8a4e-ae94d3f58aa0",
+      "tls": {
+        "enabled": true,
+        "server_name": "portal.gcore.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "_sub_ids": [
+        "105",
+        "26",
+        "29"
+      ],
+      "_last_ok_ts": 1795990630.629215,
+      "_country": "DE"
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪node-18",
+      "server": "demsn.welnax.ir",
+      "server_port": 2087,
+      "uuid": "cc05513b-39fb-2d7c-4adb-9235906eedb8",
+      "transport": {
+        "type": "xhttp",
+        "path": "/945746c7d0",
+        "mode": "auto",
+        "host": [
+          "demsn.welnax.ir"
+        ]
+      },
+      "_dedup_key": "demsn.welnax.ir:2087:cc05513b-39fb-2d7c-4adb-9235906eedb8",
+      "tls": {
+        "enabled": true,
+        "server_name": "demsn.welnax.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "_sub_ids": [
+        "104",
+        "105",
+        "26",
+        "29"
+      ],
+      "_last_ok_ts": 1795990630.629215,
+      "_country": "DE"
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪node-19",
       "server": "kala.bestsellers1.site",
       "server_port": 443,
       "uuid": "56b7fb67-aae8-435d-9fb1-545dcfb2fb7e",
@@ -169,12 +606,12 @@
         "300",
         "9"
       ],
-      "_last_ok_ts": 1795962827.27761,
+      "_last_ok_ts": 1795990630.629215,
       "_country": "DE"
     },
     {
       "type": "vless",
-      "tag": "🇬🇧node-5",
+      "tag": "🇬🇧node-20",
       "server": "marginalia.gerqix.online",
       "server_port": 443,
       "uuid": "749b1c56-e658-4bf5-94bd-5c3286a4aed1",
@@ -203,12 +640,40 @@
         "29",
         "300"
       ],
-      "_last_ok_ts": 1795962827.27761,
+      "_last_ok_ts": 1795990630.629215,
       "_country": "GB"
     },
     {
       "type": "vless",
-      "tag": "🇵🇱node-6",
+      "tag": "🇳🇱node-21",
+      "server": "107.189.16.132",
+      "server_port": 443,
+      "uuid": "86baf393-1d50-44f2-ad6e-0bf0089fd334",
+      "transport": {
+        "type": "xhttp",
+        "path": "/y64dg77dnk7xzr5k",
+        "host": [
+          "ee10.vpsphone.site"
+        ]
+      },
+      "_dedup_key": "107.189.16.132:443:86baf393-1d50-44f2-ad6e-0bf0089fd334",
+      "tls": {
+        "enabled": true,
+        "server_name": "ee10.vpspanel.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "_sub_ids": [
+        "29"
+      ],
+      "_last_ok_ts": 1795990630.629215,
+      "_country": "NL"
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱node-22",
       "server": "2.26.224.36",
       "server_port": 2098,
       "uuid": "86baf393-1d50-44f2-ad6e-0bf0089fd334",
@@ -226,14 +691,16 @@
         }
       },
       "_sub_ids": [
+        "110",
+        "26",
         "29"
       ],
-      "_last_ok_ts": 1795962827.27761,
+      "_last_ok_ts": 1795990630.629215,
       "_country": "PL"
     },
     {
       "type": "vless",
-      "tag": "🇵🇱node-7",
+      "tag": "🇵🇱node-23",
       "server": "2.26.224.36",
       "server_port": 2101,
       "uuid": "86baf393-1d50-44f2-ad6e-0bf0089fd334",
@@ -251,14 +718,20 @@
         }
       },
       "_sub_ids": [
+        "1",
+        "100",
+        "104",
+        "110",
+        "201",
+        "26",
         "29"
       ],
-      "_last_ok_ts": 1795962827.27761,
+      "_last_ok_ts": 1795990630.629215,
       "_country": "PL"
     },
     {
       "type": "vless",
-      "tag": "🇺🇸node-8",
+      "tag": "🇺🇸node-24",
       "server": "13.143.167.51",
       "server_port": 443,
       "uuid": "86baf393-1d50-44f2-ad6e-0bf0089fd334",
@@ -276,14 +749,16 @@
         }
       },
       "_sub_ids": [
+        "110",
+        "26",
         "29"
       ],
-      "_last_ok_ts": 1795962827.27761,
+      "_last_ok_ts": 1795990630.629215,
       "_country": "US"
     },
     {
       "type": "vless",
-      "tag": "🇺🇸node-9",
+      "tag": "🇺🇸node-25",
       "server": "144.31.236.106",
       "server_port": 443,
       "uuid": "86baf393-1d50-44f2-ad6e-0bf0089fd334",
@@ -301,14 +776,21 @@
         }
       },
       "_sub_ids": [
-        "29"
+        "100",
+        "102",
+        "104",
+        "110",
+        "201",
+        "26",
+        "29",
+        "9"
       ],
-      "_last_ok_ts": 1795962827.27761,
+      "_last_ok_ts": 1795990630.629215,
       "_country": "US"
     },
     {
       "type": "vless",
-      "tag": "🇺🇸node-10",
+      "tag": "🇺🇸node-26",
       "server": "150.241.66.224",
       "server_port": 443,
       "uuid": "86baf393-1d50-44f2-ad6e-0bf0089fd334",
@@ -329,14 +811,19 @@
         }
       },
       "_sub_ids": [
+        "1",
+        "102",
+        "110",
+        "13",
+        "26",
         "29"
       ],
-      "_last_ok_ts": 1795962827.27761,
+      "_last_ok_ts": 1795990630.629215,
       "_country": "US"
     },
     {
       "type": "vless",
-      "tag": "🇺🇸node-11",
+      "tag": "🇺🇸node-27",
       "server": "201.34.142.108",
       "server_port": 443,
       "uuid": "4777d90d-265b-4927-a0d1-63f36ed1421c",
@@ -357,12 +844,12 @@
       "_sub_ids": [
         "208"
       ],
-      "_last_ok_ts": 1795962827.27761,
+      "_last_ok_ts": 1795990630.629215,
       "_country": "US"
     },
     {
       "type": "vless",
-      "tag": "🇺🇸node-12",
+      "tag": "🇺🇸node-28",
       "server": "api24-normal-alisg.tiktokv.com",
       "server_port": 8443,
       "uuid": "1d0e8e53-6999-4752-ac21-c0c54ff5bc09",
@@ -384,10 +871,17 @@
         }
       },
       "_sub_ids": [
+        "100",
+        "104",
+        "108",
+        "201",
         "23",
-        "29"
+        "26",
+        "29",
+        "3",
+        "9"
       ],
-      "_last_ok_ts": 1795962827.27761,
+      "_last_ok_ts": 1795990630.629215,
       "_country": "US"
     }
   ]
