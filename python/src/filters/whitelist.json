@@ -14079,6 +14079,83 @@
             }
           }
         }
+      },
+      {
+        "key": "177.1.193.52:443:2cd32135-6d4d-498e-82f8-42d68ae12792:/xh",
+        "node": {
+          "type": "vless",
+          "tag": "node-41",
+          "server": "177.1.193.52",
+          "server_port": 443,
+          "uuid": "2cd32135-6d4d-498e-82f8-42d68ae12792",
+          "transport": {
+            "type": "xhttp",
+            "path": "/xh",
+            "host": [
+              "pl.vitalbest.site"
+            ]
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "pl.vitalbest.site",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          }
+        }
+      },
+      {
+        "key": "riverside.elvano.website:443:749b1c56-e658-4bf5-94bd-5c3286a4aed1:/api/de1/sync",
+        "node": {
+          "type": "vless",
+          "tag": "node-200",
+          "server": "riverside.elvano.website",
+          "server_port": 443,
+          "uuid": "749b1c56-e658-4bf5-94bd-5c3286a4aed1",
+          "transport": {
+            "type": "xhttp",
+            "path": "/api/de1/sync",
+            "mode": "auto",
+            "host": [
+              "riverside.elvano.website"
+            ]
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "riverside.elvano.website",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          }
+        }
+      },
+      {
+        "key": "194.122.84.6:443:e6d52328-2d60-4fcf-812c-9734493baf11:/connect",
+        "node": {
+          "type": "vless",
+          "tag": "node-67",
+          "server": "194.122.84.6",
+          "server_port": 443,
+          "uuid": "e6d52328-2d60-4fcf-812c-9734493baf11",
+          "transport": {
+            "type": "xhttp",
+            "path": "/connect",
+            "mode": "auto",
+            "host": [
+              "fl1.internium.forum"
+            ]
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "fl1.internium.forum",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          }
+        }
       }
     ],
     "vless_tcp": [
@@ -225230,5 +225307,5 @@
       }
     ]
   },
-  "updated": "2026-11-29T01:35:38Z"
+  "updated": "2026-11-29T01:42:55Z"
 }
