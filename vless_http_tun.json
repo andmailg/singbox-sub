@@ -115,7 +115,11 @@
       "tag": "proxy-out",
       "outbounds": [
         "auto",
-        "🇫🇮node-1"
+        "🇩🇪node-1",
+        "🇩🇪node-2",
+        "🇩🇪node-3",
+        "🇫🇮node-4",
+        "🇳🇱node-5"
       ],
       "default": "auto"
     },
@@ -123,7 +127,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮node-1"
+        "🇩🇪node-1",
+        "🇩🇪node-2",
+        "🇩🇪node-3",
+        "🇫🇮node-4",
+        "🇳🇱node-5"
       ],
       "url": "http://connectivitycheck.gstatic.com/generate_204",
       "interval": "10m",
@@ -131,7 +139,49 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮node-1",
+      "tag": "🇩🇪node-1",
+      "server": "159.89.8.38",
+      "server_port": 443,
+      "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
+      "transport": {
+        "type": "http",
+        "host": [
+          "store.steampowered.com"
+        ],
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪node-2",
+      "server": "161.35.74.112",
+      "server_port": 443,
+      "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
+      "transport": {
+        "type": "http",
+        "host": [
+          "fast.com"
+        ],
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪node-3",
+      "server": "64.226.66.122",
+      "server_port": 443,
+      "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
+      "transport": {
+        "type": "http",
+        "host": [
+          "fast.com"
+        ],
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮node-4",
       "server": "2.29.221.253",
       "server_port": 443,
       "uuid": "51b1595c-a1d1-4b11-b2de-535a72e04b12",
@@ -139,6 +189,20 @@
         "type": "http",
         "host": [
           "play.google.com"
+        ],
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇱node-5",
+      "server": "167.172.35.223",
+      "server_port": 443,
+      "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
+      "transport": {
+        "type": "http",
+        "host": [
+          "store.steampowered.com"
         ],
         "path": "/"
       }
