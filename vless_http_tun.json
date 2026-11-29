@@ -115,8 +115,7 @@
       "tag": "proxy-out",
       "outbounds": [
         "auto",
-        "🇩🇪node-1",
-        "🇩🇪node-2"
+        "🇫🇮node-1"
       ],
       "default": "auto"
     },
@@ -124,8 +123,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪node-1",
-        "🇩🇪node-2"
+        "🇫🇮node-1"
       ],
       "url": "http://connectivitycheck.gstatic.com/generate_204",
       "interval": "10m",
@@ -133,28 +131,14 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪node-1",
-      "server": "164.90.213.166",
+      "tag": "🇫🇮node-1",
+      "server": "2.29.221.253",
       "server_port": 443,
-      "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
+      "uuid": "51b1595c-a1d1-4b11-b2de-535a72e04b12",
       "transport": {
         "type": "http",
         "host": [
-          "store.steampowered.com"
-        ],
-        "path": "/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪node-2",
-      "server": "207.154.222.113",
-      "server_port": 443,
-      "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
-      "transport": {
-        "type": "http",
-        "host": [
-          "store.steampowered.com"
+          "play.google.com"
         ],
         "path": "/"
       }
