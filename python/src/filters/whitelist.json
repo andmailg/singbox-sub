@@ -225369,6 +225369,29 @@
             "insecure": false
           }
         }
+      },
+      {
+        "key": "boats-committed-surveys-monroe.trycloudflare.com:443:2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea:/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm",
+        "node": {
+          "type": "vmess",
+          "tag": "node-216",
+          "server": "boats-committed-surveys-monroe.trycloudflare.com",
+          "server_port": 443,
+          "uuid": "2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm",
+            "headers": {
+              "Host": "boats-committed-surveys-monroe.trycloudflare.com"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "boats-committed-surveys-monroe.trycloudflare.com",
+            "insecure": false
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -229628,5 +229651,5 @@
       }
     ]
   },
-  "updated": "2026-11-29T18:46:44Z"
+  "updated": "2026-11-29T22:14:01Z"
 }
