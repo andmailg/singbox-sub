@@ -160755,6 +160755,27 @@
             }
           }
         }
+      },
+      {
+        "key": "d2fojtghndwml9.cloudfront.net:443:963A4918-A630-29DA-A873-093CDF8AD784:/",
+        "node": {
+          "type": "trojan",
+          "tag": "node-95",
+          "server": "d2fojtghndwml9.cloudfront.net",
+          "server_port": 443,
+          "password": "963A4918-A630-29DA-A873-093CDF8AD784",
+          "tls": {
+            "enabled": true,
+            "server_name": "d2fojtghndwml9.cloudfront.net"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/",
+            "headers": {
+              "Host": "d2fojtghndwml9.cloudfront.net"
+            }
+          }
+        }
       }
     ],
     "trojan_grpc": [
@@ -229335,5 +229356,5 @@
       }
     ]
   },
-  "updated": "2026-11-29T18:41:09Z"
+  "updated": "2026-11-29T18:43:01Z"
 }

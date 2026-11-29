@@ -115,30 +115,13 @@
       "tag": "proxy-out",
       "outbounds": [
         "auto",
-        "node-1",
-        "node-2",
-        "node-3",
-        "node-4",
-        "node-5",
-        "node-6",
-        "node-7",
-        "node-8",
-        "node-9",
-        "node-10",
-        "node-11",
-        "node-12",
-        "node-13",
-        "node-14",
-        "node-15",
-        "node-16",
-        "node-17",
-        "node-18",
-        "node-19",
-        "node-20",
-        "node-21",
-        "node-22",
-        "node-23",
-        "node-24"
+        "🇺🇸node-1",
+        "🇺🇸node-2",
+        "🇺🇸node-3",
+        "🇺🇸node-4",
+        "🇺🇸node-5",
+        "🇺🇸node-6",
+        "🇺🇸node-7"
       ],
       "default": "auto"
     },
@@ -146,30 +129,13 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "node-1",
-        "node-2",
-        "node-3",
-        "node-4",
-        "node-5",
-        "node-6",
-        "node-7",
-        "node-8",
-        "node-9",
-        "node-10",
-        "node-11",
-        "node-12",
-        "node-13",
-        "node-14",
-        "node-15",
-        "node-16",
-        "node-17",
-        "node-18",
-        "node-19",
-        "node-20",
-        "node-21",
-        "node-22",
-        "node-23",
-        "node-24"
+        "🇺🇸node-1",
+        "🇺🇸node-2",
+        "🇺🇸node-3",
+        "🇺🇸node-4",
+        "🇺🇸node-5",
+        "🇺🇸node-6",
+        "🇺🇸node-7"
       ],
       "url": "http://connectivitycheck.gstatic.com/generate_204",
       "interval": "10m",
@@ -177,407 +143,128 @@
     },
     {
       "type": "trojan",
-      "tag": "node-1",
-      "server": "104.17.128.1",
-      "server_port": 2096,
-      "password": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5o5.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-5o5.pages.dev/?ed=2560",
-        "headers": {
-          "Host": "azadnet-5o5.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-2",
-      "server": "104.17.128.1",
-      "server_port": 2096,
-      "password": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5o5.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-5o5.pages.dev/"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-3",
-      "server": "104.17.128.1",
-      "server_port": 2096,
-      "password": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5o5.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-5o5.pages.dev/?ed=2560",
-        "headers": {
-          "Host": "azadnet-5o5.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-4",
-      "server": "104.17.128.1",
-      "server_port": 2096,
-      "password": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5o5.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-5o5.pages.dev/"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-5",
-      "server": "104.17.128.1",
-      "server_port": 2096,
-      "password": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5o5.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-5o5.pages.dev/?ed=2560"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-6",
-      "server": "104.17.128.1",
-      "server_port": 2096,
-      "password": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5o5.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-5o5.pages.dev/"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-7",
-      "server": "104.17.234.157",
-      "server_port": 2096,
-      "password": "123456",
-      "tls": {
-        "enabled": true,
-        "server_name": "321dfbc6.uir-9i6.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "321dfbc6.uir-9i6.pages.dev"
-        },
-        "path": "/"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-8",
-      "server": "104.17.234.157",
-      "server_port": 2096,
-      "password": "123456",
-      "tls": {
-        "enabled": true,
-        "server_name": "321dfbc6.uir-9i6.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "321dfbc6.uir-9i6.pages.dev"
-        },
-        "path": "/"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-9",
-      "server": "104.17.234.157",
-      "server_port": 2096,
-      "password": "123456",
-      "tls": {
-        "enabled": true,
-        "server_name": "321dfbc6.uir-9i6.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "321dfbc6.uir-9i6.pages.dev"
-        },
-        "path": "/"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-10",
-      "server": "104.18.12.229",
-      "server_port": 8443,
-      "password": "trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-11",
-      "server": "104.18.12.229",
-      "server_port": 8443,
-      "password": "trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-12",
-      "server": "104.18.12.229",
-      "server_port": 8443,
-      "password": "trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-13",
-      "server": "104.18.35.86",
-      "server_port": 2096,
-      "password": "123456",
-      "tls": {
-        "enabled": true,
-        "server_name": "321dfbc6.uir-9i6.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "321dfbc6.uir-9i6.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-14",
-      "server": "104.18.35.86",
-      "server_port": 2096,
-      "password": "123456",
-      "tls": {
-        "enabled": true,
-        "server_name": "321dfbc6.uir-9i6.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ ",
-        "headers": {
-          "Host": "321dfbc6.uir-9i6.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-15",
-      "server": "104.18.35.86",
-      "server_port": 2096,
-      "password": "123456",
-      "tls": {
-        "enabled": true,
-        "server_name": "321dfbc6.uir-9i6.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "321dfbc6.uir-9i6.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-16",
-      "server": "104.18.35.86",
-      "server_port": 2096,
-      "password": "123456",
-      "tls": {
-        "enabled": true,
-        "server_name": "321dfbc6.uir-9i6.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ ",
-        "headers": {
-          "Host": "321dfbc6.uir-9i6.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-17",
-      "server": "104.18.35.86",
-      "server_port": 2096,
-      "password": "123456",
-      "tls": {
-        "enabled": true,
-        "server_name": "321dfbc6.uir-9i6.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "321dfbc6.uir-9i6.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-18",
-      "server": "104.18.35.86",
-      "server_port": 2096,
-      "password": "123456",
-      "tls": {
-        "enabled": true,
-        "server_name": "321dfbc6.uir-9i6.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ ",
-        "headers": {
-          "Host": "321dfbc6.uir-9i6.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-19",
-      "server": "104.18.35.86",
-      "server_port": 8443,
-      "password": "trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "longwanghen.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-20",
-      "server": "104.18.35.86",
-      "server_port": 8443,
-      "password": "trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "longwanghen.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-21",
-      "server": "104.18.35.86",
-      "server_port": 8443,
-      "password": "trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-22",
-      "server": "104.26.6.171",
+      "tag": "🇺🇸node-1",
+      "server": "d2fojtghndwml9.cloudfront.net",
       "server_port": 443,
-      "password": "reinz",
+      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
       "tls": {
         "enabled": true,
-        "server_name": "tsg3.pages.dev"
+        "server_name": "d2fojtghndwml9.cloudfront.net"
       },
       "transport": {
         "type": "ws",
-        "path": "/?ed=2560",
+        "path": "/",
         "headers": {
-          "Host": "tsg3.pages.dev"
+          "Host": "d2fojtghndwml9.cloudfront.net"
         }
       }
     },
     {
       "type": "trojan",
-      "tag": "node-23",
-      "server": "104.26.6.171",
+      "tag": "🇺🇸node-2",
+      "server": "sg.foldandflyhigh.com",
       "server_port": 443,
-      "password": "reinz",
+      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
       "tls": {
         "enabled": true,
-        "server_name": "tsg3.pages.dev"
+        "server_name": "sg.foldandflyhigh.com"
       },
       "transport": {
         "type": "ws",
-        "path": "/?ed=2560",
+        "path": "/",
         "headers": {
-          "Host": "tsg3.pages.dev"
+          "Host": "sg.foldandflyhigh.com"
         }
       }
     },
     {
       "type": "trojan",
-      "tag": "node-24",
-      "server": "104.26.6.171",
+      "tag": "🇺🇸node-3",
+      "server": "sg.foldandflyhigh.com",
       "server_port": 443,
-      "password": "reinz",
+      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
       "tls": {
         "enabled": true,
-        "server_name": "tsg3.pages.dev"
+        "server_name": "sg.foldandflyhigh.com"
       },
       "transport": {
         "type": "ws",
-        "path": "/?ed=2560"
+        "path": "/",
+        "headers": {
+          "Host": "sg.foldandflyhigh.com"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-4",
+      "server": "sg.foldandflyhigh.com",
+      "server_port": 443,
+      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg.foldandflyhigh.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "sg.foldandflyhigh.com"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-5",
+      "server": "sg.privatemailfiles.com",
+      "server_port": 443,
+      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg.privatemailfiles.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "sg.privatemailfiles.com"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-6",
+      "server": "sg.privatemailfiles.com",
+      "server_port": 443,
+      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg.privatemailfiles.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "sg.privatemailfiles.com"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-7",
+      "server": "sg.privatemailfiles.com",
+      "server_port": 443,
+      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg.privatemailfiles.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "sg.privatemailfiles.com"
+        }
       }
     }
   ],
