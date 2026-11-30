@@ -118,8 +118,11 @@
         "🇩🇪node-1",
         "🇩🇪node-2",
         "🇩🇪node-3",
-        "🇫🇮node-4",
-        "🇳🇱node-5"
+        "🇩🇪node-4",
+        "🇫🇮node-5",
+        "🇬🇧node-6",
+        "🇳🇱node-7",
+        "🇳🇱node-8"
       ],
       "default": "auto"
     },
@@ -130,8 +133,11 @@
         "🇩🇪node-1",
         "🇩🇪node-2",
         "🇩🇪node-3",
-        "🇫🇮node-4",
-        "🇳🇱node-5"
+        "🇩🇪node-4",
+        "🇫🇮node-5",
+        "🇬🇧node-6",
+        "🇳🇱node-7",
+        "🇳🇱node-8"
       ],
       "url": "http://connectivitycheck.gstatic.com/generate_204",
       "interval": "10m",
@@ -168,6 +174,20 @@
     {
       "type": "vless",
       "tag": "🇩🇪node-3",
+      "server": "164.90.190.237",
+      "server_port": 443,
+      "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
+      "transport": {
+        "type": "http",
+        "host": [
+          "fast.com"
+        ],
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪node-4",
       "server": "64.226.66.122",
       "server_port": 443,
       "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
@@ -181,7 +201,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮node-4",
+      "tag": "🇫🇮node-5",
       "server": "2.29.221.253",
       "server_port": 443,
       "uuid": "51b1595c-a1d1-4b11-b2de-535a72e04b12",
@@ -195,7 +215,35 @@
     },
     {
       "type": "vless",
-      "tag": "🇳🇱node-5",
+      "tag": "🇬🇧node-6",
+      "server": "64.227.35.235",
+      "server_port": 443,
+      "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
+      "transport": {
+        "type": "http",
+        "host": [
+          "fast.com"
+        ],
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇱node-7",
+      "server": "142.93.228.156",
+      "server_port": 443,
+      "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
+      "transport": {
+        "type": "http",
+        "host": [
+          "fast.com"
+        ],
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇱node-8",
       "server": "167.172.35.223",
       "server_port": 443,
       "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
