@@ -144916,6 +144916,80 @@
             "service_name": "vlgrpc"
           }
         }
+      },
+      {
+        "key": "201.34.129.176:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-96",
+          "server": "201.34.129.176",
+          "server_port": 443,
+          "uuid": "e5a80650-1c87-42c8-b10b-688475d05b84",
+          "tls": {
+            "enabled": true,
+            "server_name": "v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "edge"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com"
+          }
+        }
+      },
+      {
+        "key": "72.56.1.44:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-134",
+          "server": "72.56.1.44",
+          "server_port": 443,
+          "uuid": "749b1c56-e658-4bf5-94bd-5c3286a4aed1",
+          "tls": {
+            "enabled": true,
+            "server_name": "windlass.gerqix.online",
+            "alpn": [
+              "h2"
+            ],
+            "utls": {
+              "enabled": true,
+              "fingerprint": "edge"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "glush.de2.v1"
+          }
+        }
+      },
+      {
+        "key": "ac08d6g.nl12.h1clayd.click:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-158",
+          "server": "ac08d6g.nl12.h1clayd.click",
+          "server_port": 443,
+          "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+          "tls": {
+            "enabled": true,
+            "server_name": "ac08d6g.nl12.h1clayd.click",
+            "reality": {
+              "enabled": true,
+              "public_key": "kGlpQIMjtHkUMv1D1uTNrupwZaPphFWMthH_jdlR3SQ",
+              "short_id": "203d76e52ac3e4d8"
+            },
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "08d7df2d29ab"
+          }
+        }
       }
     ],
     "trojan_ws": [
@@ -231608,5 +231682,5 @@
       }
     ]
   },
-  "updated": "2026-11-30T08:47:41Z"
+  "updated": "2026-11-30T08:54:59Z"
 }
