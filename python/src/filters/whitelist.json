@@ -167011,6 +167011,24 @@
             "service_name": "trgrpc"
           }
         }
+      },
+      {
+        "key": "84.32.185.8:20455:2825c5db-45a2-4ee1-a6d7-122ab188e6f8:vpn-status",
+        "node": {
+          "type": "trojan",
+          "tag": "node-5",
+          "server": "84.32.185.8",
+          "server_port": 20455,
+          "password": "2825c5db-45a2-4ee1-a6d7-122ab188e6f8",
+          "tls": {
+            "enabled": true,
+            "server_name": "w-mebel.pro"
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "vpn-status"
+          }
+        }
       }
     ],
     "vless_ws": [
@@ -238619,5 +238637,5 @@
       }
     ]
   },
-  "updated": "2026-12-01T00:34:49Z"
+  "updated": "2026-12-01T09:22:26Z"
 }

@@ -1,6 +1,104 @@
 {
-  "last_updated": "2026-11-30T16:50:13Z",
+  "last_updated": "2026-12-01T09:22:25Z",
   "nodes": [
+    {
+      "type": "trojan",
+      "tag": "node-2",
+      "server": "193.58.122.98",
+      "server_port": 8228,
+      "password": "4em_g2hhTQbFnCXRCv9MjkJDUxm5hUTg",
+      "_dedup_key": "193.58.122.98:8228:4em_g2hhTQbFnCXRCv9MjkJDUxm5hUTg:trgrpc",
+      "tls": {
+        "enabled": true,
+        "server_name": "de101.marshonet.store"
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "trgrpc"
+      },
+      "_sub_ids": [
+        "1",
+        "110",
+        "27"
+      ],
+      "_pending_since": 1796116934.389193
+    },
+    {
+      "type": "trojan",
+      "tag": "node-3",
+      "server": "201.58.187.107",
+      "server_port": 8228,
+      "password": "pHLdtRnEC5stYZvt9GqMyMYx215AskPW",
+      "_dedup_key": "201.58.187.107:8228:pHLdtRnEC5stYZvt9GqMyMYx215AskPW:trgrpc",
+      "tls": {
+        "enabled": true,
+        "server_name": "sw100.marshonet.store"
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "trgrpc"
+      },
+      "_sub_ids": [
+        "110",
+        "27"
+      ],
+      "_pending_since": 1796116934.389193
+    },
+    {
+      "type": "trojan",
+      "tag": "node-4",
+      "server": "46.203.233.127",
+      "server_port": 8447,
+      "password": "1DL8uAkZpEB01DbVWN-J-cHgJR8Ju3Gc",
+      "_dedup_key": "46.203.233.127:8447:1DL8uAkZpEB01DbVWN-J-cHgJR8Ju3Gc:grpc",
+      "tls": {
+        "enabled": true,
+        "server_name": "pics66de.static.tv-av.fun"
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      },
+      "_sub_ids": [
+        "100",
+        "26",
+        "29",
+        "3"
+      ],
+      "_pending_since": 1796116934.389193
+    },
+    {
+      "type": "trojan",
+      "tag": "node-1",
+      "server": "170.168.5.123",
+      "server_port": 8228,
+      "password": "HAB6WFjL2pKev0cN3ML1hz6V4pj1_S00",
+      "tls": {
+        "enabled": true,
+        "server_name": "nl100.marshonet.store"
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "trgrpc"
+      },
+      "_pending_since": 1796116934.389193
+    },
+    {
+      "type": "trojan",
+      "tag": "node-3",
+      "server": "sw100.marshonet.store",
+      "server_port": 8228,
+      "password": "pHLdtRnEC5stYZvt9GqMyMYx215AskPW",
+      "tls": {
+        "enabled": true,
+        "server_name": "sw100.marshonet.store"
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "trgrpc"
+      },
+      "_pending_since": 1796116934.389193
+    },
     {
       "type": "trojan",
       "tag": "node-1",
@@ -1095,59 +1193,6 @@
         "service_name": "grpc"
       },
       "_pending_since": 1795281926.121094
-    },
-    {
-      "type": "trojan",
-      "tag": "node-18",
-      "server": "217.78.237.118",
-      "server_port": 8447,
-      "password": "jCpBEnDOnqJ7J36rdoJ_cYvrKK5ErK9H",
-      "tls": {
-        "enabled": true,
-        "server_name": "imgffbf.static.tv-av.fun"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      },
-      "_pending_since": 1795244287.355294
-    },
-    {
-      "type": "trojan",
-      "tag": "node-39",
-      "server": "de194334.cdn-video.pro",
-      "server_port": 443,
-      "password": "rW_BDkrbBjZQ9SzXMpKFx8hCSgmRPFzH",
-      "_dedup_key": "de194334.cdn-video.pro:443:rW_BDkrbBjZQ9SzXMpKFx8hCSgmRPFzH:trgrpc",
-      "tls": {
-        "enabled": true,
-        "server_name": "de194334.cdn-video.pro"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "trgrpc"
-      },
-      "_sub_ids": [
-        "26",
-        "29"
-      ],
-      "_pending_since": 1795212872.746232
-    },
-    {
-      "type": "trojan",
-      "tag": "node-18",
-      "server": "217.78.237.118",
-      "server_port": 8447,
-      "password": "jCpBEnDOnqJ7J36rdoJ_cYvrKK5ErK9H",
-      "tls": {
-        "enabled": true,
-        "server_name": "imgffbf.static.tv-av.fun"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      },
-      "_pending_since": 1795212872.746232
     }
   ]
 }
