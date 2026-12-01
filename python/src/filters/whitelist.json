@@ -229100,6 +229100,49 @@
           "uuid": "a7e26545-0fb8-4d50-94bc-3740d57a33e8",
           "security": "auto"
         }
+      },
+      {
+        "key": "150.242.244.116:2648:ad298d1d-2ae9-46fa-895c-f0401f38b02c:/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-35",
+          "server": "150.242.244.116",
+          "server_port": 2648,
+          "uuid": "ad298d1d-2ae9-46fa-895c-f0401f38b02c",
+          "security": "auto"
+        }
+      },
+      {
+        "key": "172.104.173.134:443:3811b24a-e41a-46ee-b477-a98209be07b1:/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-56",
+          "server": "172.104.173.134",
+          "server_port": 443,
+          "uuid": "3811b24a-e41a-46ee-b477-a98209be07b1",
+          "security": "auto",
+          "tls": {
+            "enabled": true,
+            "server_name": "nsg1.anyco.vip",
+            "insecure": false
+          }
+        }
+      },
+      {
+        "key": "nsg1.anyco.vip:443:3811b24a-e41a-46ee-b477-a98209be07b1:/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-234",
+          "server": "nsg1.anyco.vip",
+          "server_port": 443,
+          "uuid": "3811b24a-e41a-46ee-b477-a98209be07b1",
+          "security": "auto",
+          "tls": {
+            "enabled": true,
+            "server_name": "nsg1.anyco.vip",
+            "insecure": false
+          }
+        }
       }
     ],
     "vmess_ws": [
@@ -238637,5 +238680,5 @@
       }
     ]
   },
-  "updated": "2026-12-01T09:22:26Z"
+  "updated": "2026-12-01T09:22:51Z"
 }
