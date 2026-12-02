@@ -170763,6 +170763,102 @@
             }
           }
         }
+      },
+      {
+        "key": "104.17.22.231:443:zhs000666:/",
+        "node": {
+          "type": "trojan",
+          "tag": "node-7",
+          "server": "104.17.22.231",
+          "server_port": 443,
+          "password": "zhs000666",
+          "tls": {
+            "enabled": true,
+            "server_name": "666-4sd.pages.dev"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/"
+          }
+        }
+      },
+      {
+        "key": "172.66.0.118:443:zhs000666:/?ed=2560&proxyip=ts.hpc.tw",
+        "node": {
+          "type": "trojan",
+          "tag": "node-49",
+          "server": "172.66.0.118",
+          "server_port": 443,
+          "password": "zhs000666",
+          "tls": {
+            "enabled": true,
+            "server_name": "666-4sd.pages.dev"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/?ed=2560&proxyip=ts.hpc.tw",
+            "headers": {
+              "Host": "666-4sd.pages.dev"
+            }
+          }
+        }
+      },
+      {
+        "key": "172.66.0.118:443:zhs000666:/",
+        "node": {
+          "type": "trojan",
+          "tag": "node-50",
+          "server": "172.66.0.118",
+          "server_port": 443,
+          "password": "zhs000666",
+          "tls": {
+            "enabled": true,
+            "server_name": "666-4sd.pages.dev"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/"
+          }
+        }
+      },
+      {
+        "key": "195.137.226.81:2087:QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ:/wss",
+        "node": {
+          "type": "trojan",
+          "tag": "node-58",
+          "server": "195.137.226.81",
+          "server_port": 2087,
+          "password": "QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ",
+          "tls": {
+            "enabled": true,
+            "server_name": "gtavi.xelviro.ir"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/wss",
+            "headers": {
+              "Host": "gtavi.xelviro.ir"
+            }
+          }
+        }
+      },
+      {
+        "key": "159.65.1.74:443:zhs000666:%2F",
+        "node": {
+          "type": "trojan",
+          "tag": "node-17",
+          "server": "159.65.1.74",
+          "server_port": 443,
+          "password": "zhs000666",
+          "tls": {
+            "enabled": true,
+            "server_name": "666-4sd.pages.dev"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "%2F"
+          }
+        }
       }
     ],
     "trojan_grpc": [
@@ -242760,5 +242856,5 @@
       }
     ]
   },
-  "updated": "2026-12-02T07:58:30Z"
+  "updated": "2026-12-02T07:58:47Z"
 }

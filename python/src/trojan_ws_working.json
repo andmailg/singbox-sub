@@ -1,47 +1,10 @@
 {
   "_asn_key": "a5fc5701fb167280",
-  "last_tested": "2026-12-01T09:23:56Z",
+  "last_tested": "2026-12-02T07:58:29Z",
   "nodes": [
     {
       "type": "trojan",
       "tag": "node-1",
-      "server": "104.17.128.1",
-      "server_port": 2096,
-      "password": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5o5.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-5o5.pages.dev/?ed=2560",
-        "headers": {
-          "Host": "azadnet-5o5.pages.dev"
-        }
-      },
-      "_last_ok_ts": 1796116955.725833,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-2",
-      "server": "104.17.128.1",
-      "server_port": 2096,
-      "password": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5o5.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-5o5.pages.dev/"
-      },
-      "_last_ok_ts": 1796116955.725833,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-3",
       "server": "104.17.128.1",
       "server_port": 2096,
       "password": "auto",
@@ -52,10 +15,7 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/azadnet-5o5.pages.dev/?ed=2560",
-        "headers": {
-          "Host": "azadnet-5o5.pages.dev"
-        }
+        "path": "/azadnet-5o5.pages.dev/?ed=2560"
       },
       "_sub_ids": [
         "110",
@@ -66,12 +26,12 @@
         "3",
         "9"
       ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
-      "tag": "node-4",
+      "tag": "node-2",
       "server": "104.17.128.1",
       "server_port": 2096,
       "password": "auto",
@@ -88,179 +48,224 @@
         "110",
         "26"
       ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
+      "_country": null
+    },
+    {
+      "type": "trojan",
+      "tag": "node-3",
+      "server": "104.17.187.57",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": null
+    },
+    {
+      "type": "trojan",
+      "tag": "node-4",
+      "server": "104.17.187.57",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
       "tag": "node-5",
-      "server": "104.17.234.157",
-      "server_port": 2096,
-      "password": "123456",
+      "server": "104.17.187.57",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "104.17.187.57:443:zhs000666:/?ed=2560&proxyip=ts.hpc.tw",
       "tls": {
         "enabled": true,
-        "server_name": "321dfbc6.uir-9i6.pages.dev"
+        "server_name": "666-4sd.pages.dev"
       },
       "transport": {
         "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
         "headers": {
-          "Host": "321dfbc6.uir-9i6.pages.dev"
-        },
-        "path": "/"
+          "Host": "666-4sd.pages.dev"
+        }
       },
-      "_last_ok_ts": 1796116955.725833,
+      "_sub_ids": [
+        "27"
+      ],
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
       "tag": "node-6",
-      "server": "104.17.234.157",
-      "server_port": 2096,
-      "password": "123456",
-      "_dedup_key": "104.17.234.157:2096:123456:/",
+      "server": "104.17.22.231",
+      "server_port": 443,
+      "password": "zhs000666",
       "tls": {
         "enabled": true,
-        "server_name": "321dfbc6.uir-9i6.pages.dev"
+        "server_name": "666-4sd.pages.dev"
       },
       "transport": {
         "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
         "headers": {
-          "Host": "321dfbc6.uir-9i6.pages.dev"
-        },
-        "path": "/"
+          "Host": "666-4sd.pages.dev"
+        }
       },
-      "_sub_ids": [
-        "102"
-      ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
       "tag": "node-7",
-      "server": "104.18.35.86",
-      "server_port": 2096,
-      "password": "123456",
+      "server": "104.17.22.231",
+      "server_port": 443,
+      "password": "zhs000666",
       "tls": {
         "enabled": true,
-        "server_name": "321dfbc6.uir-9i6.pages.dev"
+        "server_name": "666-4sd.pages.dev"
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/?ed=2560",
         "headers": {
-          "Host": "321dfbc6.uir-9i6.pages.dev"
+          "Host": "666-4sd.pages.dev"
         }
       },
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
       "tag": "node-8",
-      "server": "104.18.35.86",
-      "server_port": 2096,
-      "password": "123456",
+      "server": "104.17.22.231",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "104.17.22.231:443:zhs000666:/",
       "tls": {
         "enabled": true,
-        "server_name": "321dfbc6.uir-9i6.pages.dev"
+        "server_name": "666-4sd.pages.dev"
       },
       "transport": {
         "type": "ws",
-        "path": "/ ",
-        "headers": {
-          "Host": "321dfbc6.uir-9i6.pages.dev"
-        }
+        "path": "/"
       },
-      "_last_ok_ts": 1796116955.725833,
+      "_sub_ids": [
+        "26",
+        "29"
+      ],
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
       "tag": "node-9",
-      "server": "104.18.35.86",
-      "server_port": 2096,
-      "password": "123456",
-      "_dedup_key": "104.18.35.86:2096:123456:/",
+      "server": "104.17.22.231",
+      "server_port": 443,
+      "password": "zhs000666",
       "tls": {
         "enabled": true,
-        "server_name": "321dfbc6.uir-9i6.pages.dev"
+        "server_name": "666-4sd.pages.dev"
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
         "headers": {
-          "Host": "321dfbc6.uir-9i6.pages.dev"
+          "Host": "666-4sd.pages.dev"
         }
       },
-      "_sub_ids": [
-        "13",
-        "20",
-        "26",
-        "27",
-        "29",
-        "4",
-        "9"
-      ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
       "tag": "node-10",
-      "server": "104.18.35.86",
-      "server_port": 2096,
-      "password": "123456",
-      "_dedup_key": "104.18.35.86:2096:123456:/ ",
+      "server": "104.17.22.231",
+      "server_port": 443,
+      "password": "zhs000666",
       "tls": {
         "enabled": true,
-        "server_name": "321dfbc6.uir-9i6.pages.dev"
+        "server_name": "666-4sd.pages.dev"
       },
       "transport": {
         "type": "ws",
-        "path": "/ ",
+        "path": "/?ed=2560",
         "headers": {
-          "Host": "321dfbc6.uir-9i6.pages.dev"
+          "Host": "666-4sd.pages.dev"
         }
       },
-      "_sub_ids": [
-        "110"
-      ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
       "tag": "node-11",
-      "server": "104.19.173.68",
+      "server": "104.17.22.231",
       "server_port": 443,
-      "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
+      "password": "zhs000666",
+      "_dedup_key": "104.17.22.231:443:zhs000666:/?ed=2560&proxyip=ts.hpc.tw",
       "tls": {
         "enabled": true,
-        "server_name": "azadnet-5vk.pages.dev"
+        "server_name": "666-4sd.pages.dev"
       },
       "transport": {
         "type": "ws",
-        "path": "/azadnet-5vk.pages.dev/?ed=2560&PROT_TYPE=trojan"
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
       },
-      "_last_ok_ts": 1796116955.725833,
+      "_sub_ids": [
+        "26",
+        "29"
+      ],
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
       "tag": "node-12",
-      "server": "104.19.173.68",
+      "server": "104.17.22.231",
       "server_port": 443,
-      "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
+      "password": "zhs000666",
+      "_dedup_key": "104.17.22.231:443:zhs000666:/?ed=2560",
       "tls": {
         "enabled": true,
-        "server_name": "azadnet-5vk.pages.dev"
+        "server_name": "666-4sd.pages.dev"
       },
       "transport": {
         "type": "ws",
-        "path": "/azadnet-5vk.pages.dev/?PROT_TYPE=trojan"
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
       },
-      "_last_ok_ts": 1796116955.725833,
+      "_sub_ids": [
+        "26",
+        "29",
+        "4"
+      ],
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
@@ -287,7 +292,7 @@
         "29",
         "9"
       ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
@@ -308,32 +313,12 @@
       "_sub_ids": [
         "110"
       ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
       "tag": "node-15",
-      "server": "104.21.79.17",
-      "server_port": 443,
-      "password": "790c6741-ea40-4af2-99e5-8eaf193d8acc",
-      "tls": {
-        "enabled": true,
-        "server_name": "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/tr/xgIpW572ghv1vWk0aW9?ed=2560",
-        "headers": {
-          "Host": "web-50b051-fd1a77.kingnet7dmn.biz.id"
-        }
-      },
-      "_last_ok_ts": 1796116955.725833,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-16",
       "server": "104.21.79.17",
       "server_port": 443,
       "password": "790c6741-ea40-4af2-99e5-8eaf193d8acc",
@@ -344,38 +329,20 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/tr/xgIpW572ghv1vWk0aW9?ed=2560",
-        "headers": {
-          "Host": "web-50b051-fd1a77.kingnet7dmn.biz.id"
-        }
+        "path": "/tr/xgIpW572ghv1vWk0aW9?ed=2560"
       },
       "_sub_ids": [
+        "1",
+        "13",
         "26",
         "29"
       ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
-      "tag": "node-17",
-      "server": "104.26.4.57",
-      "server_port": 443,
-      "password": "bpb-trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "kargar001.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/tr?ed=2560"
-      },
-      "_last_ok_ts": 1796116955.725833,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-18",
+      "tag": "node-16",
       "server": "104.26.4.57",
       "server_port": 443,
       "password": "bpb-trojan",
@@ -390,33 +357,18 @@
       },
       "_sub_ids": [
         "1",
+        "110",
+        "13",
         "26",
         "29",
         "300"
       ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
-      "tag": "node-19",
-      "server": "104.26.5.57",
-      "server_port": 443,
-      "password": "bpb-trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "kargar001.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/tr?ed=2560"
-      },
-      "_last_ok_ts": 1796116955.725833,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-20",
+      "tag": "node-17",
       "server": "104.26.5.57",
       "server_port": 443,
       "password": "bpb-trojan",
@@ -431,36 +383,18 @@
       },
       "_sub_ids": [
         "1",
+        "110",
+        "13",
         "26",
         "29",
         "300"
       ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
-      "tag": "node-21",
-      "server": "104.26.6.171",
-      "server_port": 443,
-      "password": "reinz",
-      "tls": {
-        "enabled": true,
-        "server_name": "tsg3.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/?ed=2560",
-        "headers": {
-          "Host": "tsg3.pages.dev"
-        }
-      },
-      "_last_ok_ts": 1796116955.725833,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-22",
+      "tag": "node-18",
       "server": "104.26.6.171",
       "server_port": 443,
       "password": "reinz",
@@ -475,6 +409,7 @@
       },
       "_sub_ids": [
         "102",
+        "110",
         "13",
         "21",
         "26",
@@ -482,12 +417,12 @@
         "29",
         "9"
       ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
-      "tag": "node-23",
+      "tag": "node-19",
       "server": "104.26.7.37",
       "server_port": 443,
       "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
@@ -507,29 +442,12 @@
         "26",
         "29"
       ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
-      "tag": "node-24",
-      "server": "172.67.71.122",
-      "server_port": 443,
-      "password": "bpb-trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "kargar001.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/tr?ed=2560"
-      },
-      "_last_ok_ts": 1796116955.725833,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-25",
+      "tag": "node-20",
       "server": "172.67.71.122",
       "server_port": 443,
       "password": "bpb-trojan",
@@ -544,36 +462,92 @@
       },
       "_sub_ids": [
         "1",
+        "110",
+        "13",
         "26",
         "29",
         "300"
       ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
-      "tag": "node-26",
-      "server": "russia.com",
+      "tag": "node-21",
+      "server": "190.93.246.83",
       "server_port": 443,
-      "password": "bpb-trojan",
+      "password": "GanNiNiangJiBai-Gun",
       "tls": {
         "enabled": true,
-        "server_name": "kargar001.pages.dev"
+        "server_name": "ganniniang-hahaha.pages.dev"
       },
       "transport": {
         "type": "ws",
-        "path": "/tr?ed=2560",
+        "path": "/",
         "headers": {
-          "Host": "kargar001.pages.dev"
+          "Host": "ganniniang-hahaha.pages.dev"
         }
       },
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
-      "tag": "node-27",
+      "tag": "node-22",
+      "server": "190.93.246.83",
+      "server_port": 443,
+      "password": "GanNiNiangJiBai-Gun",
+      "tls": {
+        "enabled": true,
+        "server_name": "ganniniang-hahaha.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "ganniniang-hahaha.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": null
+    },
+    {
+      "type": "trojan",
+      "tag": "node-23",
+      "server": "190.93.246.83",
+      "server_port": 443,
+      "password": "GanNiNiangJiBai-Gun",
+      "_dedup_key": "190.93.246.83:443:GanNiNiangJiBai-Gun:/",
+      "tls": {
+        "enabled": true,
+        "server_name": "ganniniang-hahaha.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "ganniniang-hahaha.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "1",
+        "100",
+        "104",
+        "110",
+        "13",
+        "201",
+        "26",
+        "29",
+        "3",
+        "300",
+        "9"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": null
+    },
+    {
+      "type": "trojan",
+      "tag": "node-24",
       "server": "russia.com",
       "server_port": 443,
       "password": "bpb-trojan",
@@ -589,6 +563,7 @@
       "_sub_ids": [
         "1",
         "102",
+        "110",
         "20",
         "26",
         "27",
@@ -597,32 +572,12 @@
         "4",
         "9"
       ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
-      "tag": "node-28",
-      "server": "singapore.com",
-      "server_port": 443,
-      "password": "bpb-trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "kargar001.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/tr?ed=2560",
-        "headers": {
-          "Host": "kargar001.pages.dev"
-        }
-      },
-      "_last_ok_ts": 1796116955.725833,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-29",
+      "tag": "node-25",
       "server": "singapore.com",
       "server_port": 443,
       "password": "bpb-trojan",
@@ -633,41 +588,22 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/tr?ed=2560",
-        "headers": {
-          "Host": "kargar001.pages.dev"
-        }
+        "path": "/tr?ed=2560"
       },
       "_sub_ids": [
+        "1",
         "102",
         "26",
         "27",
         "29",
         "9"
       ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
-      "tag": "node-30",
-      "server": "www.digitalocean.com",
-      "server_port": 443,
-      "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5vk.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-5vk.pages.dev/?ed=2560&PROT_TYPE=trojan"
-      },
-      "_last_ok_ts": 1796116955.725833,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-31",
+      "tag": "node-26",
       "server": "www.digitalocean.com",
       "server_port": 443,
       "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
@@ -683,203 +619,2093 @@
       "_sub_ids": [
         "319"
       ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
       "_country": null
     },
     {
       "type": "trojan",
-      "tag": "🇺🇸node-32",
-      "server": "d2fojtghndwml9.cloudfront.net",
+      "tag": "🇨🇾node-27",
+      "server": "213.111.177.107",
       "server_port": 443,
-      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "password": "zhs000666",
       "tls": {
         "enabled": true,
-        "server_name": "d2fojtghndwml9.cloudfront.net"
+        "server_name": "666-4sd.pages.dev"
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/?ed=2560",
         "headers": {
-          "Host": "d2fojtghndwml9.cloudfront.net"
+          "Host": "666-4sd.pages.dev"
         }
       },
-      "_last_ok_ts": 1796116955.725833,
-      "_country": "US"
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "CY"
     },
     {
       "type": "trojan",
-      "tag": "🇺🇸node-33",
-      "server": "d2fojtghndwml9.cloudfront.net",
+      "tag": "🇨🇾node-28",
+      "server": "213.111.177.107",
       "server_port": 443,
-      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "password": "zhs000666",
       "tls": {
         "enabled": true,
-        "server_name": "d2fojtghndwml9.cloudfront.net"
+        "server_name": "666-4sd.pages.dev"
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
         "headers": {
-          "Host": "d2fojtghndwml9.cloudfront.net"
+          "Host": "666-4sd.pages.dev"
         }
       },
-      "_last_ok_ts": 1796116955.725833,
-      "_country": "US"
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "CY"
     },
     {
       "type": "trojan",
-      "tag": "🇺🇸node-34",
-      "server": "d2fojtghndwml9.cloudfront.net",
+      "tag": "🇨🇾node-29",
+      "server": "213.111.177.107",
       "server_port": 443,
-      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
-      "_dedup_key": "d2fojtghndwml9.cloudfront.net:443:963A4918-A630-29DA-A873-093CDF8AD784:/",
+      "password": "zhs000666",
       "tls": {
         "enabled": true,
-        "server_name": "d2fojtghndwml9.cloudfront.net"
+        "server_name": "666-4sd.pages.dev"
       },
       "transport": {
         "type": "ws",
         "path": "/",
         "headers": {
-          "Host": "d2fojtghndwml9.cloudfront.net"
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "CY"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇨🇾node-30",
+      "server": "213.111.177.107",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "CY"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇨🇾node-31",
+      "server": "213.111.177.107",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "CY"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇨🇾node-32",
+      "server": "213.111.177.107",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "CY"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇨🇾node-33",
+      "server": "213.111.177.107",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "CY"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇨🇾node-34",
+      "server": "213.111.177.107",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "CY"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇨🇾node-35",
+      "server": "213.111.177.107",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "213.111.177.107:443:zhs000666:/?ed=2560",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
         }
       },
       "_sub_ids": [
-        "27"
+        "18"
       ],
-      "_last_ok_ts": 1796116955.725833,
-      "_country": "US"
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "CY"
     },
     {
       "type": "trojan",
-      "tag": "🇺🇸node-35",
-      "server": "sg.foldandflyhigh.com",
+      "tag": "🇨🇾node-36",
+      "server": "213.111.177.107",
       "server_port": 443,
-      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "password": "zhs000666",
+      "_dedup_key": "213.111.177.107:443:zhs000666:%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
       "tls": {
         "enabled": true,
-        "server_name": "sg.foldandflyhigh.com"
+        "server_name": "666-4sd.pages.dev"
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
         "headers": {
-          "Host": "sg.foldandflyhigh.com"
-        }
-      },
-      "_last_ok_ts": 1796116955.725833,
-      "_country": "US"
-    },
-    {
-      "type": "trojan",
-      "tag": "🇺🇸node-36",
-      "server": "sg.foldandflyhigh.com",
-      "server_port": 443,
-      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
-      "tls": {
-        "enabled": true,
-        "server_name": "sg.foldandflyhigh.com"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "sg.foldandflyhigh.com"
-        }
-      },
-      "_last_ok_ts": 1796116955.725833,
-      "_country": "US"
-    },
-    {
-      "type": "trojan",
-      "tag": "🇺🇸node-37",
-      "server": "sg.foldandflyhigh.com",
-      "server_port": 443,
-      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
-      "_dedup_key": "sg.foldandflyhigh.com:443:963A4918-A630-29DA-A873-093CDF8AD784:/",
-      "tls": {
-        "enabled": true,
-        "server_name": "sg.foldandflyhigh.com"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "sg.foldandflyhigh.com"
+          "Host": "666-4sd.pages.dev"
         }
       },
       "_sub_ids": [
-        "100",
-        "104",
-        "201",
         "26",
         "29"
       ],
-      "_last_ok_ts": 1796116955.725833,
-      "_country": "US"
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "CY"
     },
     {
       "type": "trojan",
-      "tag": "🇺🇸node-38",
-      "server": "sg.privatemailfiles.com",
+      "tag": "🇨🇾node-37",
+      "server": "213.111.177.107",
       "server_port": 443,
-      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "password": "zhs000666",
+      "_dedup_key": "213.111.177.107:443:zhs000666:/",
       "tls": {
         "enabled": true,
-        "server_name": "sg.privatemailfiles.com"
+        "server_name": "666-4sd.pages.dev"
       },
       "transport": {
         "type": "ws",
         "path": "/",
         "headers": {
-          "Host": "sg.privatemailfiles.com"
+          "Host": "666-4sd.pages.dev"
         }
       },
-      "_last_ok_ts": 1796116955.725833,
-      "_country": "US"
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "CY"
     },
     {
       "type": "trojan",
-      "tag": "🇺🇸node-39",
-      "server": "sg.privatemailfiles.com",
+      "tag": "🇨🇾node-38",
+      "server": "213.111.177.107",
       "server_port": 443,
-      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "password": "zhs000666",
+      "_dedup_key": "213.111.177.107:443:zhs000666:/?ed=2560&proxyip=ts.hpc.tw",
       "tls": {
         "enabled": true,
-        "server_name": "sg.privatemailfiles.com"
+        "server_name": "666-4sd.pages.dev"
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
         "headers": {
-          "Host": "sg.privatemailfiles.com"
+          "Host": "666-4sd.pages.dev"
         }
       },
-      "_last_ok_ts": 1796116955.725833,
-      "_country": "US"
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "CY"
     },
     {
       "type": "trojan",
-      "tag": "🇺🇸node-40",
-      "server": "sg.privatemailfiles.com",
+      "tag": "🇩🇪node-39",
+      "server": "164.92.228.56",
       "server_port": 443,
-      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
-      "_dedup_key": "sg.privatemailfiles.com:443:963A4918-A630-29DA-A873-093CDF8AD784:/",
+      "password": "zhs000666",
       "tls": {
         "enabled": true,
-        "server_name": "sg.privatemailfiles.com"
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "DE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇩🇪node-40",
+      "server": "164.92.228.56",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
       },
       "transport": {
         "type": "ws",
         "path": "/",
         "headers": {
-          "Host": "sg.privatemailfiles.com"
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "DE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇩🇪node-41",
+      "server": "164.92.228.56",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "DE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇩🇪node-42",
+      "server": "164.92.228.56",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "DE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇩🇪node-43",
+      "server": "164.92.228.56",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "DE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇩🇪node-44",
+      "server": "164.92.228.56",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "DE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇩🇪node-45",
+      "server": "164.92.228.56",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "164.92.228.56:443:zhs000666:/?ed=2560",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "DE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇩🇪node-46",
+      "server": "164.92.228.56",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "164.92.228.56:443:zhs000666:/",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "DE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇩🇪node-47",
+      "server": "164.92.228.56",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "164.92.228.56:443:zhs000666:/?ed=2560&proxyip=ts.hpc.tw",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "DE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇩🇪node-48",
+      "server": "195.137.226.81",
+      "server_port": 2087,
+      "password": "QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ",
+      "_dedup_key": "195.137.226.81:2087:QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ:/wss",
+      "tls": {
+        "enabled": true,
+        "server_name": "gtavi.xelviro.ir"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wss",
+        "headers": {
+          "Host": "gtavi.xelviro.ir"
+        }
+      },
+      "_sub_ids": [
+        "10"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "DE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇩🇰node-49",
+      "server": "5.249.255.116",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "DK"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇩🇰node-50",
+      "server": "5.249.255.116",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "DK"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇩🇰node-51",
+      "server": "5.249.255.116",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "DK"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇩🇰node-52",
+      "server": "5.249.255.116",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "DK"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇩🇰node-53",
+      "server": "5.249.255.116",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "5.249.255.116:443:zhs000666:/?ed=2560&proxyip=ts.hpc.tw",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "26",
+        "29"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "DK"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇩🇰node-54",
+      "server": "5.249.255.116",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "5.249.255.116:443:zhs000666:/?ed=2560",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "26",
+        "29",
+        "4"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "DK"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇫🇷node-55",
+      "server": "146.59.105.122",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "FR"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇫🇷node-56",
+      "server": "146.59.105.122",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "FR"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇫🇷node-57",
+      "server": "146.59.105.122",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "FR"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇫🇷node-58",
+      "server": "146.59.105.122",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "FR"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇫🇷node-59",
+      "server": "146.59.105.122",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "FR"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇫🇷node-60",
+      "server": "146.59.105.122",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "FR"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇫🇷node-61",
+      "server": "146.59.105.122",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "146.59.105.122:443:zhs000666:/?ed=2560",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "FR"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇫🇷node-62",
+      "server": "146.59.105.122",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "146.59.105.122:443:zhs000666:/",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "FR"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇫🇷node-63",
+      "server": "146.59.105.122",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "146.59.105.122:443:zhs000666:/?ed=2560&proxyip=ts.hpc.tw",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "FR"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇬🇪node-64",
+      "server": "94.43.238.112",
+      "server_port": 2053,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "GE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇬🇪node-65",
+      "server": "94.43.238.112",
+      "server_port": 2053,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "GE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇬🇪node-66",
+      "server": "94.43.238.112",
+      "server_port": 2053,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "GE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇬🇪node-67",
+      "server": "94.43.238.112",
+      "server_port": 2053,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "GE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇬🇪node-68",
+      "server": "94.43.238.112",
+      "server_port": 2053,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "GE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇬🇪node-69",
+      "server": "94.43.238.112",
+      "server_port": 2053,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "GE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇬🇪node-70",
+      "server": "94.43.238.112",
+      "server_port": 2053,
+      "password": "zhs000666",
+      "_dedup_key": "94.43.238.112:2053:zhs000666:%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "26",
+        "29"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "GE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇬🇪node-71",
+      "server": "94.43.238.112",
+      "server_port": 2053,
+      "password": "zhs000666",
+      "_dedup_key": "94.43.238.112:2053:zhs000666:/",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "GE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇬🇪node-72",
+      "server": "94.43.238.112",
+      "server_port": 2053,
+      "password": "zhs000666",
+      "_dedup_key": "94.43.238.112:2053:zhs000666:/?ed=2560&proxyip=ts.hpc.tw",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "GE"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-73",
+      "server": "159.65.1.74",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-74",
+      "server": "159.65.1.74",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-75",
+      "server": "159.65.1.74",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-76",
+      "server": "159.65.1.74",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-77",
+      "server": "159.65.1.74",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-78",
+      "server": "159.65.1.74",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-79",
+      "server": "159.65.1.74",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "159.65.1.74:443:zhs000666:%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "26",
+        "29"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-80",
+      "server": "159.65.1.74",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "159.65.1.74:443:zhs000666:/",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-81",
+      "server": "159.65.1.74",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "159.65.1.74:443:zhs000666:/?ed=2560&proxyip=ts.hpc.tw",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-82",
+      "server": "159.65.1.74",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "159.65.1.74:443:zhs000666:%2F",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F"
+      },
+      "_sub_ids": [
+        "26",
+        "29"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-83",
+      "server": "167.71.215.36",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-84",
+      "server": "167.71.215.36",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-85",
+      "server": "167.71.215.36",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-86",
+      "server": "167.71.215.36",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-87",
+      "server": "167.71.215.36",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-88",
+      "server": "167.71.215.36",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-89",
+      "server": "167.71.215.36",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "167.71.215.36:443:zhs000666:%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "26",
+        "29"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-90",
+      "server": "167.71.215.36",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "167.71.215.36:443:zhs000666:/",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬node-91",
+      "server": "167.71.215.36",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "167.71.215.36:443:zhs000666:/?ed=2560&proxyip=ts.hpc.tw",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "SG"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-92",
+      "server": "141.98.41.21",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-93",
+      "server": "141.98.41.21",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-94",
+      "server": "141.98.41.21",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-95",
+      "server": "141.98.41.21",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-96",
+      "server": "141.98.41.21",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-97",
+      "server": "141.98.41.21",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-98",
+      "server": "141.98.41.21",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "141.98.41.21:443:zhs000666:%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "26",
+        "29"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-99",
+      "server": "141.98.41.21",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "141.98.41.21:443:zhs000666:/",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-100",
+      "server": "141.98.41.21",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "141.98.41.21:443:zhs000666:/?ed=2560&proxyip=ts.hpc.tw",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-101",
+      "server": "141.98.41.28",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-102",
+      "server": "141.98.41.28",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-103",
+      "server": "141.98.41.28",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-104",
+      "server": "141.98.41.28",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-105",
+      "server": "141.98.41.28",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-106",
+      "server": "141.98.41.28",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-107",
+      "server": "141.98.41.28",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-108",
+      "server": "141.98.41.28",
+      "server_port": 443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-109",
+      "server": "141.98.41.28",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "141.98.41.28:443:zhs000666:/?ed=2560",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-110",
+      "server": "141.98.41.28",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "141.98.41.28:443:zhs000666:%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "26",
+        "29"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-111",
+      "server": "141.98.41.28",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "141.98.41.28:443:zhs000666:/",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-112",
+      "server": "141.98.41.28",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "141.98.41.28:443:zhs000666:/?ed=2560&proxyip=ts.hpc.tw",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-113",
+      "server": "162.141.123.190",
+      "server_port": 8443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-114",
+      "server": "162.141.123.190",
+      "server_port": 8443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-115",
+      "server": "162.141.123.190",
+      "server_port": 8443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-116",
+      "server": "162.141.123.190",
+      "server_port": 8443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-117",
+      "server": "162.141.123.190",
+      "server_port": 8443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-118",
+      "server": "162.141.123.190",
+      "server_port": 8443,
+      "password": "zhs000666",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-119",
+      "server": "162.141.123.190",
+      "server_port": 8443,
+      "password": "zhs000666",
+      "_dedup_key": "162.141.123.190:8443:zhs000666:%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "26",
+        "29"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-120",
+      "server": "162.141.123.190",
+      "server_port": 8443,
+      "password": "zhs000666",
+      "_dedup_key": "162.141.123.190:8443:zhs000666:/",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-121",
+      "server": "162.141.123.190",
+      "server_port": 8443,
+      "password": "zhs000666",
+      "_dedup_key": "162.141.123.190:8443:zhs000666:/?ed=2560&proxyip=ts.hpc.tw",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
+        }
+      },
+      "_sub_ids": [
+        "18"
+      ],
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-122",
+      "server": "172.66.0.118",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "172.66.0.118:443:zhs000666:/?ed=2560&proxyip=ts.hpc.tw",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&proxyip=ts.hpc.tw",
+        "headers": {
+          "Host": "666-4sd.pages.dev"
         }
       },
       "_sub_ids": [
         "27"
       ],
-      "_last_ok_ts": 1796116955.725833,
+      "_last_ok_ts": 1796198230.60598,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-123",
+      "server": "172.66.0.118",
+      "server_port": 443,
+      "password": "zhs000666",
+      "_dedup_key": "172.66.0.118:443:zhs000666:/",
+      "tls": {
+        "enabled": true,
+        "server_name": "666-4sd.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      },
+      "_sub_ids": [
+        "26",
+        "29"
+      ],
+      "_last_ok_ts": 1796198230.60598,
       "_country": "US"
     }
   ]
