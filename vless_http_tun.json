@@ -116,13 +116,7 @@
       "outbounds": [
         "auto",
         "🇩🇪node-1",
-        "🇩🇪node-2",
-        "🇩🇪node-3",
-        "🇩🇪node-4",
-        "🇫🇮node-5",
-        "🇬🇧node-6",
-        "🇳🇱node-7",
-        "🇳🇱node-8"
+        "🇹🇷node-2"
       ],
       "default": "auto"
     },
@@ -131,13 +125,7 @@
       "tag": "auto",
       "outbounds": [
         "🇩🇪node-1",
-        "🇩🇪node-2",
-        "🇩🇪node-3",
-        "🇩🇪node-4",
-        "🇫🇮node-5",
-        "🇬🇧node-6",
-        "🇳🇱node-7",
-        "🇳🇱node-8"
+        "🇹🇷node-2"
       ],
       "url": "http://connectivitycheck.gstatic.com/generate_204",
       "interval": "10m",
@@ -146,21 +134,7 @@
     {
       "type": "vless",
       "tag": "🇩🇪node-1",
-      "server": "159.89.8.38",
-      "server_port": 443,
-      "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
-      "transport": {
-        "type": "http",
-        "host": [
-          "store.steampowered.com"
-        ],
-        "path": "/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪node-2",
-      "server": "161.35.74.112",
+      "server": "159.223.27.112",
       "server_port": 443,
       "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
       "transport": {
@@ -173,84 +147,14 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪node-3",
-      "server": "164.90.190.237",
-      "server_port": 443,
-      "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
+      "tag": "🇹🇷node-2",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 1000,
+      "uuid": "86bf4327-e189-45f3-a5e2-9bdcd8d23e7c",
       "transport": {
         "type": "http",
         "host": [
-          "fast.com"
-        ],
-        "path": "/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪node-4",
-      "server": "64.226.66.122",
-      "server_port": 443,
-      "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
-      "transport": {
-        "type": "http",
-        "host": [
-          "fast.com"
-        ],
-        "path": "/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮node-5",
-      "server": "2.29.221.253",
-      "server_port": 443,
-      "uuid": "51b1595c-a1d1-4b11-b2de-535a72e04b12",
-      "transport": {
-        "type": "http",
-        "host": [
-          "play.google.com"
-        ],
-        "path": "/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧node-6",
-      "server": "64.227.35.235",
-      "server_port": 443,
-      "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
-      "transport": {
-        "type": "http",
-        "host": [
-          "fast.com"
-        ],
-        "path": "/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇳🇱node-7",
-      "server": "142.93.228.156",
-      "server_port": 443,
-      "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
-      "transport": {
-        "type": "http",
-        "host": [
-          "fast.com"
-        ],
-        "path": "/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇳🇱node-8",
-      "server": "167.172.35.223",
-      "server_port": 443,
-      "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
-      "transport": {
-        "type": "http",
-        "host": [
-          "store.steampowered.com"
+          "support-shield.nvidia.it"
         ],
         "path": "/"
       }
