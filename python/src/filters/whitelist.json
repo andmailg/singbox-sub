@@ -238505,6 +238505,140 @@
             }
           }
         }
+      },
+      {
+        "key": "188.114.97.3:8443:60441548-b68e-43b2-8191-e3b884be4b3c:/lMnsZUN4/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-136",
+          "server": "188.114.97.3",
+          "server_port": 8443,
+          "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/lMnsZUN4/",
+            "headers": {
+              "Host": "v2ray1.dozapp.xyz"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "v2ray1.dozapp.xyz",
+            "insecure": false
+          }
+        }
+      },
+      {
+        "key": "188.114.97.6:8443:60441548-b68e-43b2-8191-e3b884be4b3c:/lMnsZUN4/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-138",
+          "server": "188.114.97.6",
+          "server_port": 8443,
+          "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/lMnsZUN4/",
+            "headers": {
+              "Host": "v2ray1.dozapp.xyz"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "v2ray1.dozapp.xyz",
+            "insecure": false,
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          }
+        }
+      },
+      {
+        "key": "192.9.250.241:443:ee716238-0808-4db5-a6be-145dab475114:/linkvws",
+        "node": {
+          "type": "vmess",
+          "tag": "node-145",
+          "server": "192.9.250.241",
+          "server_port": 443,
+          "uuid": "ee716238-0808-4db5-a6be-145dab475114",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/linkvws",
+            "headers": {
+              "Host": "avgobeat.org"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "avgobeat.org",
+            "insecure": false
+          }
+        }
+      },
+      {
+        "key": "39.108.113.127:10086:256eef44-c312-41fd-b9b4-48c329744fee:/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-163",
+          "server": "39.108.113.127",
+          "server_port": 10086,
+          "uuid": "256eef44-c312-41fd-b9b4-48c329744fee",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/"
+          }
+        }
+      },
+      {
+        "key": "sg-vm.5577472.xyz:443:367d1b1c-65b0-4b6c-a969-6eabc66e5824:/vmess-argo?ed=2560",
+        "node": {
+          "type": "vmess",
+          "tag": "node-298",
+          "server": "sg-vm.5577472.xyz",
+          "server_port": 443,
+          "uuid": "367d1b1c-65b0-4b6c-a969-6eabc66e5824",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/vmess-argo?ed=2560",
+            "headers": {
+              "Host": "sg-vm.5577472.xyz"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "sg-vm.5577472.xyz",
+            "insecure": false
+          }
+        }
+      },
+      {
+        "key": "104.25.0.1:8443:60441548-b68e-43b2-8191-e3b884be4b3c:/lMnsZUN4/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-46",
+          "server": "104.25.0.1",
+          "server_port": 8443,
+          "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/lMnsZUN4/",
+            "headers": {
+              "Host": "v2ray1.dozapp.xyz"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "v2ray1.dozapp.xyz",
+            "insecure": false
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -242890,5 +243024,5 @@
       }
     ]
   },
-  "updated": "2026-12-02T07:59:22Z"
+  "updated": "2026-12-02T16:18:52Z"
 }
