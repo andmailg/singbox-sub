@@ -244951,6 +244951,156 @@
             }
           }
         }
+      },
+      {
+        "key": "120.48.133.162:10086:a063d297-c577-433d-964f-74dec8287326:/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-62",
+          "server": "120.48.133.162",
+          "server_port": 10086,
+          "uuid": "a063d297-c577-433d-964f-74dec8287326",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/"
+          }
+        }
+      },
+      {
+        "key": "199.181.197.1:443:6a89a215-22bf-4bd7-9642-b95b2e09583a:/hls/cctv5phd.m3u8",
+        "node": {
+          "type": "vmess",
+          "tag": "node-177",
+          "server": "199.181.197.1",
+          "server_port": 443,
+          "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/hls/cctv5phd.m3u8",
+            "headers": {
+              "Host": "guanwang.awsno.com"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "guanwang.awsno.com",
+            "insecure": false
+          }
+        }
+      },
+      {
+        "key": "204.28.128.85:443:ee716238-0808-4db5-a6be-145dab475114:/linkvws",
+        "node": {
+          "type": "vmess",
+          "tag": "node-179",
+          "server": "204.28.128.85",
+          "server_port": 443,
+          "uuid": "ee716238-0808-4db5-a6be-145dab475114",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/linkvws",
+            "headers": {
+              "Host": "avgobeat.org"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "avgobeat.org",
+            "insecure": false
+          }
+        }
+      },
+      {
+        "key": "b3z1a.xiaoyan.io:16622:40c97604-fae8-42cb-9c65-032432047f87:/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-267",
+          "server": "b3z1a.xiaoyan.io",
+          "server_port": 16622,
+          "uuid": "40c97604-fae8-42cb-9c65-032432047f87",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/",
+            "headers": {
+              "Host": "52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com"
+            }
+          }
+        }
+      },
+      {
+        "key": "b3z1a.xiaoyan.io:16632:40c97604-fae8-42cb-9c65-032432047f87:/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-268",
+          "server": "b3z1a.xiaoyan.io",
+          "server_port": 16632,
+          "uuid": "40c97604-fae8-42cb-9c65-032432047f87",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/",
+            "headers": {
+              "Host": "52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com"
+            }
+          }
+        }
+      },
+      {
+        "key": "170.239.86.176:40708:53005ac8-eed1-4e32-8183-7152e099877a:/arki?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM?ed=2048",
+        "node": {
+          "type": "vmess",
+          "tag": "node-115",
+          "server": "170.239.86.176",
+          "server_port": 40708,
+          "uuid": "53005ac8-eed1-4e32-8183-7152e099877a",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/arki?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM?ed=2048"
+          }
+        }
+      },
+      {
+        "key": "104.18.37.116:8443:60441548-b68e-43b2-8191-e3b884be4b3c:/lMnsZUN4/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-23",
+          "server": "104.18.37.116",
+          "server_port": 8443,
+          "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/lMnsZUN4/",
+            "headers": {
+              "Host": "v2ray1.dozapp.xyz"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "v2ray1.dozapp.xyz",
+            "insecure": false
+          }
+        }
+      },
+      {
+        "key": "170.239.86.176:40708:53005ac8-eed1-4e32-8183-7152e099877a:/arki",
+        "node": {
+          "type": "vmess",
+          "tag": "node-106",
+          "server": "170.239.86.176",
+          "server_port": 40708,
+          "uuid": "53005ac8-eed1-4e32-8183-7152e099877a",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/arki"
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -249476,5 +249626,5 @@
       }
     ]
   },
-  "updated": "2026-12-04T10:30:15Z"
+  "updated": "2026-12-04T13:30:18Z"
 }
