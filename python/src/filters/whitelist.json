@@ -177914,6 +177914,24 @@
             "path": "/"
           }
         }
+      },
+      {
+        "key": "104.17.128.1:2096:auto:/",
+        "node": {
+          "type": "trojan",
+          "tag": "node-2",
+          "server": "104.17.128.1",
+          "server_port": 2096,
+          "password": "auto",
+          "tls": {
+            "enabled": true,
+            "server_name": "azadnet-5o5.pages.dev"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/"
+          }
+        }
       }
     ],
     "trojan_grpc": [
@@ -250728,5 +250746,5 @@
       }
     ]
   },
-  "updated": "2026-12-04T14:18:51Z"
+  "updated": "2026-12-04T19:01:50Z"
 }

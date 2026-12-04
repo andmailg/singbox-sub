@@ -1,54 +1,10 @@
 {
   "_asn_key": "a5fc5701fb167280",
-  "last_tested": "2026-12-04T08:45:33Z",
+  "last_tested": "2026-12-04T19:01:49Z",
   "nodes": [
     {
       "type": "trojan",
       "tag": "node-1",
-      "server": "104.17.0.1",
-      "server_port": 8443,
-      "password": "trojan",
-      "_dedup_key": "104.17.0.1:8443:trojan:/",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "longwanghen.pages.dev"
-        }
-      },
-      "_sub_ids": [
-        "27"
-      ],
-      "_last_ok_ts": 1796373854.349728,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-2",
-      "server": "104.17.128.1",
-      "server_port": 2096,
-      "password": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5o5.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-5o5.pages.dev/?ed=2560",
-        "headers": {
-          "Host": "azadnet-5o5.pages.dev"
-        }
-      },
-      "_last_ok_ts": 1796373854.349728,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-3",
       "server": "104.17.128.1",
       "server_port": 2096,
       "password": "auto",
@@ -60,236 +16,34 @@
         "type": "ws",
         "path": "/azadnet-5o5.pages.dev/"
       },
-      "_last_ok_ts": 1796373854.349728,
+      "_last_ok_ts": 1796410823.484108,
       "_country": null
     },
     {
       "type": "trojan",
-      "tag": "node-4",
-      "server": "104.18.12.229",
-      "server_port": 8443,
-      "password": "trojan",
+      "tag": "node-2",
+      "server": "104.17.128.1",
+      "server_port": 2096,
+      "password": "auto",
+      "_dedup_key": "104.17.128.1:2096:auto:/",
       "tls": {
         "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      },
-      "_last_ok_ts": 1796373854.349728,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-5",
-      "server": "104.18.12.229",
-      "server_port": 8443,
-      "password": "trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      },
-      "_last_ok_ts": 1796373854.349728,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-6",
-      "server": "104.18.12.229",
-      "server_port": 8443,
-      "password": "trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      },
-      "_last_ok_ts": 1796373854.349728,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-7",
-      "server": "104.18.12.229",
-      "server_port": 8443,
-      "password": "trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      },
-      "_last_ok_ts": 1796373854.349728,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-8",
-      "server": "104.18.12.229",
-      "server_port": 8443,
-      "password": "trojan",
-      "_dedup_key": "104.18.12.229:8443:trojan:/",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
+        "server_name": "azadnet-5o5.pages.dev"
       },
       "transport": {
         "type": "ws",
         "path": "/"
       },
       "_sub_ids": [
-        "13",
-        "205",
-        "21",
         "26",
-        "29",
-        "4",
-        "9"
+        "29"
       ],
-      "_last_ok_ts": 1796373854.349728,
+      "_last_ok_ts": 1796410823.484108,
       "_country": null
     },
     {
       "type": "trojan",
-      "tag": "node-9",
-      "server": "104.18.35.86",
-      "server_port": 8443,
-      "password": "trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "longwanghen.pages.dev"
-        }
-      },
-      "_last_ok_ts": 1796373854.349728,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-10",
-      "server": "104.18.35.86",
-      "server_port": 8443,
-      "password": "trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "longwanghen.pages.dev"
-        }
-      },
-      "_last_ok_ts": 1796373854.349728,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-11",
-      "server": "104.18.35.86",
-      "server_port": 8443,
-      "password": "trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "longwanghen.pages.dev"
-        }
-      },
-      "_last_ok_ts": 1796373854.349728,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-12",
-      "server": "104.18.35.86",
-      "server_port": 8443,
-      "password": "trojan",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "longwanghen.pages.dev"
-        }
-      },
-      "_last_ok_ts": 1796373854.349728,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-13",
-      "server": "104.18.35.86",
-      "server_port": 8443,
-      "password": "trojan",
-      "_dedup_key": "104.18.35.86:8443:trojan:/",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      },
-      "_sub_ids": [
-        "13",
-        "21",
-        "26",
-        "29",
-        "4",
-        "9"
-      ],
-      "_last_ok_ts": 1796373854.349728,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-14",
-      "server": "104.26.6.171",
-      "server_port": 443,
-      "password": "reinz",
-      "_dedup_key": "104.26.6.171:443:reinz:/?ed=2560",
-      "tls": {
-        "enabled": true,
-        "server_name": "tsg3.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/?ed=2560"
-      },
-      "_sub_ids": [
-        "110",
-        "26",
-        "27"
-      ],
-      "_last_ok_ts": 1796373854.349728,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-15",
+      "tag": "node-3",
       "server": "104.26.7.37",
       "server_port": 443,
       "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
@@ -304,61 +58,7 @@
           "Host": "azadnet-4tt.pages.dev"
         }
       },
-      "_last_ok_ts": 1796373854.349728,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-16",
-      "server": "172.64.153.61",
-      "server_port": 8443,
-      "password": "trojan",
-      "_dedup_key": "172.64.153.61:8443:trojan:/",
-      "tls": {
-        "enabled": true,
-        "server_name": "longwanghen.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      },
-      "_sub_ids": [
-        "27"
-      ],
-      "_last_ok_ts": 1796373854.349728,
-      "_country": null
-    },
-    {
-      "type": "trojan",
-      "tag": "node-17",
-      "server": "190.93.246.83",
-      "server_port": 443,
-      "password": "GanNiNiangJiBai-Gun",
-      "_dedup_key": "190.93.246.83:443:GanNiNiangJiBai-Gun:/",
-      "tls": {
-        "enabled": true,
-        "server_name": "ganniniang-hahaha.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "ganniniang-hahaha.pages.dev"
-        }
-      },
-      "_sub_ids": [
-        "1",
-        "100",
-        "104",
-        "110",
-        "201",
-        "21",
-        "26",
-        "27",
-        "29",
-        "300"
-      ],
-      "_last_ok_ts": 1796373854.349728,
+      "_last_ok_ts": 1796410823.484108,
       "_country": null
     }
   ]
