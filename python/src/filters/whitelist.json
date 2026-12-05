@@ -252522,6 +252522,29 @@
             "insecure": false
           }
         }
+      },
+      {
+        "key": "47.86.90.31:443:234a80412b4d44a3a8d8523cbfd58dc4:/ws-vmess",
+        "node": {
+          "type": "vmess",
+          "tag": "node-208",
+          "server": "47.86.90.31",
+          "server_port": 443,
+          "uuid": "234a80412b4d44a3a8d8523cbfd58dc4",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/ws-vmess",
+            "headers": {
+              "Host": "bywxdhirqkjj8xaz.v.3dns.vip"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "bywxdhirqkjj8xaz.v.3dns.vip",
+            "insecure": false
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -257145,5 +257168,5 @@
       }
     ]
   },
-  "updated": "2026-12-05T14:46:56Z"
+  "updated": "2026-12-05T18:52:18Z"
 }
