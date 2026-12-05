@@ -164725,6 +164725,103 @@
             "service_name": "WOFNSzCcoVH9g5t0EwoIXDVs"
           }
         }
+      },
+      {
+        "key": "es.vilarisvpn.com:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-281",
+          "server": "es.vilarisvpn.com",
+          "server_port": 443,
+          "uuid": "9b02fc4a-f9c1-4012-bb20-fff18b41ccea",
+          "tls": {
+            "enabled": true,
+            "server_name": "es.vilarisvpn.com",
+            "reality": {
+              "enabled": true,
+              "public_key": "c316piyXrzqkE8pyYJ53-b7aCOD6jCntt2-My8EqXAE",
+              "short_id": "f5156a058584490a"
+            },
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "GunService"
+          }
+        }
+      },
+      {
+        "key": "zzz.66-02.kdns.fr:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-325",
+          "server": "zzz.66-02.kdns.fr",
+          "server_port": 443,
+          "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+          "tls": {
+            "enabled": true,
+            "server_name": "zzz.66-02.kdns.fr",
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ],
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "h7T8PrjRuTRhenY9KLDNo"
+          }
+        }
+      },
+      {
+        "key": "0.1127-05.ccwu.cc:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-1",
+          "server": "0.1127-05.ccwu.cc",
+          "server_port": 443,
+          "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+          "tls": {
+            "enabled": true,
+            "server_name": "0.1127-05.ccwu.cc",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "h7T8PrjRuTRhenY9KLDNo"
+          }
+        }
+      },
+      {
+        "key": "5.1127-05.ccwu.cc:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-190",
+          "server": "5.1127-05.ccwu.cc",
+          "server_port": 443,
+          "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+          "tls": {
+            "enabled": true,
+            "server_name": "5.1127-05.ccwu.cc",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "h7T8PrjRuTRhenY9KLDNo"
+          }
+        }
       }
     ],
     "trojan_ws": [
@@ -255299,5 +255396,5 @@
       }
     ]
   },
-  "updated": "2026-12-05T08:07:56Z"
+  "updated": "2026-12-05T08:14:02Z"
 }
