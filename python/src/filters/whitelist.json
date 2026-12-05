@@ -181813,6 +181813,24 @@
             "service_name": "vpn-status"
           }
         }
+      },
+      {
+        "key": "31.77.138.33:443:dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w:ajv",
+        "node": {
+          "type": "trojan",
+          "tag": "node-2",
+          "server": "31.77.138.33",
+          "server_port": 443,
+          "password": "dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w",
+          "tls": {
+            "enabled": true,
+            "server_name": "fl.global-cdn.org"
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "ajv"
+          }
+        }
       }
     ],
     "vless_ws": [
@@ -254628,5 +254646,5 @@
       }
     ]
   },
-  "updated": "2026-12-05T02:24:59Z"
+  "updated": "2026-12-05T02:25:07Z"
 }
