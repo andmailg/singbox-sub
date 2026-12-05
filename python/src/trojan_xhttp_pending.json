@@ -1,6 +1,50 @@
 {
-  "last_updated": "2026-12-04T22:42:02Z",
+  "last_updated": "2026-12-05T08:21:21Z",
   "nodes": [
+    {
+      "type": "trojan",
+      "tag": "node-2",
+      "server": "ir8.jetpingnet.com",
+      "server_port": 2104,
+      "password": "Q2N72BKBByXWys3xXi2BKv-VwSEpPypQ",
+      "_dedup_key": "ir8.jetpingnet.com:2104:Q2N72BKBByXWys3xXi2BKv-VwSEpPypQ:/",
+      "tls": {
+        "enabled": true,
+        "server_name": "dl.jetpingnet.com"
+      },
+      "transport": {
+        "type": "xhttp",
+        "path": "/",
+        "mode": "stream-up"
+      },
+      "_sub_ids": [
+        "1",
+        "100",
+        "104",
+        "201",
+        "26",
+        "29",
+        "300"
+      ],
+      "_pending_since": 1796458878.351652
+    },
+    {
+      "type": "trojan",
+      "tag": "node-1",
+      "server": "89.127.217.191",
+      "server_port": 443,
+      "password": "lj6SSpygscls3HEo",
+      "tls": {
+        "enabled": true,
+        "server_name": "poland.alpacalounge.com"
+      },
+      "transport": {
+        "type": "xhttp",
+        "path": "/api/main/auto",
+        "mode": "auto"
+      },
+      "_pending_since": 1796458878.351652
+    },
     {
       "type": "trojan",
       "tag": "node-1",
