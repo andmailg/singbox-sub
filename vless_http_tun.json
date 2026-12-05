@@ -115,9 +115,13 @@
       "tag": "proxy-out",
       "outbounds": [
         "auto",
-        "🇩🇪node-1",
-        "🇸🇪node-2",
-        "🇹🇷node-3"
+        "🇹🇷node-1",
+        "🇹🇷node-2",
+        "🇹🇷node-3",
+        "🇹🇷node-4",
+        "🇹🇷node-5",
+        "🇹🇷node-6",
+        "🇹🇷node-7"
       ],
       "default": "auto"
     },
@@ -125,9 +129,13 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪node-1",
-        "🇸🇪node-2",
-        "🇹🇷node-3"
+        "🇹🇷node-1",
+        "🇹🇷node-2",
+        "🇹🇷node-3",
+        "🇹🇷node-4",
+        "🇹🇷node-5",
+        "🇹🇷node-6",
+        "🇹🇷node-7"
       ],
       "url": "http://connectivitycheck.gstatic.com/generate_204",
       "interval": "10m",
@@ -135,28 +143,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪node-1",
-      "server": "radio.al.paxaro.ir",
-      "server_port": 2082,
-      "uuid": "c88e3f12-ad4a-4960-8a81-eecd2289b128",
+      "tag": "🇹🇷node-1",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 1000,
+      "uuid": "86bf4327-e189-45f3-a5e2-9bdcd8d23e7c",
       "transport": {
         "type": "http",
         "host": [
-          "play.google.com"
+          "support-shield.nvidia.it"
         ],
         "path": "/"
       }
     },
     {
       "type": "vless",
-      "tag": "🇸🇪node-2",
-      "server": "radiio.iranseda.ir.paxaro.ir",
-      "server_port": 2082,
-      "uuid": "c88e3f12-ad4a-4960-8a81-eecd2289b128",
+      "tag": "🇹🇷node-2",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 1000,
+      "uuid": "7bb11f73-ea48-499f-b88c-7bd0258ea7b1",
       "transport": {
         "type": "http",
         "host": [
-          "play.google.com"
+          "support-shield.nvidia.it"
         ],
         "path": "/"
       }
@@ -166,7 +174,63 @@
       "tag": "🇹🇷node-3",
       "server": "tr.subscriptionservice.ir",
       "server_port": 1000,
+      "uuid": "86bf4327-e189-45f3-a5e2-9bdcd8d23e7c",
+      "transport": {
+        "type": "http",
+        "host": [
+          "support-shield.nvidia.it"
+        ],
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷node-4",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 1000,
       "uuid": "7bb11f73-ea48-499f-b88c-7bd0258ea7b1",
+      "transport": {
+        "type": "http",
+        "host": [
+          "support-shield.nvidia.it"
+        ],
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷node-5",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 1000,
+      "uuid": "7bb11f73-ea48-499f-b88c-7bd0258ea7b1",
+      "transport": {
+        "type": "http",
+        "host": [
+          "support-shield.nvidia.it"
+        ],
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷node-6",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 1000,
+      "uuid": "128e22af-90cf-48e7-aec3-9dbf099e7ab3",
+      "transport": {
+        "type": "http",
+        "host": [
+          "support-shield.nvidia.it"
+        ],
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷node-7",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 1000,
+      "uuid": "86bf4327-e189-45f3-a5e2-9bdcd8d23e7c",
       "transport": {
         "type": "http",
         "host": [
