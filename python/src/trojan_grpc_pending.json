@@ -1,6 +1,38 @@
 {
-  "last_updated": "2026-12-06T07:22:01Z",
+  "last_updated": "2026-12-06T18:43:06Z",
   "nodes": [
+    {
+      "type": "trojan",
+      "tag": "node-5",
+      "server": "84.32.185.8",
+      "server_port": 20455,
+      "password": "2825c5db-45a2-4ee1-a6d7-122ab188e6f8",
+      "tls": {
+        "enabled": true,
+        "server_name": "w-mebel.pro"
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "vpn-status"
+      },
+      "_pending_since": 1796582579.640567
+    },
+    {
+      "type": "trojan",
+      "tag": "node-2",
+      "server": "31.77.138.33",
+      "server_port": 443,
+      "password": "dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w",
+      "tls": {
+        "enabled": true,
+        "server_name": "fl.global-cdn.org"
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "ajv"
+      },
+      "_pending_since": 1796582579.640567
+    },
     {
       "type": "trojan",
       "tag": "node-5",
@@ -919,54 +951,6 @@
         "service_name": "trgrpc"
       },
       "_pending_since": 1795736867.569886
-    },
-    {
-      "type": "trojan",
-      "tag": "node-18",
-      "server": "217.78.237.118",
-      "server_port": 8447,
-      "password": "jCpBEnDOnqJ7J36rdoJ_cYvrKK5ErK9H",
-      "tls": {
-        "enabled": true,
-        "server_name": "imgffbf.static.tv-av.fun"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      },
-      "_pending_since": 1795705488.690554
-    },
-    {
-      "type": "trojan",
-      "tag": "node-1",
-      "server": "170.168.5.123",
-      "server_port": 8228,
-      "password": "HAB6WFjL2pKev0cN3ML1hz6V4pj1_S00",
-      "tls": {
-        "enabled": true,
-        "server_name": "nl100.marshonet.store"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "trgrpc"
-      },
-      "_pending_since": 1795705488.690554
-    },
-    {
-      "type": "trojan",
-      "tag": "node-3",
-      "server": "sw100.marshonet.store",
-      "server_port": 8228,
-      "password": "pHLdtRnEC5stYZvt9GqMyMYx215AskPW",
-      "tls": {
-        "enabled": true,
-        "server_name": "sw100.marshonet.store"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "trgrpc"
-      },
-      "_pending_since": 1795705488.690554
     }
   ]
 }
