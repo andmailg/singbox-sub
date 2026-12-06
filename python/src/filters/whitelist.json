@@ -190692,6 +190692,90 @@
             }
           }
         }
+      },
+      {
+        "key": "pme.acon-script.store:443:DEVV-ACON:/acon-trojan-ws",
+        "node": {
+          "type": "trojan",
+          "tag": "node-125",
+          "server": "pme.acon-script.store",
+          "server_port": 443,
+          "password": "DEVV-ACON",
+          "tls": {
+            "enabled": true,
+            "server_name": "pme.acon-script.store"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/acon-trojan-ws",
+            "headers": {
+              "Host": "pme.acon-script.store"
+            }
+          }
+        }
+      },
+      {
+        "key": "zephyr-tw2.bpca2026.top:443:2c366360-0333-4738-9423-6d5b378e3594:/images",
+        "node": {
+          "type": "trojan",
+          "tag": "node-141",
+          "server": "zephyr-tw2.bpca2026.top",
+          "server_port": 443,
+          "password": "2c366360-0333-4738-9423-6d5b378e3594",
+          "tls": {
+            "enabled": true,
+            "server_name": "zephyr-tw2.bpca2026.top"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/images",
+            "headers": {
+              "Host": "zephyr-tw2.bpca2026.top"
+            }
+          }
+        }
+      },
+      {
+        "key": "zhilegelian2.bpca2026.top:443:2c366360-0333-4738-9423-6d5b378e3594:/images",
+        "node": {
+          "type": "trojan",
+          "tag": "node-143",
+          "server": "zhilegelian2.bpca2026.top",
+          "server_port": 443,
+          "password": "2c366360-0333-4738-9423-6d5b378e3594",
+          "tls": {
+            "enabled": true,
+            "server_name": "zhilegelian2.bpca2026.top"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/images",
+            "headers": {
+              "Host": "zhilegelian2.bpca2026.top"
+            }
+          }
+        }
+      },
+      {
+        "key": "zhilegelian444.bpca2026.top:443:2c366360-0333-4738-9423-6d5b378e3594:/images",
+        "node": {
+          "type": "trojan",
+          "tag": "node-144",
+          "server": "zhilegelian444.bpca2026.top",
+          "server_port": 443,
+          "password": "2c366360-0333-4738-9423-6d5b378e3594",
+          "tls": {
+            "enabled": true,
+            "server_name": "zhilegelian444.bpca2026.top"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/images",
+            "headers": {
+              "Host": "zhilegelian444.bpca2026.top"
+            }
+          }
+        }
       }
     ],
     "trojan_grpc": [
@@ -264253,5 +264337,5 @@
       }
     ]
   },
-  "updated": "2026-12-06T18:42:16Z"
+  "updated": "2026-12-06T18:44:26Z"
 }
