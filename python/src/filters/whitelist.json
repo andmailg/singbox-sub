@@ -192511,6 +192511,24 @@
             }
           }
         }
+      },
+      {
+        "key": "5.249.255.116:443:zhs000666:/",
+        "node": {
+          "type": "trojan",
+          "tag": "node-102",
+          "server": "5.249.255.116",
+          "server_port": 443,
+          "password": "zhs000666",
+          "tls": {
+            "enabled": true,
+            "server_name": "666-4sd.pages.dev"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/"
+          }
+        }
       }
     ],
     "trojan_grpc": [
@@ -266151,5 +266169,5 @@
       }
     ]
   },
-  "updated": "2026-12-06T23:17:10Z"
+  "updated": "2026-12-07T01:52:57Z"
 }
