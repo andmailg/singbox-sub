@@ -115,11 +115,7 @@
       "tag": "proxy-out",
       "outbounds": [
         "auto",
-        "🇫🇮node-1",
-        "🇫🇮node-2",
-        "🇫🇮node-3",
-        "🇫🇮node-4",
-        "🇫🇮node-5"
+        "🇩🇪node-1"
       ],
       "default": "auto"
     },
@@ -127,11 +123,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮node-1",
-        "🇫🇮node-2",
-        "🇫🇮node-3",
-        "🇫🇮node-4",
-        "🇫🇮node-5"
+        "🇩🇪node-1"
       ],
       "url": "http://connectivitycheck.gstatic.com/generate_204",
       "interval": "10m",
@@ -139,77 +131,17 @@
     },
     {
       "type": "trojan",
-      "tag": "🇫🇮node-1",
-      "server": "31.77.138.33",
+      "tag": "🇩🇪node-1",
+      "server": "31.77.12.218",
       "server_port": 443,
-      "password": "dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w",
+      "password": "TNHkWRuVd_uhuxoHX9pBwXJ7kukoSQ8-",
       "tls": {
         "enabled": true,
-        "server_name": "fl.global-cdn.org"
+        "server_name": "stream-game.ai-prom.cloud"
       },
       "transport": {
         "type": "grpc",
-        "service_name": "ajv"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇫🇮node-2",
-      "server": "31.77.138.33",
-      "server_port": 443,
-      "password": "dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w",
-      "tls": {
-        "enabled": true,
-        "server_name": "fl.global-cdn.org"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "ajv"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇫🇮node-3",
-      "server": "31.77.138.33",
-      "server_port": 443,
-      "password": "dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w",
-      "tls": {
-        "enabled": true,
-        "server_name": "fl.global-cdn.org"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "ajv"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇫🇮node-4",
-      "server": "31.77.138.33",
-      "server_port": 443,
-      "password": "dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w",
-      "tls": {
-        "enabled": true,
-        "server_name": "fl.global-cdn.org"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "ajv"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇫🇮node-5",
-      "server": "31.77.138.33",
-      "server_port": 443,
-      "password": "dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w",
-      "tls": {
-        "enabled": true,
-        "server_name": "fl.global-cdn.org"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "ajv"
+        "service_name": "trgrpc"
       }
     }
   ],
