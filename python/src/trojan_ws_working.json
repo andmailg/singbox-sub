@@ -1,6 +1,6 @@
 {
   "_asn_key": "a5fc5701fb167280",
-  "last_tested": "2026-12-07T16:56:52Z",
+  "last_tested": "2026-12-08T06:46:23Z",
   "nodes": [
     {
       "type": "trojan",
@@ -19,7 +19,7 @@
           "Host": "azadnet-5o5.pages.dev"
         }
       },
-      "_last_ok_ts": 1796662511.377297,
+      "_last_ok_ts": 1796712276.133154,
       "_country": null
     },
     {
@@ -36,7 +36,7 @@
         "type": "ws",
         "path": "/azadnet-5o5.pages.dev/"
       },
-      "_last_ok_ts": 1796662511.377297,
+      "_last_ok_ts": 1796712276.133154,
       "_country": null
     },
     {
@@ -58,12 +58,80 @@
         "26",
         "29"
       ],
-      "_last_ok_ts": 1796662511.377297,
+      "_last_ok_ts": 1796712276.133154,
       "_country": null
     },
     {
       "type": "trojan",
       "tag": "node-4",
+      "server": "104.19.173.68",
+      "server_port": 443,
+      "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
+      "tls": {
+        "enabled": true,
+        "server_name": "azadnet-5vk.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/azadnet-5vk.pages.dev/?ed=2560&PROT_TYPE=trojan"
+      },
+      "_last_ok_ts": 1796712276.133154,
+      "_country": null
+    },
+    {
+      "type": "trojan",
+      "tag": "node-5",
+      "server": "104.19.173.68",
+      "server_port": 443,
+      "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
+      "tls": {
+        "enabled": true,
+        "server_name": "azadnet-5vk.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/azadnet-5vk.pages.dev/?PROT_TYPE=trojan"
+      },
+      "_last_ok_ts": 1796712276.133154,
+      "_country": null
+    },
+    {
+      "type": "trojan",
+      "tag": "node-6",
+      "server": "104.19.173.68",
+      "server_port": 443,
+      "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
+      "tls": {
+        "enabled": true,
+        "server_name": "azadnet-5vk.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/azadnet-5vk.pages.dev/?ed=2560&PROT_TYPE=trojan"
+      },
+      "_last_ok_ts": 1796712276.133154,
+      "_country": null
+    },
+    {
+      "type": "trojan",
+      "tag": "node-7",
+      "server": "104.19.173.68",
+      "server_port": 443,
+      "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
+      "tls": {
+        "enabled": true,
+        "server_name": "azadnet-5vk.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/azadnet-5vk.pages.dev/?PROT_TYPE=trojan"
+      },
+      "_last_ok_ts": 1796712276.133154,
+      "_country": null
+    },
+    {
+      "type": "trojan",
+      "tag": "node-8",
       "server": "104.26.7.37",
       "server_port": 443,
       "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
@@ -78,12 +146,12 @@
           "Host": "azadnet-4tt.pages.dev"
         }
       },
-      "_last_ok_ts": 1796662511.377297,
+      "_last_ok_ts": 1796712276.133154,
       "_country": null
     },
     {
       "type": "trojan",
-      "tag": "node-5",
+      "tag": "node-9",
       "server": "www.digitalocean.com",
       "server_port": 443,
       "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
@@ -99,32 +167,54 @@
       "_sub_ids": [
         "319"
       ],
-      "_last_ok_ts": 1796662511.377297,
+      "_last_ok_ts": 1796712276.133154,
       "_country": null
     },
     {
       "type": "trojan",
-      "tag": "🇺🇸node-6",
-      "server": "pme.acon-script.store",
+      "tag": "🇺🇸node-10",
+      "server": "217.77.8.203",
       "server_port": 443,
       "password": "DEVV-ACON",
-      "_dedup_key": "pme.acon-script.store:443:DEVV-ACON:/acon-trojan-ws",
       "tls": {
         "enabled": true,
         "server_name": "pme.acon-script.store"
       },
       "transport": {
         "type": "ws",
-        "path": "/acon-trojan-ws"
+        "path": "/acon-trojan-ws",
+        "headers": {
+          "Host": "pme.acon-script.store"
+        }
+      },
+      "_last_ok_ts": 1796712276.133154,
+      "_country": "US"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-11",
+      "server": "217.77.8.203",
+      "server_port": 443,
+      "password": "DEVV-ACON",
+      "_dedup_key": "217.77.8.203:443:DEVV-ACON:/acon-trojan-ws",
+      "tls": {
+        "enabled": true,
+        "server_name": "pme.acon-script.store"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/acon-trojan-ws",
+        "headers": {
+          "Host": "pme.acon-script.store"
+        }
       },
       "_sub_ids": [
-        "1",
         "107",
         "26",
-        "29",
-        "300"
+        "27",
+        "9"
       ],
-      "_last_ok_ts": 1796662511.377297,
+      "_last_ok_ts": 1796712276.133154,
       "_country": "US"
     }
   ]
