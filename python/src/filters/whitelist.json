@@ -265857,6 +265857,44 @@
             }
           }
         }
+      },
+      {
+        "key": "62.60.217.179:7777:27848739-7e62-4138-9fd3-938a63964b6b:/Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY",
+        "node": {
+          "type": "vmess",
+          "tag": "node-222",
+          "server": "62.60.217.179",
+          "server_port": 7777,
+          "uuid": "27848739-7e62-4138-9fd3-938a63964b6b",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY"
+          }
+        }
+      },
+      {
+        "key": "104.16.0.1:443:0cf6d970-3f1d-4aae-a989-92a8f76ae3db:/ws",
+        "node": {
+          "type": "vmess",
+          "tag": "node-6",
+          "server": "104.16.0.1",
+          "server_port": 443,
+          "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/ws",
+            "headers": {
+              "Host": "vmess.lbw666.dpdns.org"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "vmess.lbw666.dpdns.org",
+            "insecure": false
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -270718,5 +270756,5 @@
       }
     ]
   },
-  "updated": "2026-12-08T06:59:50Z"
+  "updated": "2026-12-08T11:04:37Z"
 }
