@@ -198578,6 +198578,27 @@
             "path": "/"
           }
         }
+      },
+      {
+        "key": "nlv-1.optnl.com:443:6ded720d-21f1-49c8-90da-bc413d77a072:/trojan/opentunnel-vgoljhf",
+        "node": {
+          "type": "trojan",
+          "tag": "node-84",
+          "server": "nlv-1.optnl.com",
+          "server_port": 443,
+          "password": "6ded720d-21f1-49c8-90da-bc413d77a072",
+          "tls": {
+            "enabled": true,
+            "server_name": "nlv-1.optnl.com"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/trojan/opentunnel-vgoljhf",
+            "headers": {
+              "Host": "nlv-1.optnl.com"
+            }
+          }
+        }
       }
     ],
     "trojan_grpc": [
@@ -272557,5 +272578,5 @@
       }
     ]
   },
-  "updated": "2026-12-08T21:55:08Z"
+  "updated": "2026-12-08T21:57:45Z"
 }

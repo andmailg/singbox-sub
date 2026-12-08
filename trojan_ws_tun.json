@@ -115,17 +115,10 @@
       "tag": "proxy-out",
       "outbounds": [
         "auto",
-        "node-1",
-        "node-2",
-        "node-3",
-        "node-4",
-        "node-5",
-        "node-6",
-        "node-7",
-        "node-8",
-        "node-9",
-        "🇺🇸node-10",
-        "🇺🇸node-11"
+        "🇳🇱node-1",
+        "🇺🇸node-2",
+        "🇺🇸node-3",
+        "🇺🇸node-4"
       ],
       "default": "auto"
     },
@@ -133,17 +126,10 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "node-1",
-        "node-2",
-        "node-3",
-        "node-4",
-        "node-5",
-        "node-6",
-        "node-7",
-        "node-8",
-        "node-9",
-        "🇺🇸node-10",
-        "🇺🇸node-11"
+        "🇳🇱node-1",
+        "🇺🇸node-2",
+        "🇺🇸node-3",
+        "🇺🇸node-4"
       ],
       "url": "http://connectivitycheck.gstatic.com/generate_204",
       "interval": "10m",
@@ -151,148 +137,25 @@
     },
     {
       "type": "trojan",
-      "tag": "node-1",
-      "server": "104.17.128.1",
-      "server_port": 2096,
-      "password": "auto",
+      "tag": "🇳🇱node-1",
+      "server": "nlv-1.optnl.com",
+      "server_port": 443,
+      "password": "6ded720d-21f1-49c8-90da-bc413d77a072",
       "tls": {
         "enabled": true,
-        "server_name": "azadnet-5o5.pages.dev"
+        "server_name": "nlv-1.optnl.com"
       },
       "transport": {
         "type": "ws",
-        "path": "/azadnet-5o5.pages.dev/?ed=2560",
+        "path": "/trojan/opentunnel-vgoljhf",
         "headers": {
-          "Host": "azadnet-5o5.pages.dev"
+          "Host": "nlv-1.optnl.com"
         }
       }
     },
     {
       "type": "trojan",
-      "tag": "node-2",
-      "server": "104.17.128.1",
-      "server_port": 2096,
-      "password": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5o5.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-5o5.pages.dev/"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-3",
-      "server": "104.17.128.1",
-      "server_port": 2096,
-      "password": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5o5.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-4",
-      "server": "104.19.173.68",
-      "server_port": 443,
-      "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5vk.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-5vk.pages.dev/?ed=2560&PROT_TYPE=trojan"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-5",
-      "server": "104.19.173.68",
-      "server_port": 443,
-      "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5vk.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-5vk.pages.dev/?PROT_TYPE=trojan"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-6",
-      "server": "104.19.173.68",
-      "server_port": 443,
-      "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5vk.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-5vk.pages.dev/?ed=2560&PROT_TYPE=trojan"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-7",
-      "server": "104.19.173.68",
-      "server_port": 443,
-      "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5vk.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-5vk.pages.dev/?PROT_TYPE=trojan"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-8",
-      "server": "104.26.7.37",
-      "server_port": 443,
-      "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-4tt.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-4tt.pages.dev/?ed=2560&PROT_TYPE=trojan",
-        "headers": {
-          "Host": "azadnet-4tt.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "node-9",
-      "server": "www.digitalocean.com",
-      "server_port": 443,
-      "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-5vk.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-5vk.pages.dev/?ed=2560&PROT_TYPE=trojan"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇺🇸node-10",
+      "tag": "🇺🇸node-2",
       "server": "217.77.8.203",
       "server_port": 443,
       "password": "DEVV-ACON",
@@ -310,8 +173,8 @@
     },
     {
       "type": "trojan",
-      "tag": "🇺🇸node-11",
-      "server": "217.77.8.203",
+      "tag": "🇺🇸node-3",
+      "server": "pme.acon-script.store",
       "server_port": 443,
       "password": "DEVV-ACON",
       "tls": {
@@ -324,6 +187,21 @@
         "headers": {
           "Host": "pme.acon-script.store"
         }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸node-4",
+      "server": "pme.acon-script.store",
+      "server_port": 443,
+      "password": "DEVV-ACON",
+      "tls": {
+        "enabled": true,
+        "server_name": "pme.acon-script.store"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/acon-trojan-ws"
       }
     }
   ],
