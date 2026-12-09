@@ -268443,6 +268443,98 @@
             "insecure": false
           }
         }
+      },
+      {
+        "key": "172.104.240.130:443:1100b632-d82f-4427-ae6b-608cbeb48d46:/vmess",
+        "node": {
+          "type": "vmess",
+          "tag": "node-121",
+          "server": "172.104.240.130",
+          "server_port": 443,
+          "uuid": "1100b632-d82f-4427-ae6b-608cbeb48d46",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/vmess",
+            "headers": {
+              "Host": "vlesse.fsonwon.tech"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "vlesse.fsonwon.tech",
+            "insecure": false
+          }
+        }
+      },
+      {
+        "key": "216.106.185.141:443:ee716238-0808-4db5-a6be-145dab475114:/linkvws",
+        "node": {
+          "type": "vmess",
+          "tag": "node-201",
+          "server": "216.106.185.141",
+          "server_port": 443,
+          "uuid": "ee716238-0808-4db5-a6be-145dab475114",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/linkvws",
+            "headers": {
+              "Host": "avgobeat.org"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "avgobeat.org",
+            "insecure": false
+          }
+        }
+      },
+      {
+        "key": "flu-chubby-lifetime-pound.trycloudflare.com:443:2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea:/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm",
+        "node": {
+          "type": "vmess",
+          "tag": "node-336",
+          "server": "flu-chubby-lifetime-pound.trycloudflare.com",
+          "server_port": 443,
+          "uuid": "2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm",
+            "headers": {
+              "Host": "flu-chubby-lifetime-pound.trycloudflare.com"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "flu-chubby-lifetime-pound.trycloudflare.com",
+            "insecure": false
+          }
+        }
+      },
+      {
+        "key": "172.67.156.116:443:0cf6d970-3f1d-4aae-a989-92a8f76ae3db:/ws",
+        "node": {
+          "type": "vmess",
+          "tag": "node-123",
+          "server": "172.67.156.116",
+          "server_port": 443,
+          "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/ws",
+            "headers": {
+              "Host": "vmess.lbw666.dpdns.org"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "vmess.lbw666.dpdns.org",
+            "insecure": false
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -273318,5 +273410,5 @@
       }
     ]
   },
-  "updated": "2026-12-08T22:09:44Z"
+  "updated": "2026-12-09T01:22:55Z"
 }
