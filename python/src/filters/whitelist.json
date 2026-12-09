@@ -272220,6 +272220,41 @@
             "insecure": false
           }
         }
+      },
+      {
+        "key": "38.84.201.53:32080:2d8f4b86-93e5-449d-834e-fd026ad38579:/QQqun-737805443",
+        "node": {
+          "type": "vmess",
+          "tag": "node-222",
+          "server": "38.84.201.53",
+          "server_port": 32080,
+          "uuid": "2d8f4b86-93e5-449d-834e-fd026ad38579",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/QQqun-737805443"
+          }
+        }
+      },
+      {
+        "key": "bywxdhirqkjj8xaz.v.3dns.vip:443:234a80412b4d44a3a8d8523cbfd58dc4:/ws-vmess",
+        "node": {
+          "type": "vmess",
+          "tag": "node-279",
+          "server": "bywxdhirqkjj8xaz.v.3dns.vip",
+          "server_port": 443,
+          "uuid": "234a80412b4d44a3a8d8523cbfd58dc4",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/ws-vmess"
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "bywxdhirqkjj8xaz.v.3dns.vip",
+            "insecure": false
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -277165,5 +277200,5 @@
       }
     ]
   },
-  "updated": "2026-12-09T12:05:38Z"
+  "updated": "2026-12-09T19:11:45Z"
 }
