@@ -1,6 +1,110 @@
 {
-  "last_updated": "2026-12-09T11:09:07Z",
+  "last_updated": "2026-12-10T05:41:30Z",
   "nodes": [
+    {
+      "type": "trojan",
+      "tag": "node-2",
+      "server": "31.77.13.118",
+      "server_port": 443,
+      "password": "JQpmyRAQPhwTYTLRcBttwL1ARmE-3V-1",
+      "_dedup_key": "31.77.13.118:443:JQpmyRAQPhwTYTLRcBttwL1ARmE-3V-1:3ac4c20043",
+      "tls": {
+        "enabled": true,
+        "server_name": "smotry.sream-video.shop"
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "3ac4c20043"
+      },
+      "_sub_ids": [
+        "26"
+      ],
+      "_pending_since": 1796881282.046379
+    },
+    {
+      "type": "trojan",
+      "tag": "node-5",
+      "server": "31.77.138.59",
+      "server_port": 443,
+      "password": "tJe25m48BK2MzYS-UZ3S_U6GgTvr8SX1",
+      "_dedup_key": "31.77.138.59:443:tJe25m48BK2MzYS-UZ3S_U6GgTvr8SX1:ajv",
+      "tls": {
+        "enabled": true,
+        "server_name": "fl.global-cdn.org"
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "ajv"
+      },
+      "_sub_ids": [
+        "26"
+      ],
+      "_pending_since": 1796881282.046379
+    },
+    {
+      "type": "trojan",
+      "tag": "node-5",
+      "server": "84.32.185.8",
+      "server_port": 20455,
+      "password": "2825c5db-45a2-4ee1-a6d7-122ab188e6f8",
+      "tls": {
+        "enabled": true,
+        "server_name": "w-mebel.pro"
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "vpn-status"
+      },
+      "_pending_since": 1796881282.046379
+    },
+    {
+      "type": "trojan",
+      "tag": "node-2",
+      "server": "31.77.138.33",
+      "server_port": 443,
+      "password": "dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w",
+      "tls": {
+        "enabled": true,
+        "server_name": "fl.global-cdn.org"
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "ajv"
+      },
+      "_pending_since": 1796881282.046379
+    },
+    {
+      "type": "trojan",
+      "tag": "node-1",
+      "server": "31.77.12.218",
+      "server_port": 443,
+      "password": "TNHkWRuVd_uhuxoHX9pBwXJ7kukoSQ8-",
+      "tls": {
+        "enabled": true,
+        "server_name": "stream-game.ai-prom.cloud"
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "trgrpc"
+      },
+      "_pending_since": 1796881282.046379
+    },
+    {
+      "type": "trojan",
+      "tag": "node-4",
+      "server": "80.66.84.141",
+      "server_port": 443,
+      "password": "8Rwksc11m7WYkfscX5WMMTvwS0MmNBc7",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl.sker.shop"
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "trgrpc"
+      },
+      "_pending_since": 1796881282.046379
+    },
     {
       "type": "trojan",
       "tag": "node-2",
@@ -827,70 +931,6 @@
         "service_name": "trgrpc"
       },
       "_pending_since": 1796057404.844492
-    },
-    {
-      "type": "trojan",
-      "tag": "node-1",
-      "server": "170.168.5.123",
-      "server_port": 8228,
-      "password": "HAB6WFjL2pKev0cN3ML1hz6V4pj1_S00",
-      "tls": {
-        "enabled": true,
-        "server_name": "nl100.marshonet.store"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "trgrpc"
-      },
-      "_pending_since": 1796003690.968393
-    },
-    {
-      "type": "trojan",
-      "tag": "node-3",
-      "server": "sw100.marshonet.store",
-      "server_port": 8228,
-      "password": "pHLdtRnEC5stYZvt9GqMyMYx215AskPW",
-      "tls": {
-        "enabled": true,
-        "server_name": "sw100.marshonet.store"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "trgrpc"
-      },
-      "_pending_since": 1796003690.968393
-    },
-    {
-      "type": "trojan",
-      "tag": "node-1",
-      "server": "170.168.5.123",
-      "server_port": 8228,
-      "password": "HAB6WFjL2pKev0cN3ML1hz6V4pj1_S00",
-      "tls": {
-        "enabled": true,
-        "server_name": "nl100.marshonet.store"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "trgrpc"
-      },
-      "_pending_since": 1795977615.812357
-    },
-    {
-      "type": "trojan",
-      "tag": "node-3",
-      "server": "sw100.marshonet.store",
-      "server_port": 8228,
-      "password": "pHLdtRnEC5stYZvt9GqMyMYx215AskPW",
-      "tls": {
-        "enabled": true,
-        "server_name": "sw100.marshonet.store"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "trgrpc"
-      },
-      "_pending_since": 1795977615.812357
     }
   ]
 }

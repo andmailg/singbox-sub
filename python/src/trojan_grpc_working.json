@@ -1,5 +1,52 @@
 {
   "_asn_key": "a5fc5701fb167280",
-  "last_tested": "2026-12-09T11:09:07Z",
-  "nodes": []
+  "last_tested": "2026-12-10T05:41:30Z",
+  "nodes": [
+    {
+      "type": "trojan",
+      "tag": "🇫🇮node-1",
+      "server": "132.243.223.7",
+      "server_port": 443,
+      "password": "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U",
+      "_dedup_key": "132.243.223.7:443:RYu8qCUwDP80Ts6d36977u6o0ea1qb0U:ajv",
+      "tls": {
+        "enabled": true,
+        "server_name": "fl.global-cdn.org"
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "ajv"
+      },
+      "_sub_ids": [
+        "100",
+        "104",
+        "29"
+      ],
+      "_last_ok_ts": 1796881282.046379,
+      "_country": "FI"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇫🇮node-2",
+      "server": "31.77.138.59",
+      "server_port": 443,
+      "password": "N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K",
+      "_dedup_key": "31.77.138.59:443:N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K:ajv",
+      "tls": {
+        "enabled": true,
+        "server_name": "fl.global-cdn.org"
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "ajv"
+      },
+      "_sub_ids": [
+        "1",
+        "26",
+        "300"
+      ],
+      "_last_ok_ts": 1796881282.046379,
+      "_country": "FI"
+    }
+  ]
 }

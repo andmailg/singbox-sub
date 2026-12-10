@@ -205866,6 +205866,42 @@
             "service_name": "trgrpc"
           }
         }
+      },
+      {
+        "key": "132.243.223.7:443:RYu8qCUwDP80Ts6d36977u6o0ea1qb0U:ajv",
+        "node": {
+          "type": "trojan",
+          "tag": "node-1",
+          "server": "132.243.223.7",
+          "server_port": 443,
+          "password": "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U",
+          "tls": {
+            "enabled": true,
+            "server_name": "fl.global-cdn.org"
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "ajv"
+          }
+        }
+      },
+      {
+        "key": "31.77.138.59:443:N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K:ajv",
+        "node": {
+          "type": "trojan",
+          "tag": "node-4",
+          "server": "31.77.138.59",
+          "server_port": 443,
+          "password": "N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K",
+          "tls": {
+            "enabled": true,
+            "server_name": "fl.global-cdn.org"
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "ajv"
+          }
+        }
       }
     ],
     "vless_ws": [
@@ -279900,5 +279936,5 @@
       }
     ]
   },
-  "updated": "2026-12-09T20:09:05Z"
+  "updated": "2026-12-10T05:41:31Z"
 }
