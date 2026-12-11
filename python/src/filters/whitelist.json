@@ -209472,6 +209472,63 @@
             }
           }
         }
+      },
+      {
+        "key": "104.18.42.98:443:xhl549341:?ed=2560",
+        "node": {
+          "type": "trojan",
+          "tag": "node-10",
+          "server": "104.18.42.98",
+          "server_port": 443,
+          "password": "xhl549341",
+          "tls": {
+            "enabled": true,
+            "server_name": "tro.baiyi.cloudns.org"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "?ed=2560",
+            "headers": {
+              "Host": "tro.baiyi.cloudns.org"
+            }
+          }
+        }
+      },
+      {
+        "key": "172.64.144.82:443:xhl549341:/",
+        "node": {
+          "type": "trojan",
+          "tag": "node-42",
+          "server": "172.64.144.82",
+          "server_port": 443,
+          "password": "xhl549341",
+          "tls": {
+            "enabled": true,
+            "server_name": "tro.baiyi.cloudns.org"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/"
+          }
+        }
+      },
+      {
+        "key": "104.21.79.17:443:790c6741-ea40-4af2-99e5-8eaf193d8acc:/tr/xgIpW572ghv1vWk0aW9",
+        "node": {
+          "type": "trojan",
+          "tag": "node-12",
+          "server": "104.21.79.17",
+          "server_port": 443,
+          "password": "790c6741-ea40-4af2-99e5-8eaf193d8acc",
+          "tls": {
+            "enabled": true,
+            "server_name": "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/tr/xgIpW572ghv1vWk0aW9"
+          }
+        }
       }
     ],
     "trojan_grpc": [
@@ -283809,5 +283866,5 @@
       }
     ]
   },
-  "updated": "2026-12-11T03:21:49Z"
+  "updated": "2026-12-11T03:24:26Z"
 }
