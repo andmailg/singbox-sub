@@ -1,6 +1,34 @@
 {
-  "last_updated": "2026-12-11T22:21:54Z",
+  "last_updated": "2026-12-12T15:02:28Z",
   "nodes": [
+    {
+      "type": "trojan",
+      "tag": "node-10",
+      "server": "ipfast.kingmna.com",
+      "server_port": 443,
+      "password": "b4TkTkxFpVHgQa6QCfAkAg",
+      "_dedup_key": "ipfast.kingmna.com:443:b4TkTkxFpVHgQa6QCfAkAg:/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.akamai.steamstatic.com"
+      },
+      "transport": {
+        "type": "xhttp",
+        "path": "/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM",
+        "host": [
+          "ml8foff8rqo3.global.ssl.fastly.net"
+        ],
+        "mode": "auto"
+      },
+      "_sub_ids": [
+        "100",
+        "104",
+        "201",
+        "26",
+        "29"
+      ],
+      "_pending_since": 1797087746.212203
+    },
     {
       "type": "trojan",
       "tag": "node-2",
