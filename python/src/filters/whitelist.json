@@ -193184,6 +193184,58 @@
             "service_name": "7b9452553f64"
           }
         }
+      },
+      {
+        "key": "143.246.215.173:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-26",
+          "server": "143.246.215.173",
+          "server_port": 443,
+          "uuid": "c45deb3c-18a7-4fbd-849c-525503c0e2a0",
+          "tls": {
+            "enabled": true,
+            "server_name": "dji.com",
+            "reality": {
+              "enabled": true,
+              "public_key": "raKDkd6enwwp48zJdGo-6UbTwgBETWS1X0DwwWhsZgY",
+              "short_id": "9cd31b52"
+            },
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "grpc"
+          }
+        }
+      },
+      {
+        "key": "fenjournal.novacelestia.live:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-228",
+          "server": "fenjournal.novacelestia.live",
+          "server_port": 443,
+          "uuid": "48289373-b721-437e-88bf-643d4ba37d5f",
+          "tls": {
+            "enabled": true,
+            "server_name": "fenjournal.novacelestia.live",
+            "alpn": [
+              "h2"
+            ],
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "glush.pl.wifi.v1"
+          }
+        }
       }
     ],
     "trojan_ws": [
@@ -287083,5 +287135,5 @@
       }
     ]
   },
-  "updated": "2026-12-12T14:45:27Z"
+  "updated": "2026-12-12T15:04:12Z"
 }
