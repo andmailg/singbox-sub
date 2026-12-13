@@ -20318,6 +20318,128 @@
             }
           }
         }
+      },
+      {
+        "key": "185.138.90.76:443:2a30e0a3-ec32-4524-b928-5a0d44da3b1e:/api/v2/upload/498aee2dc35eba90cf437ae8",
+        "node": {
+          "type": "vless",
+          "tag": "node-31",
+          "server": "185.138.90.76",
+          "server_port": 443,
+          "uuid": "2a30e0a3-ec32-4524-b928-5a0d44da3b1e",
+          "transport": {
+            "type": "xhttp",
+            "path": "/api/v2/upload/498aee2dc35eba90cf437ae8",
+            "mode": "stream-one"
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "pl1.efv.me",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          }
+        }
+      },
+      {
+        "key": "188.114.98.0:443:2150219e-b4fa-461e-8d78-ff1db3f05184:/ipoAYNPrIqf132Dj6oj9Ti",
+        "node": {
+          "type": "vless",
+          "tag": "node-35",
+          "server": "188.114.98.0",
+          "server_port": 443,
+          "uuid": "2150219e-b4fa-461e-8d78-ff1db3f05184",
+          "transport": {
+            "type": "xhttp",
+            "path": "/ipoAYNPrIqf132Dj6oj9Ti",
+            "mode": "auto",
+            "host": [
+              "f3.w-2.de5.net"
+            ]
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "f3.w-2.de5.net",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "safari"
+            }
+          }
+        }
+      },
+      {
+        "key": "188.114.98.0:443:4c687ae5-3a56-4269-950c-ea7306db566d:/",
+        "node": {
+          "type": "vless",
+          "tag": "node-36",
+          "server": "188.114.98.0",
+          "server_port": 443,
+          "uuid": "4c687ae5-3a56-4269-950c-ea7306db566d",
+          "transport": {
+            "type": "xhttp"
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "nevra.netvia.ir",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "qq"
+            }
+          }
+        }
+      },
+      {
+        "key": "folio.basterdym.asia:443:37f72dc8-0cac-4cab-a820-9c911d0011f7:/api/preview/",
+        "node": {
+          "type": "vless",
+          "tag": "node-197",
+          "server": "folio.basterdym.asia",
+          "server_port": 443,
+          "uuid": "37f72dc8-0cac-4cab-a820-9c911d0011f7",
+          "transport": {
+            "type": "xhttp",
+            "path": "/api/preview/",
+            "mode": "packet-up",
+            "host": [
+              "folio.basterdym.asia"
+            ]
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "folio.basterdym.asia",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          }
+        }
+      },
+      {
+        "key": "t9.w-9.de5.net:443:978a52ab-646a-4460-a5a4-8a57e0c2085b:/wlZvv5P7CTbrV2osXoG",
+        "node": {
+          "type": "vless",
+          "tag": "node-359",
+          "server": "t9.w-9.de5.net",
+          "server_port": 443,
+          "uuid": "978a52ab-646a-4460-a5a4-8a57e0c2085b",
+          "transport": {
+            "type": "xhttp",
+            "path": "/wlZvv5P7CTbrV2osXoG",
+            "mode": "auto",
+            "host": [
+              "t9.w-9.de5.net"
+            ]
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "t9.w-9.de5.net",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          }
+        }
       }
     ],
     "vless_tcp": [
@@ -288359,5 +288481,5 @@
       }
     ]
   },
-  "updated": "2026-12-13T06:09:33Z"
+  "updated": "2026-12-13T06:10:45Z"
 }
