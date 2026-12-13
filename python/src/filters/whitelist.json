@@ -213242,6 +213242,48 @@
             "path": "/tr/xgIpW572ghv1vWk0aW9"
           }
         }
+      },
+      {
+        "key": "170.114.45.6:443:4d14d439-4f2e-4b71-a0e2-b49ed44c9396:/trojan-ws",
+        "node": {
+          "type": "trojan",
+          "tag": "node-12",
+          "server": "170.114.45.6",
+          "server_port": 443,
+          "password": "4d14d439-4f2e-4b71-a0e2-b49ed44c9396",
+          "tls": {
+            "enabled": true,
+            "server_name": "support.nathaya.web.id"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/trojan-ws",
+            "headers": {
+              "Host": "id2.nathaya.web.id"
+            }
+          }
+        }
+      },
+      {
+        "key": "170.114.46.6:443:4d14d439-4f2e-4b71-a0e2-b49ed44c9396:/trojan-ws",
+        "node": {
+          "type": "trojan",
+          "tag": "node-13",
+          "server": "170.114.46.6",
+          "server_port": 443,
+          "password": "4d14d439-4f2e-4b71-a0e2-b49ed44c9396",
+          "tls": {
+            "enabled": true,
+            "server_name": "support.nathaya.web.id"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/trojan-ws",
+            "headers": {
+              "Host": "id2.nathaya.web.id"
+            }
+          }
+        }
       }
     ],
     "trojan_grpc": [
@@ -288000,5 +288042,5 @@
       }
     ]
   },
-  "updated": "2026-12-13T05:56:39Z"
+  "updated": "2026-12-13T05:59:05Z"
 }
