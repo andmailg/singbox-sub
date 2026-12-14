@@ -284410,6 +284410,62 @@
             }
           }
         }
+      },
+      {
+        "key": "168.110.21.56:12356:1e13233d-cffb-4674-b691-31e27e9a50b4:/1e13233d-cffb-4674-b691-31e27e9a50b4-vm",
+        "node": {
+          "type": "vmess",
+          "tag": "node-125",
+          "server": "168.110.21.56",
+          "server_port": 12356,
+          "uuid": "1e13233d-cffb-4674-b691-31e27e9a50b4",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/1e13233d-cffb-4674-b691-31e27e9a50b4-vm"
+          }
+        }
+      },
+      {
+        "key": "saas.sin.fan:80:08d8a02f-115b-484b-8055-14983e4add13:/08d8a02f-115b-484b-8055-14983e4add13-vm",
+        "node": {
+          "type": "vmess",
+          "tag": "node-409",
+          "server": "saas.sin.fan",
+          "server_port": 80,
+          "uuid": "08d8a02f-115b-484b-8055-14983e4add13",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "08d8a02f-115b-484b-8055-14983e4add13-vm",
+            "headers": {
+              "Host": "cf5.634193.xyz"
+            }
+          }
+        }
+      },
+      {
+        "key": "199.181.197.1:8443:60441548-b68e-43b2-8191-e3b884be4b3c:/lMnsZUN4/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-196",
+          "server": "199.181.197.1",
+          "server_port": 8443,
+          "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/lMnsZUN4/",
+            "headers": {
+              "Host": "v2ray1.dozapp.xyz"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "v2ray1.dozapp.xyz",
+            "insecure": false
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -289763,5 +289819,5 @@
       }
     ]
   },
-  "updated": "2026-12-14T02:03:08Z"
+  "updated": "2026-12-14T02:04:20Z"
 }
