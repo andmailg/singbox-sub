@@ -199332,6 +199332,83 @@
             "service_name": "moktana.net.v1.StreamService"
           }
         }
+      },
+      {
+        "key": "216.219.92.184:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-99",
+          "server": "216.219.92.184",
+          "server_port": 443,
+          "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+          "tls": {
+            "enabled": true,
+            "server_name": "a67a39g.us12.safetunn.shop",
+            "reality": {
+              "enabled": true,
+              "public_key": "S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs",
+              "short_id": "28b99a1914c6d218"
+            },
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "27275890f08a"
+          },
+          "packet_encoding": "xudp"
+        }
+      },
+      {
+        "key": "109.66.98.63:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-13",
+          "server": "109.66.98.63",
+          "server_port": 443,
+          "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+          "tls": {
+            "enabled": true,
+            "server_name": "c624e4g.de22.hopnode.icu",
+            "reality": {
+              "enabled": true,
+              "public_key": "qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg",
+              "short_id": "c65dcdc7948e0259"
+            },
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "475640fa45ba"
+          }
+        }
+      },
+      {
+        "key": "t6.205550555.xyz:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-309",
+          "server": "t6.205550555.xyz",
+          "server_port": 443,
+          "uuid": "e7a235f3-0255-4b62-9155-53d1fcb79e2e",
+          "tls": {
+            "enabled": true,
+            "server_name": "t6.205550555.xyz",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "QdwJK0g1pgmIpb"
+          }
+        }
       }
     ],
     "trojan_ws": [
@@ -293854,5 +293931,5 @@
       }
     ]
   },
-  "updated": "2026-12-14T23:01:07Z"
+  "updated": "2026-12-14T23:07:00Z"
 }
