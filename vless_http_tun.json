@@ -115,8 +115,7 @@
       "tag": "proxy-out",
       "outbounds": [
         "auto",
-        "🇹🇷node-1",
-        "🇹🇷node-2"
+        "🇹🇷node-1"
       ],
       "default": "auto"
     },
@@ -124,8 +123,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷node-1",
-        "🇹🇷node-2"
+        "🇹🇷node-1"
       ],
       "url": "http://connectivitycheck.gstatic.com/generate_204",
       "interval": "10m",
@@ -134,20 +132,6 @@
     {
       "type": "vless",
       "tag": "🇹🇷node-1",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 1000,
-      "uuid": "86bf4327-e189-45f3-a5e2-9bdcd8d23e7c",
-      "transport": {
-        "type": "http",
-        "host": [
-          "support-shield.nvidia.it"
-        ],
-        "path": "/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷node-2",
       "server": "tr.subscriptionservice.ir",
       "server_port": 1000,
       "uuid": "86bf4327-e189-45f3-a5e2-9bdcd8d23e7c",
