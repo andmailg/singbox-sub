@@ -218714,6 +218714,27 @@
             "path": "/"
           }
         }
+      },
+      {
+        "key": "proxy.csctvawtfagent.com:443:SvCfTrojanbcdd0a945ddc:/trojan-cf",
+        "node": {
+          "type": "trojan",
+          "tag": "node-38",
+          "server": "proxy.csctvawtfagent.com",
+          "server_port": 443,
+          "password": "SvCfTrojanbcdd0a945ddc",
+          "tls": {
+            "enabled": true,
+            "server_name": "proxy.csctvawtfagent.com"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/trojan-cf",
+            "headers": {
+              "Host": "proxy.csctvawtfagent.com"
+            }
+          }
+        }
       }
     ],
     "trojan_grpc": [
@@ -293773,5 +293794,5 @@
       }
     ]
   },
-  "updated": "2026-12-14T22:23:51Z"
+  "updated": "2026-12-14T22:28:49Z"
 }
