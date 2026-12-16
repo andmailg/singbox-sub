@@ -295685,6 +295685,29 @@
             "insecure": false
           }
         }
+      },
+      {
+        "key": "162.159.236.79:443:6a89a215-22bf-4bd7-9642-b95b2e09583a:/guanwang.awsno.com/hls/cctv5phd.m3u8",
+        "node": {
+          "type": "vmess",
+          "tag": "node-123",
+          "server": "162.159.236.79",
+          "server_port": 443,
+          "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/guanwang.awsno.com/hls/cctv5phd.m3u8",
+            "headers": {
+              "Host": "nomino.11hi8itbaf.workers.dev"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "nomino.11hi8itbaf.workers.dev",
+            "insecure": false
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -301038,5 +301061,5 @@
       }
     ]
   },
-  "updated": "2026-12-16T09:12:29Z"
+  "updated": "2026-12-16T09:17:31Z"
 }
