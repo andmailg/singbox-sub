@@ -1,38 +1,14 @@
 {
   "_asn_key": "a5fc5701fb167280",
-  "last_tested": "2026-12-15T19:32:42Z",
+  "last_tested": "2026-12-16T19:57:51Z",
   "nodes": [
     {
       "type": "trojan",
       "tag": "node-1",
-      "server": "104.26.7.37",
-      "server_port": 443,
-      "password": "d0298536-d670-4045-bbb1-ddd5ea68683e",
-      "tls": {
-        "enabled": true,
-        "server_name": "azadnet-4tt.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/azadnet-4tt.pages.dev/?ed=2560&PROT_TYPE=trojan",
-        "headers": {
-          "Host": "azadnet-4tt.pages.dev"
-        }
-      },
-      "_last_ok_ts": 1797362984.572323,
-      "_country": null,
-      "_sub_ids": [
-        "26",
-        "29"
-      ]
-    },
-    {
-      "type": "trojan",
-      "tag": "node-2",
-      "server": "proxy.csctvawtfagent.com",
+      "server": "104.21.13.111",
       "server_port": 443,
       "password": "SvCfTrojanbcdd0a945ddc",
-      "_dedup_key": "proxy.csctvawtfagent.com:443:SvCfTrojanbcdd0a945ddc:/trojan-cf",
+      "_dedup_key": "104.21.13.111:443:SvCfTrojanbcdd0a945ddc:/trojan-cf",
       "tls": {
         "enabled": true,
         "server_name": "proxy.csctvawtfagent.com"
@@ -45,14 +21,42 @@
         }
       },
       "_sub_ids": [
-        "1",
-        "110",
+        "100",
+        "104",
+        "201",
         "26",
         "29",
-        "300",
         "9"
       ],
-      "_last_ok_ts": 1797362984.572323,
+      "_last_ok_ts": 1797450881.805843,
+      "_country": null
+    },
+    {
+      "type": "trojan",
+      "tag": "node-2",
+      "server": "188.114.98.0",
+      "server_port": 443,
+      "password": "SvCfTrojanbcdd0a945ddc",
+      "_dedup_key": "188.114.98.0:443:SvCfTrojanbcdd0a945ddc:/trojan-cf",
+      "tls": {
+        "enabled": true,
+        "server_name": "proxy.csctvawtfagent.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/trojan-cf",
+        "headers": {
+          "Host": "proxy.csctvawtfagent.com"
+        }
+      },
+      "_sub_ids": [
+        "10",
+        "109",
+        "110",
+        "26",
+        "29"
+      ],
+      "_last_ok_ts": 1797450881.805843,
       "_country": null
     }
   ]
