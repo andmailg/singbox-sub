@@ -296013,6 +296013,70 @@
             "insecure": false
           }
         }
+      },
+      {
+        "key": "162.159.135.234:80:08d8a02f-115b-484b-8055-14983e4add13:/08d8a02f-115b-484b-8055-14983e4add13-vm",
+        "node": {
+          "type": "vmess",
+          "tag": "node-118",
+          "server": "162.159.135.234",
+          "server_port": 80,
+          "uuid": "08d8a02f-115b-484b-8055-14983e4add13",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "08d8a02f-115b-484b-8055-14983e4add13-vm",
+            "headers": {
+              "Host": "cf5.634193.xyz"
+            }
+          }
+        }
+      },
+      {
+        "key": "31.77.75.78:2096:55eb34d8-5d1a-4417-9ef8-93d7afdbf721:/ws",
+        "node": {
+          "type": "vmess",
+          "tag": "node-225",
+          "server": "31.77.75.78",
+          "server_port": 2096,
+          "uuid": "55eb34d8-5d1a-4417-9ef8-93d7afdbf721",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/ws",
+            "headers": {
+              "Host": "31.77.75.78.sslip.io"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "31.77.75.78.sslip.io",
+            "insecure": false
+          }
+        }
+      },
+      {
+        "key": "45.131.4.255:8443:60441548-b68e-43b2-8191-e3b884be4b3c:/lMnsZUN4/?ed",
+        "node": {
+          "type": "vmess",
+          "tag": "node-251",
+          "server": "45.131.4.255",
+          "server_port": 8443,
+          "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/lMnsZUN4/?ed",
+            "headers": {
+              "Host": "v2ray1.dozapp.xyz"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "v2ray1.dozapp.xyz",
+            "insecure": false
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -301366,5 +301430,5 @@
       }
     ]
   },
-  "updated": "2026-12-16T19:57:52Z"
+  "updated": "2026-12-16T20:00:38Z"
 }
