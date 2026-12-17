@@ -1,4 +1,4 @@
-"""Единый конфиг RKN-фильтра: ASN_LIST + CIDR_LIST.
+"""Единый конфиг RKN-фильтра: ASN_LIST + CIDR_LIST + CIDR_URLS.
 
 Все статические данные для RKN-фильтра собраны здесь,
 чтобы можно было хешировать одним файлом.
@@ -17,6 +17,12 @@ ASN_LIST: list[str] = [
     "AS63949",
     "AS141995",
     "AS212238",
+]
+
+# Внешние списки по ссылке: по одному IP или CIDR в строке, # — комментарий
+CIDR_URLS: list[str] = [
+    "https://antifilter.network/download/ip.lst",
+    "https://antifilter.download/list/allyouneed.lst",
 ]
 
 # CIDR для ASN

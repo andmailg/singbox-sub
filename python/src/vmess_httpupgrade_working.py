@@ -9,7 +9,7 @@ from src.filters.rkn_filter import (
     load_rkn_list,
     check_rkn_blocked,
 )
-from src.filters.rkn_config import ASN_LIST, CIDR_LIST
+from src.filters.rkn_config import ASN_LIST, CIDR_LIST, CIDR_URLS
 from src.common import drop_reality_without_utls, merge_sub_ids, session as http_session
 from src.parsers.vmess_parser import drop_slashless_duplicates, normalize_path
 
@@ -21,7 +21,7 @@ _WORKING_FILE = os.path.join(
 
 def _asn_key() -> str:
     """Хеш ASN_LIST + CIDR_LIST для валидации working-файла."""
-    raw = "|".join(sorted(ASN_LIST))
+    raw = "|".join(sorted(ASN_LIST) + sorted(CIDR_URLS))
     hc = "|".join(f"{asn}={','.join(sorted(cidrs))}" for asn, cidrs in sorted(CIDR_LIST.items()))
     return hashlib.sha256((raw + "|" + hc).encode()).hexdigest()[:16]
 

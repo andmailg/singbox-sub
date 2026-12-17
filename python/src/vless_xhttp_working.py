@@ -9,7 +9,7 @@ from src.filters.rkn_filter import (
     load_rkn_list,
     check_rkn_blocked,
 )
-from src.filters.rkn_config import ASN_LIST, CIDR_LIST
+from src.filters.rkn_config import ASN_LIST, CIDR_LIST, CIDR_URLS
 from src.common import drop_reality_without_utls, merge_sub_ids, session as http_session
 
 _WORKING_FILE = os.path.join(
@@ -20,7 +20,7 @@ _WORKING_FILE = os.path.join(
 
 def _asn_key() -> str:
     """Хеш ASN_LIST + CIDR_LIST для валидации working-файла."""
-    raw = "|".join(sorted(ASN_LIST))
+    raw = "|".join(sorted(ASN_LIST) + sorted(CIDR_URLS))
     hc = "|".join(f"{asn}={','.join(sorted(cidrs))}" for asn, cidrs in sorted(CIDR_LIST.items()))
     return hashlib.sha256((raw + "|" + hc).encode()).hexdigest()[:16]
 
@@ -77,25 +77,6 @@ def load_working_nodes(path: str = _WORKING_FILE) -> list[dict]:
             save_working_nodes(filtered, path)
         
         return filtered
-    except Exception:
-        return []
-    try:
-        with open(path, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        
-        cached_key = data.get("_asn_key", "")
-        current_key = _asn_key()
-        if cached_key and cached_key != current_key:
-            print(f"  [Working] ASN_LIST changed, discarding {os.path.basename(path)}")
-            return []
-        
-        nodes = data.get("nodes", [])
-        # Конвертируем _sub_ids из list обратно в set
-        for node in nodes:
-            sub_ids = node.get("_sub_ids")
-            if isinstance(sub_ids, list):
-                node["_sub_ids"] = set(sub_ids)
-        return nodes
     except Exception:
         return []
 
