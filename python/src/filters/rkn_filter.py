@@ -135,7 +135,7 @@ def _load_or_build_extra_networks(session) -> list[ipaddress.IPv4Network | ipadd
             # Ключи AWS/CF вычислить нельзя — сверять нечего, используем кэш как есть
             print(f"  [Cache] AWS/Cloudflare unavailable, using {len(cached_cidrs)} cached networks as is")
             return _to_networks(cached_cidrs)
-        if cache.get("_aws_key") == current_aws_key and cache.get("_cf_key") == current_cf_key:
+        if cache is not None and cache.get("_aws_key") == current_aws_key and cache.get("_cf_key") == current_cf_key:
             print(f"  [Cache] Loaded {len(cached_cidrs)} extra networks from local {ASN_CACHE_FILE}")
             return _to_networks(cached_cidrs)
         print("  [Cache] AWS/CF changed, rebuilding...")
