@@ -212801,6 +212801,60 @@
             "service_name": "google.storage.v2.Storage"
           }
         }
+      },
+      {
+        "key": "109.66.98.77:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-9",
+          "server": "109.66.98.77",
+          "server_port": 443,
+          "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
+          "tls": {
+            "enabled": true,
+            "server_name": "a5f590g.nl15.hopnode.icu",
+            "reality": {
+              "enabled": true,
+              "public_key": "i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ",
+              "short_id": "fc8e5fe34703dbb7"
+            },
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "929bd1552ca3"
+          }
+        }
+      },
+      {
+        "key": "84.200.193.80:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-146",
+          "server": "84.200.193.80",
+          "server_port": 443,
+          "uuid": "437a052e-2183-4ad4-b006-6800c435e406",
+          "tls": {
+            "enabled": true,
+            "server_name": "de92.lowlatency.cloud",
+            "reality": {
+              "enabled": true,
+              "public_key": "M4kjLmJce3lz6bk8sI9j5889cplMjkh2MtHJ4afleWY",
+              "short_id": "1071eb76"
+            },
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "grpc"
+          }
+        }
       }
     ],
     "trojan_ws": [
@@ -311369,5 +311423,5 @@
       }
     ]
   },
-  "updated": "2026-12-17T19:51:36Z"
+  "updated": "2026-12-17T19:56:09Z"
 }
