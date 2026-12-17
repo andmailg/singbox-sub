@@ -178262,6 +178262,23 @@
             "server_name": "jp2v4.derekhuang.dpdns.org"
           }
         }
+      },
+      {
+        "key": "31.76.104.171:8443:641cef13-b3da-41c3-addf-7785073a8cc3",
+        "node": {
+          "type": "hysteria2",
+          "tag": "node-36",
+          "server": "31.76.104.171",
+          "server_port": 8443,
+          "password": "641cef13-b3da-41c3-addf-7785073a8cc3",
+          "tls": {
+            "enabled": true,
+            "server_name": "speedtestmark.com",
+            "alpn": [
+              "h3"
+            ]
+          }
+        }
       }
     ],
     "vless_grpc": [
@@ -305613,5 +305630,5 @@
       }
     ]
   },
-  "updated": "2026-12-17T01:26:57Z"
+  "updated": "2026-12-17T01:28:44Z"
 }
