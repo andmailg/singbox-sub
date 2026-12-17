@@ -1,6 +1,41 @@
 {
-  "last_updated": "2026-12-17T19:43:11Z",
+  "last_updated": "2026-12-17T23:36:55Z",
   "nodes": [
+    {
+      "type": "vless",
+      "tag": "node-1",
+      "server": "109.68.217.253",
+      "server_port": 443,
+      "uuid": "c16fca9a-d91f-457a-88f1-9ea7ecddbbd2",
+      "transport": {
+        "type": "http",
+        "host": [
+          "fast.com"
+        ],
+        "path": "/"
+      },
+      "_dedup_key": "109.68.217.253:443:c16fca9a-d91f-457a-88f1-9ea7ecddbbd2",
+      "_sub_ids": [
+        "100",
+        "104"
+      ],
+      "_pending_since": 1797550598.746113
+    },
+    {
+      "type": "vless",
+      "tag": "node-33",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 1000,
+      "uuid": "86bf4327-e189-45f3-a5e2-9bdcd8d23e7c",
+      "transport": {
+        "type": "http",
+        "host": [
+          "support-shield.nvidia.it"
+        ],
+        "path": "/"
+      },
+      "_pending_since": 1797550598.746113
+    },
     {
       "type": "vless",
       "tag": "node-2",
