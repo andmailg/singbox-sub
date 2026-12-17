@@ -46,7 +46,7 @@ jobs:
         working-directory: python
         run: >
           python vmess_ws_manage.py run
-          --geoip-block "ru" --rkn-filter 0 --export tun,xray
+          --geoip-block "ru" --rkn-filter 1 --export tun,xray
           --test-timeout 3 --blacklist-timeout 10 --whitelist-timeout 10
 
       - name: Commit and push if changed
