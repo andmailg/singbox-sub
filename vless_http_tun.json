@@ -116,11 +116,8 @@
       "outbounds": [
         "auto",
         "🇩🇪node-1",
-        "🇹🇷node-2",
-        "🇹🇷node-3",
-        "🇹🇷node-4",
-        "🇹🇷node-5",
-        "🇹🇷node-6"
+        "🇩🇪node-2",
+        "🇹🇷node-3"
       ],
       "default": "auto"
     },
@@ -129,11 +126,8 @@
       "tag": "auto",
       "outbounds": [
         "🇩🇪node-1",
-        "🇹🇷node-2",
-        "🇹🇷node-3",
-        "🇹🇷node-4",
-        "🇹🇷node-5",
-        "🇹🇷node-6"
+        "🇩🇪node-2",
+        "🇹🇷node-3"
       ],
       "url": "http://connectivitycheck.gstatic.com/generate_204",
       "interval": "10m",
@@ -142,6 +136,20 @@
     {
       "type": "vless",
       "tag": "🇩🇪node-1",
+      "server": "143.14.59.114",
+      "server_port": 8080,
+      "uuid": "faa08775-2a08-4631-8de5-a3f510275c4d",
+      "transport": {
+        "type": "http",
+        "host": [
+          "newde2.setmedia.ir"
+        ],
+        "path": "/digikala"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪node-2",
       "server": "91.107.162.16",
       "server_port": 9091,
       "uuid": "b20c6c58-f796-40ce-a53d-89c43b28a1e6",
@@ -155,63 +163,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇷node-2",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 1000,
-      "uuid": "86bf4327-e189-45f3-a5e2-9bdcd8d23e7c",
-      "transport": {
-        "type": "http",
-        "host": [
-          "support-shield.nvidia.it"
-        ],
-        "path": "/"
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇹🇷node-3",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 1000,
-      "uuid": "86bf4327-e189-45f3-a5e2-9bdcd8d23e7c",
-      "transport": {
-        "type": "http",
-        "host": [
-          "support-shield.nvidia.it"
-        ],
-        "path": "/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷node-4",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 1000,
-      "uuid": "86bf4327-e189-45f3-a5e2-9bdcd8d23e7c",
-      "transport": {
-        "type": "http",
-        "host": [
-          "support-shield.nvidia.it"
-        ],
-        "path": "/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷node-5",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 1000,
-      "uuid": "86bf4327-e189-45f3-a5e2-9bdcd8d23e7c",
-      "transport": {
-        "type": "http",
-        "host": [
-          "support-shield.nvidia.it"
-        ],
-        "path": "/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷node-6",
       "server": "tr.subscriptionservice.ir",
       "server_port": 1000,
       "uuid": "86bf4327-e189-45f3-a5e2-9bdcd8d23e7c",
