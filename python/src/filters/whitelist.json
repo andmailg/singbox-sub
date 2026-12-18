@@ -25520,6 +25520,52 @@
             }
           }
         }
+      },
+      {
+        "key": "157.228.69.142:443:a44e64bc-72fb-41e6-97ac-54ab1b97d7b9:/api/v2/upload/3fbb8f8682ada65ff65a0ae3",
+        "node": {
+          "type": "vless",
+          "tag": "node-5",
+          "server": "157.228.69.142",
+          "server_port": 443,
+          "uuid": "a44e64bc-72fb-41e6-97ac-54ab1b97d7b9",
+          "transport": {
+            "type": "xhttp",
+            "path": "/api/v2/upload/3fbb8f8682ada65ff65a0ae3",
+            "mode": "stream-one"
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "es1.efv.me",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          }
+        }
+      },
+      {
+        "key": "playtwogoger34.windowsmain.com.de:2443:bff5eb5d-0619-437c-a03d-940082b09515:/est",
+        "node": {
+          "type": "vless",
+          "tag": "node-140",
+          "server": "playtwogoger34.windowsmain.com.de",
+          "server_port": 2443,
+          "uuid": "bff5eb5d-0619-437c-a03d-940082b09515",
+          "transport": {
+            "type": "xhttp",
+            "path": "/est",
+            "mode": "auto"
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "playtwogoger34.windowsmain.com.de",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          }
+        }
       }
     ],
     "vless_tcp": [
@@ -317680,5 +317726,5 @@
       }
     ]
   },
-  "updated": "2026-12-18T05:47:06Z"
+  "updated": "2026-12-18T05:58:30Z"
 }
