@@ -243540,6 +243540,48 @@
             "path": "/"
           }
         }
+      },
+      {
+        "key": "zephyr-tw2.bpca2026.top:443:426c7116-e852-419a-96da-2a431e965134:/images",
+        "node": {
+          "type": "trojan",
+          "tag": "node-4",
+          "server": "zephyr-tw2.bpca2026.top",
+          "server_port": 443,
+          "password": "426c7116-e852-419a-96da-2a431e965134",
+          "tls": {
+            "enabled": true,
+            "server_name": "zephyr-tw2.bpca2026.top"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/images",
+            "headers": {
+              "Host": "zephyr-tw2.bpca2026.top"
+            }
+          }
+        }
+      },
+      {
+        "key": "zephyr-tw2.bpca2026.top:443:6327b57c-699b-408f-ae67-e5bcca6a29d2:/images",
+        "node": {
+          "type": "trojan",
+          "tag": "node-5",
+          "server": "zephyr-tw2.bpca2026.top",
+          "server_port": 443,
+          "password": "6327b57c-699b-408f-ae67-e5bcca6a29d2",
+          "tls": {
+            "enabled": true,
+            "server_name": "zephyr-tw2.bpca2026.top"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/images",
+            "headers": {
+              "Host": "zephyr-tw2.bpca2026.top"
+            }
+          }
+        }
       }
     ],
     "trojan_grpc": [
@@ -325363,5 +325405,5 @@
       }
     ]
   },
-  "updated": "2026-12-18T19:45:00Z"
+  "updated": "2026-12-18T19:46:05Z"
 }
