@@ -316330,6 +316330,33 @@
             }
           }
         }
+      },
+      {
+        "key": "172.239.123.254:443:9242ddb3-4b5c-451e-890a-7d7294a28f8f:/ccLS/fsldse_192.m3u8",
+        "node": {
+          "type": "vmess",
+          "tag": "node-55",
+          "server": "172.239.123.254",
+          "server_port": 443,
+          "uuid": "9242ddb3-4b5c-451e-890a-7d7294a28f8f",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/ccLS/fsldse_192.m3u8",
+            "headers": {
+              "Host": "www.bing.com"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "uk01a.anyco.vip",
+            "insecure": false,
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -321697,5 +321724,5 @@
       }
     ]
   },
-  "updated": "2026-12-18T11:16:24Z"
+  "updated": "2026-12-18T16:25:25Z"
 }
