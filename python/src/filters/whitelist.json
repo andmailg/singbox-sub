@@ -246690,6 +246690,27 @@
             }
           }
         }
+      },
+      {
+        "key": "1.165.9.27:443:ba2fc863-a792-4163-b2e6-d8b529fec1e7:/images",
+        "node": {
+          "type": "trojan",
+          "tag": "node-1",
+          "server": "1.165.9.27",
+          "server_port": 443,
+          "password": "ba2fc863-a792-4163-b2e6-d8b529fec1e7",
+          "tls": {
+            "enabled": true,
+            "server_name": "zephyr-tw2.bpca2026.top"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/images",
+            "headers": {
+              "Host": "zephyr-tw2.bpca2026.top"
+            }
+          }
+        }
       }
     ],
     "trojan_grpc": [
@@ -329161,5 +329182,5 @@
       }
     ]
   },
-  "updated": "2026-12-19T10:43:55Z"
+  "updated": "2026-12-19T10:44:58Z"
 }
