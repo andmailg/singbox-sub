@@ -25692,6 +25692,54 @@
             }
           }
         }
+      },
+      {
+        "key": "196.240.5.32:443:96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50:/",
+        "node": {
+          "type": "vless",
+          "tag": "node-62",
+          "server": "196.240.5.32",
+          "server_port": 443,
+          "uuid": "96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50",
+          "transport": {
+            "type": "xhttp",
+            "mode": "auto"
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "96c7d0b7.ferrin.uk",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          }
+        }
+      },
+      {
+        "key": "q6.w-9.de5.net:443:978a52ab-646a-4460-a5a4-8a57e0c2085b:/wlZvv5P7CTbrV2osXoG",
+        "node": {
+          "type": "vless",
+          "tag": "node-384",
+          "server": "q6.w-9.de5.net",
+          "server_port": 443,
+          "uuid": "978a52ab-646a-4460-a5a4-8a57e0c2085b",
+          "transport": {
+            "type": "xhttp",
+            "path": "/wlZvv5P7CTbrV2osXoG",
+            "mode": "auto",
+            "host": [
+              "q6.w-9.de5.net"
+            ]
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "q6.w-9.de5.net",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "qq"
+            }
+          }
+        }
       }
     ],
     "vless_tcp": [
@@ -327763,5 +327811,5 @@
       }
     ]
   },
-  "updated": "2026-12-19T05:02:33Z"
+  "updated": "2026-12-19T05:47:58Z"
 }
