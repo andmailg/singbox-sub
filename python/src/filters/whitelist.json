@@ -195970,6 +195970,65 @@
             "password": "uc2o7jf2x4v7ftp7"
           }
         }
+      },
+      {
+        "key": "179.254.154.146:1443:f80fadf1-4f90-40e2-891f-e9a10146d960",
+        "node": {
+          "type": "hysteria2",
+          "tag": "node-18",
+          "server": "179.254.154.146",
+          "server_port": 1443,
+          "password": "f80fadf1-4f90-40e2-891f-e9a10146d960",
+          "tls": {
+            "enabled": true,
+            "server_name": "5df48d103c9de1v6.587458.xyz"
+          }
+        }
+      },
+      {
+        "key": "50.7.192.100:443:8f8fff16-da19-4ad6-afe9-3d762806b15d",
+        "node": {
+          "type": "hysteria2",
+          "tag": "node-38",
+          "server": "50.7.192.100",
+          "server_port": 443,
+          "password": "8f8fff16-da19-4ad6-afe9-3d762806b15d",
+          "tls": {
+            "enabled": true,
+            "server_name": "cdn.cloudapp.info"
+          }
+        }
+      },
+      {
+        "key": "cdn.cloudapp.info:443:8f8fff16-da19-4ad6-afe9-3d762806b15d",
+        "node": {
+          "type": "hysteria2",
+          "tag": "node-44",
+          "server": "cdn.cloudapp.info",
+          "server_port": 443,
+          "password": "8f8fff16-da19-4ad6-afe9-3d762806b15d",
+          "tls": {
+            "enabled": true,
+            "server_name": "cdn.cloudapp.info"
+          }
+        }
+      },
+      {
+        "key": "roast.cloudapp.info:443:8f8fff16-da19-4ad6-afe9-3d762806b15d",
+        "node": {
+          "type": "hysteria2",
+          "tag": "node-52",
+          "server": "roast.cloudapp.info",
+          "server_port": 443,
+          "password": "8f8fff16-da19-4ad6-afe9-3d762806b15d",
+          "tls": {
+            "enabled": true,
+            "server_name": "roast.cloudapp.info",
+            "alpn": [
+              "h3"
+            ]
+          }
+        }
       }
     ],
     "vless_grpc": [
@@ -329102,5 +329161,5 @@
       }
     ]
   },
-  "updated": "2026-12-19T10:41:25Z"
+  "updated": "2026-12-19T10:43:55Z"
 }
