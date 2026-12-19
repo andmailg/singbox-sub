@@ -245428,6 +245428,69 @@
             }
           }
         }
+      },
+      {
+        "key": "104.29.124.217:443:273e3ba1-ef63-47c1-88db-c368bf1e8736:/",
+        "node": {
+          "type": "trojan",
+          "tag": "node-1",
+          "server": "104.29.124.217",
+          "server_port": 443,
+          "password": "273e3ba1-ef63-47c1-88db-c368bf1e8736",
+          "tls": {
+            "enabled": true,
+            "server_name": "musetest.pages.dev"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/",
+            "headers": {
+              "Host": "musetest.pages.dev"
+            }
+          }
+        }
+      },
+      {
+        "key": "104.29.124.49:443:273e3ba1-ef63-47c1-88db-c368bf1e8736:/",
+        "node": {
+          "type": "trojan",
+          "tag": "node-2",
+          "server": "104.29.124.49",
+          "server_port": 443,
+          "password": "273e3ba1-ef63-47c1-88db-c368bf1e8736",
+          "tls": {
+            "enabled": true,
+            "server_name": "musetest.pages.dev"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/",
+            "headers": {
+              "Host": "musetest.pages.dev"
+            }
+          }
+        }
+      },
+      {
+        "key": "104.29.126.48:443:273e3ba1-ef63-47c1-88db-c368bf1e8736:/",
+        "node": {
+          "type": "trojan",
+          "tag": "node-4",
+          "server": "104.29.126.48",
+          "server_port": 443,
+          "password": "273e3ba1-ef63-47c1-88db-c368bf1e8736",
+          "tls": {
+            "enabled": true,
+            "server_name": "musetest.pages.dev"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/",
+            "headers": {
+              "Host": "musetest.pages.dev"
+            }
+          }
+        }
       }
     ],
     "trojan_grpc": [
@@ -327700,5 +327763,5 @@
       }
     ]
   },
-  "updated": "2026-12-19T04:58:52Z"
+  "updated": "2026-12-19T05:02:33Z"
 }
