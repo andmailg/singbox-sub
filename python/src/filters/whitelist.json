@@ -226759,6 +226759,111 @@
             "service_name": "www_grpc"
           }
         }
+      },
+      {
+        "key": "150.251.140.79:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-26",
+          "server": "150.251.140.79",
+          "server_port": 443,
+          "uuid": "79793e8d-7444-443a-bba2-5ceae44e142c",
+          "tls": {
+            "enabled": true,
+            "server_name": "sberbank.cc",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "com.amazonaws.kinesis.v2013_12_02.KinesisService.PutRecord"
+          }
+        }
+      },
+      {
+        "key": "169.40.37.229:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-37",
+          "server": "169.40.37.229",
+          "server_port": 443,
+          "uuid": "58724194-8ef7-4930-9417-cca12f24dcd1",
+          "tls": {
+            "enabled": true,
+            "server_name": "684638g.de2.tamberly.top",
+            "reality": {
+              "enabled": true,
+              "public_key": "J5-Iyzvm1pSC2F7oT-TI415xzYZHjzQsksbL8ai7NRQ",
+              "short_id": "9b7eda21df963be4"
+            },
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "54418609603e"
+          }
+        }
+      },
+      {
+        "key": "684638g.de2.tamberly.top:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-99",
+          "server": "684638g.de2.tamberly.top",
+          "server_port": 443,
+          "uuid": "58724194-8ef7-4930-9417-cca12f24dcd1",
+          "tls": {
+            "enabled": true,
+            "server_name": "684638g.de2.tamberly.top",
+            "reality": {
+              "enabled": true,
+              "public_key": "J5-Iyzvm1pSC2F7oT-TI415xzYZHjzQsksbL8ai7NRQ",
+              "short_id": "9b7eda21df963be4",
+              "spider_x": "/"
+            },
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "54418609603e"
+          }
+        }
+      },
+      {
+        "key": "a108bdg.ee2.dunmore.icu:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-130",
+          "server": "a108bdg.ee2.dunmore.icu",
+          "server_port": 443,
+          "uuid": "58724194-8ef7-4930-9417-cca12f24dcd1",
+          "tls": {
+            "enabled": true,
+            "server_name": "a108bdg.ee2.dunmore.icu",
+            "reality": {
+              "enabled": true,
+              "public_key": "TUBQ4VuLQBuhY8ss67jXlduyqo8QC42mHyj6d690YXk",
+              "short_id": "3f6b5f2ec2cba90e",
+              "spider_x": "/"
+            },
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "28931f595cd0"
+          }
+        }
       }
     ],
     "trojan_ws": [
@@ -329219,5 +329324,5 @@
       }
     ]
   },
-  "updated": "2026-12-19T15:32:56Z"
+  "updated": "2026-12-19T15:39:03Z"
 }
