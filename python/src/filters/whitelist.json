@@ -232392,6 +232392,31 @@
             "service_name": "15b333089a87"
           }
         }
+      },
+      {
+        "key": "46.19.64.16:31444",
+        "node": {
+          "type": "vless",
+          "tag": "node-102",
+          "server": "46.19.64.16",
+          "server_port": 31444,
+          "uuid": "6eb762c0-c9b7-4d89-8e57-d575ec1ccee8",
+          "tls": {
+            "enabled": true,
+            "server_name": "balancer.fast1984.io",
+            "alpn": [
+              "h2"
+            ],
+            "utls": {
+              "enabled": true,
+              "fingerprint": "ios"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "reserve-grpc"
+          }
+        }
       }
     ],
     "trojan_ws": [
@@ -337130,5 +337155,5 @@
       }
     ]
   },
-  "updated": "2026-12-20T11:00:22Z"
+  "updated": "2026-12-20T11:05:59Z"
 }
