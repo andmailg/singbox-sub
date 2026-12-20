@@ -1,6 +1,62 @@
 {
-  "last_updated": "2026-12-20T05:34:32Z",
+  "last_updated": "2026-12-20T11:05:10Z",
   "nodes": [
+    {
+      "type": "trojan",
+      "tag": "node-6",
+      "server": "ipfaast1.kingmna.com",
+      "server_port": 443,
+      "password": "q40A_5jyfqg8X1i__GcNfA",
+      "_dedup_key": "ipfaast1.kingmna.com:443:q40A_5jyfqg8X1i__GcNfA:/",
+      "tls": {
+        "enabled": true,
+        "server_name": "office.net"
+      },
+      "transport": {
+        "type": "xhttp",
+        "path": "/",
+        "host": [
+          "jdtznin50fel.global.ssl.fastly.net"
+        ],
+        "mode": "auto"
+      },
+      "_sub_ids": [
+        "104",
+        "109",
+        "26",
+        "29",
+        "5"
+      ],
+      "_pending_since": 1797764709.622063
+    },
+    {
+      "type": "trojan",
+      "tag": "node-7",
+      "server": "ipfaast2.kingmna.com",
+      "server_port": 443,
+      "password": "q40A_5jyfqg8X1i__GcNfA",
+      "_dedup_key": "ipfaast2.kingmna.com:443:q40A_5jyfqg8X1i__GcNfA:/",
+      "tls": {
+        "enabled": true,
+        "server_name": "office.net"
+      },
+      "transport": {
+        "type": "xhttp",
+        "path": "/",
+        "host": [
+          "a8jan7qja7e9.global.ssl.fastly.net"
+        ],
+        "mode": "auto"
+      },
+      "_sub_ids": [
+        "104",
+        "109",
+        "26",
+        "29",
+        "5"
+      ],
+      "_pending_since": 1797764709.622063
+    },
     {
       "type": "trojan",
       "tag": "node-8",
@@ -258,34 +314,6 @@
         "29"
       ],
       "_pending_since": 1797027711.732706
-    },
-    {
-      "type": "trojan",
-      "tag": "node-1",
-      "server": "ipfast.kingmna.com",
-      "server_port": 443,
-      "password": "b4TkTkxFpVHgQa6QCfAkAg",
-      "_dedup_key": "ipfast.kingmna.com:443:b4TkTkxFpVHgQa6QCfAkAg:/",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.akamai.steamstatic.com"
-      },
-      "transport": {
-        "type": "xhttp",
-        "path": "/",
-        "host": [
-          "fd2angnmhqwl.global.ssl.fastly.net"
-        ],
-        "mode": "auto"
-      },
-      "_sub_ids": [
-        "100",
-        "104",
-        "201",
-        "26",
-        "29"
-      ],
-      "_pending_since": 1796893203.756122
     }
   ]
 }
