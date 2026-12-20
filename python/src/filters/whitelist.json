@@ -251717,6 +251717,27 @@
             }
           }
         }
+      },
+      {
+        "key": "zhilegelian2.bpca2026.top:443:426c7116-e852-419a-96da-2a431e965134:/images",
+        "node": {
+          "type": "trojan",
+          "tag": "node-13",
+          "server": "zhilegelian2.bpca2026.top",
+          "server_port": 443,
+          "password": "426c7116-e852-419a-96da-2a431e965134",
+          "tls": {
+            "enabled": true,
+            "server_name": "zhilegelian2.bpca2026.top"
+          },
+          "transport": {
+            "type": "ws",
+            "path": "/images",
+            "headers": {
+              "Host": "zhilegelian2.bpca2026.top"
+            }
+          }
+        }
       }
     ],
     "trojan_grpc": [
@@ -336183,5 +336204,5 @@
       }
     ]
   },
-  "updated": "2026-12-20T04:48:37Z"
+  "updated": "2026-12-20T04:53:49Z"
 }
