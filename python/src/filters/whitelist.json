@@ -26286,6 +26286,84 @@
             }
           }
         }
+      },
+      {
+        "key": "79.174.92.101:443:385be406-5896-48fc-ad87-9db8da9a0e71:/stream",
+        "node": {
+          "type": "vless",
+          "tag": "node-48",
+          "server": "79.174.92.101",
+          "server_port": 443,
+          "uuid": "385be406-5896-48fc-ad87-9db8da9a0e71",
+          "transport": {
+            "type": "xhttp",
+            "path": "/stream",
+            "mode": "stream-one",
+            "host": [
+              "wh.ducksapi.com"
+            ]
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "wh.ducksapi.com",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "qq"
+            }
+          }
+        }
+      },
+      {
+        "key": "f8.w-2.de5.net:443:64911c54-3cac-42ba-9b7d-9627941790d6:/ATC8wYyXaHBmMrV8NRriska",
+        "node": {
+          "type": "vless",
+          "tag": "node-211",
+          "server": "f8.w-2.de5.net",
+          "server_port": 443,
+          "uuid": "64911c54-3cac-42ba-9b7d-9627941790d6",
+          "transport": {
+            "type": "xhttp",
+            "path": "/ATC8wYyXaHBmMrV8NRriska",
+            "mode": "auto",
+            "host": [
+              "f8.w-2.de5.net"
+            ]
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "f8.w-2.de5.net",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          }
+        }
+      },
+      {
+        "key": "f6.w-2.de5.net:443:2150219e-b4fa-461e-8d78-ff1db3f05184:/ATC8wYyXaHBmMrV8NRriska",
+        "node": {
+          "type": "vless",
+          "tag": "node-227",
+          "server": "f6.w-2.de5.net",
+          "server_port": 443,
+          "uuid": "2150219e-b4fa-461e-8d78-ff1db3f05184",
+          "transport": {
+            "type": "xhttp",
+            "path": "/ATC8wYyXaHBmMrV8NRriska",
+            "mode": "auto",
+            "host": [
+              "f6.w-2.de5.net"
+            ]
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "f6.w-2.de5.net",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          }
+        }
       }
     ],
     "vless_tcp": [
@@ -336326,5 +336404,5 @@
       }
     ]
   },
-  "updated": "2026-12-20T05:28:58Z"
+  "updated": "2026-12-20T05:42:45Z"
 }
