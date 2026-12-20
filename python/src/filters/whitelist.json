@@ -26364,6 +26364,29 @@
             }
           }
         }
+      },
+      {
+        "key": "185.138.90.169:443:2a30e0a3-ec32-4524-b928-5a0d44da3b1e:/api/v2/upload/498aee2dc35eba90cf437ae8",
+        "node": {
+          "type": "vless",
+          "tag": "node-10",
+          "server": "185.138.90.169",
+          "server_port": 443,
+          "uuid": "2a30e0a3-ec32-4524-b928-5a0d44da3b1e",
+          "transport": {
+            "type": "xhttp",
+            "path": "/api/v2/upload/498aee2dc35eba90cf437ae8",
+            "mode": "stream-one"
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "pl1.efv.me",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          }
+        }
       }
     ],
     "vless_tcp": [
@@ -337155,5 +337178,5 @@
       }
     ]
   },
-  "updated": "2026-12-20T11:05:59Z"
+  "updated": "2026-12-20T11:12:44Z"
 }
