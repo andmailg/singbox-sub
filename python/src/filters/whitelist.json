@@ -26387,6 +26387,84 @@
             }
           }
         }
+      },
+      {
+        "key": "br-gru-2-k3vw7tpa.kettlebrook.xyz:443:3dc3fd24-9f2b-4262-a050-9123b2947606:/VLSpdG9k",
+        "node": {
+          "type": "vless",
+          "tag": "node-78",
+          "server": "br-gru-2-k3vw7tpa.kettlebrook.xyz",
+          "server_port": 443,
+          "uuid": "3dc3fd24-9f2b-4262-a050-9123b2947606",
+          "transport": {
+            "type": "xhttp",
+            "path": "/VLSpdG9k",
+            "mode": "stream-one",
+            "host": [
+              "br-gru-2.kettlebrook.xyz"
+            ]
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "br-gru-2.kettlebrook.xyz",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          }
+        }
+      },
+      {
+        "key": "l3.j-9.de5.net:443:978a52ab-646a-4460-a5a4-8a57e0c2085b:/wlZvv5P7CTbrV2osXoG",
+        "node": {
+          "type": "vless",
+          "tag": "node-277",
+          "server": "l3.j-9.de5.net",
+          "server_port": 443,
+          "uuid": "978a52ab-646a-4460-a5a4-8a57e0c2085b",
+          "transport": {
+            "type": "xhttp",
+            "path": "/wlZvv5P7CTbrV2osXoG",
+            "mode": "auto",
+            "host": [
+              "l3.j-9.de5.net"
+            ]
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "l3.j-9.de5.net",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          }
+        }
+      },
+      {
+        "key": "r3.w-9.de5.net:443:978a52ab-646a-4460-a5a4-8a57e0c2085b:/wlZvv5P7CTbrV2osXoG",
+        "node": {
+          "type": "vless",
+          "tag": "node-307",
+          "server": "r3.w-9.de5.net",
+          "server_port": 443,
+          "uuid": "978a52ab-646a-4460-a5a4-8a57e0c2085b",
+          "transport": {
+            "type": "xhttp",
+            "path": "/wlZvv5P7CTbrV2osXoG",
+            "mode": "auto",
+            "host": [
+              "r3.w-9.de5.net"
+            ]
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "r3.w-9.de5.net",
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          }
+        }
       }
     ],
     "vless_tcp": [
@@ -338542,5 +338620,5 @@
       }
     ]
   },
-  "updated": "2026-12-20T19:33:19Z"
+  "updated": "2026-12-20T19:39:46Z"
 }
