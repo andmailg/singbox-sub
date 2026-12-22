@@ -241511,6 +241511,86 @@
             "service_name": "grpc"
           }
         }
+      },
+      {
+        "key": "82.41.162.26:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-122",
+          "server": "82.41.162.26",
+          "server_port": 443,
+          "uuid": "32efb368-7464-4240-b7bf-6066f864b851",
+          "tls": {
+            "enabled": true,
+            "server_name": "3077a4g.de25.rushfield.top",
+            "reality": {
+              "enabled": true,
+              "public_key": "LBj7NMS-AM_v_ZkzKa33E6FWaeZXbRXjdeWloJVrjzo",
+              "short_id": "55af82cbb4b3964f"
+            },
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "ac7fa245d92a"
+          }
+        }
+      },
+      {
+        "key": "9623efg.pl1.hopnode.icu:443",
+        "node": {
+          "type": "vless",
+          "tag": "node-137",
+          "server": "9623efg.pl1.hopnode.icu",
+          "server_port": 443,
+          "uuid": "32efb368-7464-4240-b7bf-6066f864b851",
+          "tls": {
+            "enabled": true,
+            "server_name": "9623efg.pl1.hopnode.icu",
+            "reality": {
+              "enabled": true,
+              "public_key": "lcHdc5Gp4s5XM1k-GGXdoJ7mPijIagGP5C3vxHZm5xs",
+              "short_id": "c3b99497845d1658",
+              "spider_x": "/"
+            },
+            "utls": {
+              "enabled": true,
+              "fingerprint": "firefox"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "fdd79fce31b7"
+          }
+        }
+      },
+      {
+        "key": "dad711b3142c029c8dafed1a.excloud.fun:25003",
+        "node": {
+          "type": "vless",
+          "tag": "node-157",
+          "server": "dad711b3142c029c8dafed1a.excloud.fun",
+          "server_port": 25003,
+          "uuid": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
+          "tls": {
+            "enabled": true,
+            "server_name": "dad711b3142c029c8dafed1a.excloud.fun",
+            "alpn": [
+              "h2"
+            ],
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          },
+          "transport": {
+            "type": "grpc",
+            "service_name": "grpc"
+          }
+        }
       }
     ],
     "trojan_ws": [
@@ -349288,5 +349368,5 @@
       }
     ]
   },
-  "updated": "2026-12-22T12:52:48Z"
+  "updated": "2026-12-22T12:58:48Z"
 }
