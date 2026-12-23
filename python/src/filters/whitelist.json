@@ -345106,6 +345106,47 @@
             }
           }
         }
+      },
+      {
+        "key": "153.52.92.229:11652:a98a1e56-1e67-41a8-854d-1fab53760019:/SwagMeli",
+        "node": {
+          "type": "vmess",
+          "tag": "node-34",
+          "server": "153.52.92.229",
+          "server_port": 11652,
+          "uuid": "a98a1e56-1e67-41a8-854d-1fab53760019",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "SwagMeli",
+            "headers": {
+              "Host": "SwagMeli"
+            }
+          }
+        }
+      },
+      {
+        "key": "89.44.193.52:443:34417210-fdd7-4168-f99f-9b68e8874a7d:/7788/secret",
+        "node": {
+          "type": "vmess",
+          "tag": "node-130",
+          "server": "89.44.193.52",
+          "server_port": 443,
+          "uuid": "34417210-fdd7-4168-f99f-9b68e8874a7d",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/7788/secret",
+            "headers": {
+              "Host": "zhongya.glnyhlgc.com"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "zhongya.glnyhlgc.com",
+            "insecure": false
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -350613,5 +350654,5 @@
       }
     ]
   },
-  "updated": "2026-12-23T05:55:38Z"
+  "updated": "2026-12-23T06:20:11Z"
 }
