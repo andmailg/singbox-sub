@@ -345534,6 +345534,33 @@
             "insecure": false
           }
         }
+      },
+      {
+        "key": "mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev:443:2aef2302-fc3f-4e92-81c4-0edea047d6ff:/api/v1/stream/main/m/2aef2302-fc3f-4e92-81c4-0edea047d6ff",
+        "node": {
+          "type": "vmess",
+          "tag": "node-389",
+          "server": "mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev",
+          "server_port": 443,
+          "uuid": "2aef2302-fc3f-4e92-81c4-0edea047d6ff",
+          "security": "aes-128-gcm",
+          "transport": {
+            "type": "ws",
+            "path": "/api/v1/stream/main/m/2aef2302-fc3f-4e92-81c4-0edea047d6ff",
+            "headers": {
+              "Host": "mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev",
+            "insecure": false,
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -351041,5 +351068,5 @@
       }
     ]
   },
-  "updated": "2026-12-24T00:16:12Z"
+  "updated": "2026-12-24T00:33:04Z"
 }
