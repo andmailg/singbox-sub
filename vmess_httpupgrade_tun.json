@@ -115,8 +115,7 @@
       "tag": "proxy-out",
       "outbounds": [
         "auto",
-        "🇩🇪node-1",
-        "🇩🇪node-2"
+        "🇩🇪node-1"
       ],
       "default": "auto"
     },
@@ -124,8 +123,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪node-1",
-        "🇩🇪node-2"
+        "🇩🇪node-1"
       ],
       "url": "http://connectivitycheck.gstatic.com/generate_204",
       "interval": "10m",
@@ -142,28 +140,6 @@
         "type": "httpupgrade",
         "path": "/",
         "host": "google.whatsapp.snapp.torob.basalam.dns-look.space."
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇩🇪node-2",
-      "server": "telgram.m8proxy.shop",
-      "server_port": 443,
-      "uuid": "bcc607f0-dc9d-4164-a381-2405c0afd595",
-      "security": "auto",
-      "transport": {
-        "type": "httpupgrade",
-        "path": "/K0CIzJhpwRlvwvzE3RikElbZ",
-        "host": "telgram.m8proxy.shop"
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "telgram.m8proxy.shop",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
       }
     }
   ],
