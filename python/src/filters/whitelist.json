@@ -346077,6 +346077,29 @@
             }
           }
         }
+      },
+      {
+        "key": "tls5.139611.xyz:18001:fa81cc1e-334d-4c09-86bd-2107ebd1428d:/vm-ws",
+        "node": {
+          "type": "vmess",
+          "tag": "node-156",
+          "server": "tls5.139611.xyz",
+          "server_port": 18001,
+          "uuid": "fa81cc1e-334d-4c09-86bd-2107ebd1428d",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/vm-ws",
+            "headers": {
+              "Host": "tls.139611.xyz"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "tls.139611.xyz",
+            "insecure": false
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -351609,5 +351632,5 @@
       }
     ]
   },
-  "updated": "2026-12-25T05:49:21Z"
+  "updated": "2026-12-25T06:34:30Z"
 }
