@@ -350130,6 +350130,70 @@
             "path": "/QQqun-737805443"
           }
         }
+      },
+      {
+        "key": "8.211.163.140:80:f0d3987f-84f5-417d-95ad-2a2f3df2a00c:/spn.html",
+        "node": {
+          "type": "vmess",
+          "tag": "node-79",
+          "server": "8.211.163.140",
+          "server_port": 80,
+          "uuid": "f0d3987f-84f5-417d-95ad-2a2f3df2a00c",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/spn.html",
+            "headers": {
+              "Host": "realname.chinatelecomhk.com"
+            }
+          }
+        }
+      },
+      {
+        "key": "ghus21.westmgreen.com:443:e46e8f1a-4a09-4610-a4d6-d7c2d90b6d29:/wes",
+        "node": {
+          "type": "vmess",
+          "tag": "node-97",
+          "server": "ghus21.westmgreen.com",
+          "server_port": 443,
+          "uuid": "e46e8f1a-4a09-4610-a4d6-d7c2d90b6d29",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/wes",
+            "headers": {
+              "Host": "ghus21.westmgreen.com"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "ghus21.westmgreen.com",
+            "insecure": false
+          }
+        }
+      },
+      {
+        "key": "ghus23.westmgreen.com:443:d74230f2-d6d0-40d2-9dbc-347dea437f24:/wes",
+        "node": {
+          "type": "vmess",
+          "tag": "node-98",
+          "server": "ghus23.westmgreen.com",
+          "server_port": 443,
+          "uuid": "d74230f2-d6d0-40d2-9dbc-347dea437f24",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/wes",
+            "headers": {
+              "Host": "ghus23.westmgreen.com"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "ghus23.westmgreen.com",
+            "insecure": false
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -355662,5 +355726,5 @@
       }
     ]
   },
-  "updated": "2026-12-30T12:47:37Z"
+  "updated": "2026-12-30T12:59:52Z"
 }
