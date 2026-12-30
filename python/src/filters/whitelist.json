@@ -342379,6 +342379,42 @@
             "insecure": false
           }
         }
+      },
+      {
+        "key": "172.99.189.63:1270:5c040f1d-45db-43bd-8d46-e4950e433735:/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-308",
+          "server": "172.99.189.63",
+          "server_port": 1270,
+          "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+          "security": "auto",
+          "tls": {
+            "enabled": true,
+            "server_name": "xmfhlpy.com",
+            "insecure": false
+          }
+        }
+      },
+      {
+        "key": "185.155.103.206:11371:5c040f1d-45db-43bd-8d46-e4950e433735:/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-500",
+          "server": "185.155.103.206",
+          "server_port": 11371,
+          "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+          "security": "auto",
+          "tls": {
+            "enabled": true,
+            "server_name": "xmfhlpy.com",
+            "insecure": false,
+            "utls": {
+              "enabled": true,
+              "fingerprint": "chrome"
+            }
+          }
+        }
       }
     ],
     "vmess_ws": [
@@ -355594,5 +355630,5 @@
       }
     ]
   },
-  "updated": "2026-12-30T01:25:53Z"
+  "updated": "2026-12-30T12:46:16Z"
 }
