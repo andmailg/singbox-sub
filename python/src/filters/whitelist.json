@@ -210935,6 +210935,38 @@
             "server_name": "f3b21at.de23.hopnode.icu"
           }
         }
+      },
+      {
+        "key": "23.144.4.123:443:REPLACE_WITH_A_STRONG_PASSWORD",
+        "node": {
+          "type": "hysteria2",
+          "tag": "node-31",
+          "server": "23.144.4.123",
+          "server_port": 443,
+          "password": "REPLACE_WITH_A_STRONG_PASSWORD",
+          "tls": {
+            "enabled": true,
+            "server_name": "f.8800777.xyz"
+          }
+        }
+      },
+      {
+        "key": "82.117.87.133:20011:7bd7c4aa-52c4-482c-bdcc-e7380fa6b5fe",
+        "node": {
+          "type": "hysteria2",
+          "tag": "node-51",
+          "server": "82.117.87.133",
+          "server_port": 20011,
+          "password": "7bd7c4aa-52c4-482c-bdcc-e7380fa6b5fe",
+          "tls": {
+            "enabled": true,
+            "server_name": "metrics.prismix.cc"
+          },
+          "obfs": {
+            "type": "salamander",
+            "password": "-bgbhGhG9yC-MCAQ6pJCHuycKqC7y9V5gXw_mKv8qpE"
+          }
+        }
       }
     ],
     "vless_grpc": [
@@ -355630,5 +355662,5 @@
       }
     ]
   },
-  "updated": "2026-12-30T12:46:16Z"
+  "updated": "2026-12-30T12:47:37Z"
 }
