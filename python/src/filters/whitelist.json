@@ -350014,6 +350014,54 @@
             }
           }
         }
+      },
+      {
+        "key": "107.149.185.250:8080:65a370e8-0b7b-484d-8a46-a81288eed513:/vmess",
+        "node": {
+          "type": "vmess",
+          "tag": "node-2",
+          "server": "107.149.185.250",
+          "server_port": 8080,
+          "uuid": "65a370e8-0b7b-484d-8a46-a81288eed513",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/vmess"
+          }
+        }
+      },
+      {
+        "key": "129.146.77.248:39495:f836c736-87fc-4fde-aabc-00857ecdff3e:/cctv13.m3u8?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+        "node": {
+          "type": "vmess",
+          "tag": "node-8",
+          "server": "129.146.77.248",
+          "server_port": 39495,
+          "uuid": "f836c736-87fc-4fde-aabc-00857ecdff3e",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/cctv13.m3u8?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+            "headers": {
+              "Host": "129.146.77.248"
+            }
+          }
+        }
+      },
+      {
+        "key": "216.167.46.9:52080:ebdcf357-3bc7-4548-8051-026626665a2f:/QQqun-737805443",
+        "node": {
+          "type": "vmess",
+          "tag": "node-71",
+          "server": "216.167.46.9",
+          "server_port": 52080,
+          "uuid": "ebdcf357-3bc7-4548-8051-026626665a2f",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/QQqun-737805443"
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -355546,5 +355594,5 @@
       }
     ]
   },
-  "updated": "2026-12-30T01:22:24Z"
+  "updated": "2026-12-30T01:25:53Z"
 }
