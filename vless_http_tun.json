@@ -115,7 +115,9 @@
       "tag": "proxy-out",
       "outbounds": [
         "auto",
-        "🇩🇪node-1"
+        "🇩🇪node-1",
+        "🇩🇪node-2",
+        "🇩🇪node-3"
       ],
       "default": "auto"
     },
@@ -123,7 +125,9 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪node-1"
+        "🇩🇪node-1",
+        "🇩🇪node-2",
+        "🇩🇪node-3"
       ],
       "url": "http://connectivitycheck.gstatic.com/generate_204",
       "interval": "10m",
@@ -132,6 +136,34 @@
     {
       "type": "vless",
       "tag": "🇩🇪node-1",
+      "server": "49.13.185.107",
+      "server_port": 6070,
+      "uuid": "e14a2bb2-bb30-4054-bb62-1a85b834ab7b",
+      "transport": {
+        "type": "http",
+        "host": [
+          "tgju.org"
+        ],
+        "path": "/@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪node-2",
+      "server": "91.107.191.57",
+      "server_port": 443,
+      "uuid": "d0b92962-b469-47df-845d-2488b7eea9b7",
+      "transport": {
+        "type": "http",
+        "host": [
+          "fast.com"
+        ],
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪node-3",
       "server": "91.107.191.57",
       "server_port": 443,
       "uuid": "d0b92962-b469-47df-845d-2488b7eea9b7",
