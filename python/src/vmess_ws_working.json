@@ -1,6 +1,6 @@
 {
   "_asn_key": "4c31dbe57b072363",
-  "last_tested": "2027-01-02T06:51:24Z",
+  "last_tested": "2027-01-02T16:59:19Z",
   "nodes": [
     {
       "type": "vmess",
@@ -38,7 +38,7 @@
         "300",
         "9"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": null
     },
     {
@@ -66,12 +66,47 @@
         "26",
         "29"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": null
     },
     {
       "type": "vmess",
       "tag": "node-3",
+      "server": "104.17.136.198",
+      "server_port": 443,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "vmess.lbw666.dpdns.org"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "vmess.lbw666.dpdns.org",
+        "insecure": false
+      },
+      "_sub_ids": [
+        "1",
+        "102",
+        "104",
+        "110",
+        "14",
+        "20",
+        "21",
+        "26",
+        "27",
+        "29",
+        "300"
+      ],
+      "_last_ok_ts": 1798909099.943066,
+      "_country": null
+    },
+    {
+      "type": "vmess",
+      "tag": "node-4",
       "server": "104.17.147.222",
       "server_port": 80,
       "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
@@ -98,12 +133,12 @@
         "29",
         "300"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": null
     },
     {
       "type": "vmess",
-      "tag": "node-4",
+      "tag": "node-5",
       "server": "104.17.147.222",
       "server_port": 80,
       "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
@@ -128,37 +163,8 @@
         "300",
         "9"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": null
-    },
-    {
-      "type": "vmess",
-      "tag": "node-5",
-      "server": "104.21.0.1",
-      "server_port": 80,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
-        }
-      },
-      "_last_ok_ts": 1798872624.049344,
-      "_country": null,
-      "_sub_ids": [
-        "1",
-        "100",
-        "104",
-        "110",
-        "201",
-        "22",
-        "26",
-        "27",
-        "29",
-        "300"
-      ]
     },
     {
       "type": "vmess",
@@ -183,7 +189,7 @@
           "fingerprint": "chrome"
         }
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": null,
       "_sub_ids": [
         "1",
@@ -207,7 +213,7 @@
     {
       "type": "vmess",
       "tag": "node-7",
-      "server": "chatgpt.com",
+      "server": "188.114.96.3",
       "server_port": 8443,
       "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
       "security": "auto",
@@ -223,16 +229,15 @@
         "server_name": "v2ray1.dozapp.xyz",
         "insecure": false
       },
-      "_last_ok_ts": 1798872624.049344,
-      "_country": null,
       "_sub_ids": [
         "1",
         "100",
         "102",
         "104",
-        "109",
+        "105",
         "110",
         "13",
+        "14",
         "19",
         "20",
         "201",
@@ -241,15 +246,269 @@
         "27",
         "29",
         "300",
-        "311",
-        "319",
-        "320",
+        "4",
+        "9"
+      ],
+      "_last_ok_ts": 1798909099.943066,
+      "_country": null
+    },
+    {
+      "type": "vmess",
+      "tag": "node-8",
+      "server": "188.114.97.3",
+      "server_port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/lMnsZUN4/",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": false
+      },
+      "_sub_ids": [
+        "1",
+        "104",
+        "110",
+        "26",
+        "27",
+        "29",
+        "300",
+        "9"
+      ],
+      "_last_ok_ts": 1798909099.943066,
+      "_country": null
+    },
+    {
+      "type": "vmess",
+      "tag": "node-9",
+      "server": "188.114.97.6",
+      "server_port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/lMnsZUN4/",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "_sub_ids": [
+        "1",
+        "104",
+        "108",
+        "109",
+        "110",
+        "22",
+        "26",
+        "27",
+        "29",
+        "300",
+        "9"
+      ],
+      "_last_ok_ts": 1798909099.943066,
+      "_country": null
+    },
+    {
+      "type": "vmess",
+      "tag": "node-10",
+      "server": "188.114.99.137",
+      "server_port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/lMnsZUN4/",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": false
+      },
+      "_last_ok_ts": 1798909099.943066,
+      "_country": null,
+      "_sub_ids": [
+        "1",
+        "100",
+        "104",
+        "110",
+        "19",
+        "201",
+        "26",
+        "27",
+        "29",
+        "300",
         "9"
       ]
     },
     {
       "type": "vmess",
-      "tag": "🇨🇦node-8",
+      "tag": "node-11",
+      "server": "cf.090227.xyz",
+      "server_port": 443,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/ws?ed=2048",
+        "headers": {
+          "Host": "vmess.lbw666.dpdns.org"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "vmess.lbw666.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "_sub_ids": [
+        "1",
+        "100",
+        "102",
+        "104",
+        "110",
+        "13",
+        "20",
+        "201",
+        "21",
+        "26",
+        "27",
+        "29",
+        "300",
+        "9"
+      ],
+      "_last_ok_ts": 1798909099.943066,
+      "_country": null
+    },
+    {
+      "type": "vmess",
+      "tag": "node-12",
+      "server": "cf.0sm.com",
+      "server_port": 80,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "vmess.lbw666.dpdns.org"
+        }
+      },
+      "_sub_ids": [
+        "1",
+        "102",
+        "104",
+        "105",
+        "108",
+        "109",
+        "110",
+        "13",
+        "22",
+        "26",
+        "27",
+        "29",
+        "300",
+        "9"
+      ],
+      "_last_ok_ts": 1798909099.943066,
+      "_country": null
+    },
+    {
+      "type": "vmess",
+      "tag": "node-13",
+      "server": "cf.0sm.com",
+      "server_port": 443,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "vmess.lbw666.dpdns.org"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "vmess.lbw666.dpdns.org",
+        "insecure": false
+      },
+      "_sub_ids": [
+        "1",
+        "100",
+        "102",
+        "104",
+        "105",
+        "110",
+        "20",
+        "26",
+        "27",
+        "29",
+        "300"
+      ],
+      "_last_ok_ts": 1798909099.943066,
+      "_country": null
+    },
+    {
+      "type": "vmess",
+      "tag": "node-14",
+      "server": "cf.877771.xyz",
+      "server_port": 443,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/ws?ed=2048",
+        "headers": {
+          "Host": "vmess.lbw666.dpdns.org"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "vmess.lbw666.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "_sub_ids": [
+        "1",
+        "104",
+        "105",
+        "110",
+        "13",
+        "26",
+        "27",
+        "29",
+        "300",
+        "9"
+      ],
+      "_last_ok_ts": 1798909099.943066,
+      "_country": null
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇦node-15",
       "server": "172.93.167.45",
       "server_port": 22000,
       "uuid": "c1742547-b479-4af2-b037-af7756734ca3",
@@ -261,23 +520,28 @@
       "_dedup_key": "172.93.167.45:22000:c1742547-b479-4af2-b037-af7756734ca3:/vynox-ca-vmess-86cc9aaf",
       "_dedup_rank": 1,
       "_sub_ids": [
+        "1",
         "10",
         "26",
-        "29"
+        "29",
+        "300"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "CA"
     },
     {
       "type": "vmess",
-      "tag": "🇨🇦node-9",
+      "tag": "🇨🇦node-16",
       "server": "ca.vpn.guardxvpn.com",
       "server_port": 22000,
       "uuid": "c1742547-b479-4af2-b037-af7756734ca3",
       "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/vynox-ca-vmess-86cc9aaf"
+        "path": "/vynox-ca-vmess-86cc9aaf",
+        "headers": {
+          "Host": "ca.vpn.guardxvpn.com"
+        }
       },
       "_dedup_key": "ca.vpn.guardxvpn.com:22000:c1742547-b479-4af2-b037-af7756734ca3:/vynox-ca-vmess-86cc9aaf",
       "_dedup_rank": 1,
@@ -298,12 +562,12 @@
         "8",
         "9"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "CA"
     },
     {
       "type": "vmess",
-      "tag": "🇨🇱node-10",
+      "tag": "🇨🇱node-17",
       "server": "170.239.86.176",
       "server_port": 40708,
       "uuid": "53005ac8-eed1-4e32-8183-7152e099877a",
@@ -312,7 +576,7 @@
         "type": "ws",
         "path": "/arki?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM?ed=2048"
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "CL",
       "_sub_ids": [
         "1",
@@ -327,7 +591,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇨🇱node-11",
+      "tag": "🇨🇱node-18",
       "server": "170.239.86.176",
       "server_port": 40708,
       "uuid": "53005ac8-eed1-4e32-8183-7152e099877a",
@@ -336,7 +600,7 @@
         "type": "ws",
         "path": "/arki"
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "CL",
       "_sub_ids": [
         "10",
@@ -357,7 +621,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇨🇳node-12",
+      "tag": "🇨🇳node-19",
       "server": "120.48.133.162",
       "server_port": 10086,
       "uuid": "44e4b174-fc3d-44da-94c5-4ef12ddedd33",
@@ -366,7 +630,7 @@
         "type": "ws",
         "path": "/"
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "CN",
       "_sub_ids": [
         "104",
@@ -381,7 +645,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇨🇳node-13",
+      "tag": "🇨🇳node-20",
       "server": "120.48.133.162",
       "server_port": 10086,
       "uuid": "6ff08aee-7083-4ba1-a454-4555cde8dc18",
@@ -390,7 +654,7 @@
         "type": "ws",
         "path": "/"
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "CN",
       "_sub_ids": [
         "100",
@@ -413,34 +677,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇨🇳node-14",
-      "server": "120.48.133.162",
-      "server_port": 10086,
-      "uuid": "c2739007-0b45-4799-8c8f-63265965d926",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      },
-      "_last_ok_ts": 1798872624.049344,
-      "_country": "CN",
-      "_sub_ids": [
-        "1",
-        "104",
-        "110",
-        "22",
-        "26",
-        "27",
-        "29",
-        "300",
-        "311",
-        "320",
-        "8"
-      ]
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇷node-15",
+      "tag": "🇫🇷node-21",
       "server": "54.37.131.126",
       "server_port": 80,
       "uuid": "d6f852a4-7eee-4d79-bca6-824e52193ba1",
@@ -452,7 +689,7 @@
           "Host": "google.whatsapp.snapp.torob.basalam.hesanid8.ir."
         }
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "FR",
       "_sub_ids": [
         "1",
@@ -485,7 +722,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇫🇷node-16",
+      "tag": "🇫🇷node-22",
       "server": "57.128.164.21",
       "server_port": 80,
       "uuid": "256889bd-87f7-4cb5-8842-c4fe42a11829",
@@ -513,12 +750,12 @@
         "300",
         "311"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "FR"
     },
     {
       "type": "vmess",
-      "tag": "🇫🇷node-17",
+      "tag": "🇫🇷node-23",
       "server": "57.128.164.21",
       "server_port": 80,
       "uuid": "256889bd-87f7-4cb5-8842-c4fe42a11829",
@@ -545,12 +782,12 @@
         "26",
         "29"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "FR"
     },
     {
       "type": "vmess",
-      "tag": "🇭🇰node-18",
+      "tag": "🇭🇰node-24",
       "server": "103.225.22.54",
       "server_port": 56780,
       "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
@@ -562,7 +799,7 @@
           "Host": "www.bing.com"
         }
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "HK",
       "_sub_ids": [
         "1",
@@ -586,7 +823,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇭🇰node-19",
+      "tag": "🇭🇰node-25",
       "server": "156.245.232.239",
       "server_port": 35043,
       "uuid": "b15e481d-17e4-41a8-84c2-23d4f0514d9a",
@@ -595,21 +832,7 @@
         "type": "ws",
         "path": "/"
       },
-      "_last_ok_ts": 1798872624.049344,
-      "_country": "HK"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇭🇰node-20",
-      "server": "156.245.232.239",
-      "server_port": 35043,
-      "uuid": "b15e481d-17e4-41a8-84c2-23d4f0514d9a",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "HK",
       "_sub_ids": [
         "1",
@@ -645,7 +868,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇭🇰node-21",
+      "tag": "🇭🇰node-26",
       "server": "47.242.24.123",
       "server_port": 8443,
       "uuid": "d23d9d73-a57e-4545-8751-384fac1b5e7d",
@@ -665,15 +888,17 @@
       },
       "_dedup_rank": 1,
       "_sub_ids": [
+        "1",
         "26",
-        "29"
+        "29",
+        "300"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "HK"
     },
     {
       "type": "vmess",
-      "tag": "🇭🇰node-22",
+      "tag": "🇭🇰node-27",
       "server": "47.242.90.33",
       "server_port": 8566,
       "uuid": "213c7cab-7214-4dbd-bb39-3fc149c6787a",
@@ -693,16 +918,63 @@
       },
       "_dedup_rank": 1,
       "_sub_ids": [
+        "1",
         "10",
         "26",
-        "29"
+        "29",
+        "300"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "HK"
     },
     {
       "type": "vmess",
-      "tag": "🇭🇰node-23",
+      "tag": "🇭🇰node-28",
+      "server": "47.83.171.176",
+      "server_port": 20292,
+      "uuid": "57f5c2bd-bb79-4fd8-eea1-a84d1ddf3a21",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      },
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "HK"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇭🇰node-29",
+      "server": "47.83.171.176",
+      "server_port": 20292,
+      "uuid": "57f5c2bd-bb79-4fd8-eea1-a84d1ddf3a21",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      },
+      "_sub_ids": [
+        "100",
+        "104",
+        "109",
+        "110",
+        "14",
+        "19",
+        "20",
+        "201",
+        "26",
+        "27",
+        "29",
+        "311",
+        "313",
+        "317",
+        "9"
+      ],
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "HK"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇭🇰node-30",
       "server": "47.86.198.75",
       "server_port": 80,
       "uuid": "f0d3987f-84f5-417d-95ad-2a2f3df2a00c",
@@ -714,7 +986,7 @@
           "Host": "realname.chinatelecomhk.com"
         }
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "HK",
       "_sub_ids": [
         "1",
@@ -738,7 +1010,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇭🇰node-24",
+      "tag": "🇭🇰node-31",
       "server": "ven.spread-dev.com",
       "server_port": 8566,
       "uuid": "213c7cab-7214-4dbd-bb39-3fc149c6787a",
@@ -765,14 +1037,15 @@
         "26",
         "29",
         "300",
+        "8",
         "9"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "HK"
     },
     {
       "type": "vmess",
-      "tag": "🇮🇳node-25",
+      "tag": "🇮🇳node-32",
       "server": "152.67.8.205",
       "server_port": 80,
       "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
@@ -784,7 +1057,7 @@
           "Host": "152.67.8.205"
         }
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "IN",
       "_sub_ids": [
         "1",
@@ -823,7 +1096,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇯🇵node-26",
+      "tag": "🇯🇵node-33",
       "server": "129.225.213.140",
       "server_port": 2095,
       "uuid": "e6812c30-39d1-486c-9f43-93a18141c120",
@@ -835,39 +1108,22 @@
           "Host": "www.bing.com"
         }
       },
-      "_last_ok_ts": 1798872624.049344,
-      "_country": "JP"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵node-27",
-      "server": "129.225.213.140",
-      "server_port": 2095,
-      "uuid": "e6812c30-39d1-486c-9f43-93a18141c120",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/e6812c30-39d1-486c-9f43-93a18141c120-vm",
-        "headers": {
-          "Host": "www.bing.com"
-        }
-      },
-      "_dedup_key": "129.225.213.140:2095:e6812c30-39d1-486c-9f43-93a18141c120:/e6812c30-39d1-486c-9f43-93a18141c120-vm",
-      "_dedup_rank": 1,
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "JP",
       "_sub_ids": [
         "100",
         "102",
         "104",
+        "110",
+        "13",
         "201",
         "26",
         "29"
-      ],
-      "_last_ok_ts": 1798872624.049344,
-      "_country": "JP"
+      ]
     },
     {
       "type": "vmess",
-      "tag": "🇯🇵node-28",
+      "tag": "🇯🇵node-34",
       "server": "129.225.236.29",
       "server_port": 26965,
       "uuid": "8a2fb1ed-0a9f-4de4-b16e-41c6014db025",
@@ -879,40 +1135,23 @@
           "Host": "www.bing.com"
         }
       },
-      "_last_ok_ts": 1798872624.049344,
-      "_country": "JP"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇯🇵node-29",
-      "server": "129.225.236.29",
-      "server_port": 26965,
-      "uuid": "8a2fb1ed-0a9f-4de4-b16e-41c6014db025",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm",
-        "headers": {
-          "Host": "www.bing.com"
-        }
-      },
-      "_dedup_key": "129.225.236.29:26965:8a2fb1ed-0a9f-4de4-b16e-41c6014db025:/8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm",
-      "_dedup_rank": 1,
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "JP",
       "_sub_ids": [
         "100",
         "102",
         "104",
+        "110",
+        "13",
         "201",
         "26",
         "27",
         "29"
-      ],
-      "_last_ok_ts": 1798872624.049344,
-      "_country": "JP"
+      ]
     },
     {
       "type": "vmess",
-      "tag": "🇯🇵node-30",
+      "tag": "🇯🇵node-35",
       "server": "161.33.20.255",
       "server_port": 8880,
       "uuid": "e0856508-d693-450a-a099-455091dc4f25",
@@ -949,12 +1188,12 @@
         "8",
         "9"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "JP"
     },
     {
       "type": "vmess",
-      "tag": "🇯🇵node-31",
+      "tag": "🇯🇵node-36",
       "server": "168.138.43.75",
       "server_port": 80,
       "uuid": "11c3627f-31e8-4695-dfbd-34076e2f1f5d",
@@ -966,7 +1205,7 @@
           "Host": "None"
         }
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "JP",
       "_sub_ids": [
         "1",
@@ -1001,7 +1240,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇯🇵node-32",
+      "tag": "🇯🇵node-37",
       "server": "8.211.163.140",
       "server_port": 80,
       "uuid": "f0d3987f-84f5-417d-95ad-2a2f3df2a00c",
@@ -1018,6 +1257,7 @@
       "_sub_ids": [
         "1",
         "100",
+        "102",
         "104",
         "108",
         "109",
@@ -1033,12 +1273,12 @@
         "8",
         "9"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "JP"
     },
     {
       "type": "vmess",
-      "tag": "🇯🇵node-33",
+      "tag": "🇯🇵node-38",
       "server": "8.211.163.140",
       "server_port": 8080,
       "uuid": "f0d3987f-84f5-417d-95ad-2a2f3df2a00c",
@@ -1055,29 +1295,12 @@
       "_sub_ids": [
         "102"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "JP"
     },
     {
       "type": "vmess",
-      "tag": "🇰🇷node-34",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/cctv13.m3u8",
-        "headers": {
-          "Host": "kr02.a0a.xyz"
-        }
-      },
-      "_last_ok_ts": 1798872624.049344,
-      "_country": "KR"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇷node-35",
+      "tag": "🇰🇷node-39",
       "server": "132.145.80.230",
       "server_port": 80,
       "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7",
@@ -1089,7 +1312,7 @@
           "Host": "132.145.80.230"
         }
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "KR",
       "_sub_ids": [
         "1",
@@ -1125,43 +1348,194 @@
     },
     {
       "type": "vmess",
-      "tag": "🇰🇷node-36",
-      "server": "140.238.2.81",
-      "server_port": 39892,
-      "uuid": "2f05e358-0758-45ef-98c0-23e975ad2c46",
+      "tag": "🇰🇿node-40",
+      "server": "38.107.234.57",
+      "server_port": 80,
+      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
       "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/2f05e358-0758-45ef-98c0-23e975ad2c46-vm",
-        "headers": {
-          "Host": "www.bing.com"
-        }
+        "path": "/vmess/"
       },
-      "_dedup_key": "140.238.2.81:39892:2f05e358-0758-45ef-98c0-23e975ad2c46:/2f05e358-0758-45ef-98c0-23e975ad2c46-vm",
-      "_dedup_rank": 1,
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "KZ"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇿node-41",
+      "server": "38.107.234.57",
+      "server_port": 80,
+      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/vmess/"
+      },
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "KZ",
       "_sub_ids": [
         "1",
         "10",
+        "100",
         "104",
+        "105",
         "108",
         "109",
         "110",
         "13",
+        "14",
+        "18",
+        "19",
+        "20",
         "201",
+        "21",
+        "22",
         "26",
         "29",
         "300",
         "311",
+        "312",
+        "313",
+        "319",
         "321",
+        "322",
         "8",
         "9"
-      ],
-      "_last_ok_ts": 1798872624.049344,
-      "_country": "KR"
+      ]
     },
     {
       "type": "vmess",
-      "tag": "🇳🇱node-37",
+      "tag": "🇰🇿node-42",
+      "server": "3h-kazakhstan1.09vpn.com",
+      "server_port": 80,
+      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/vmess/",
+        "headers": {
+          "Host": "3h-kazakhstan1.09vpn.com"
+        }
+      },
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "KZ"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇿node-43",
+      "server": "3h-kazakhstan1.09vpn.com",
+      "server_port": 80,
+      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/vmess/",
+        "headers": {
+          "Host": "wrmelmwxlf.gktevlrqznwpqozy.fabpfs6fgizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc"
+        }
+      },
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "KZ",
+      "_sub_ids": [
+        "1",
+        "100",
+        "102",
+        "104",
+        "105",
+        "108",
+        "109",
+        "110",
+        "14",
+        "18",
+        "19",
+        "20",
+        "201",
+        "21",
+        "22",
+        "26",
+        "29",
+        "3",
+        "300",
+        "302",
+        "311",
+        "313",
+        "319",
+        "321",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇿node-44",
+      "server": "89.44.193.52",
+      "server_port": 443,
+      "uuid": "34417210-fdd7-4168-f99f-9b68e8874a7d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/7788/secret",
+        "headers": {
+          "Host": "zhongya.glnyhlgc.com"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "zhongya.glnyhlgc.com",
+        "insecure": false
+      },
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "KZ"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇿node-45",
+      "server": "89.44.193.52",
+      "server_port": 443,
+      "uuid": "34417210-fdd7-4168-f99f-9b68e8874a7d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/7788/secret",
+        "headers": {
+          "Host": "zhongya.glnyhlgc.com"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "zhongya.glnyhlgc.com",
+        "insecure": false
+      },
+      "_sub_ids": [
+        "1",
+        "10",
+        "100",
+        "104",
+        "108",
+        "109",
+        "110",
+        "20",
+        "201",
+        "21",
+        "26",
+        "27",
+        "29",
+        "300",
+        "305",
+        "311",
+        "319",
+        "321",
+        "4",
+        "6",
+        "8",
+        "9"
+      ],
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "KZ"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇳🇱node-46",
       "server": "45.131.4.255",
       "server_port": 8443,
       "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
@@ -1178,7 +1552,7 @@
         "server_name": "v2ray1.dozapp.xyz",
         "insecure": false
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "NL",
       "_sub_ids": [
         "1",
@@ -1192,7 +1566,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇳🇱node-38",
+      "tag": "🇳🇱node-47",
       "server": "45.131.4.255",
       "server_port": 8443,
       "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
@@ -1209,7 +1583,7 @@
         "server_name": "v2ray1.dozapp.xyz",
         "insecure": false
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "NL",
       "_sub_ids": [
         "1",
@@ -1228,7 +1602,67 @@
     },
     {
       "type": "vmess",
-      "tag": "🇸🇬node-39",
+      "tag": "🇳🇱node-48",
+      "server": "45.131.4.255",
+      "server_port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/lMnsZUN4/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": false
+      },
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "NL"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇳🇱node-49",
+      "server": "45.131.4.255",
+      "server_port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/lMnsZUN4/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": false
+      },
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "NL",
+      "_sub_ids": [
+        "1",
+        "100",
+        "104",
+        "110",
+        "20",
+        "201",
+        "21",
+        "26",
+        "27",
+        "29",
+        "300",
+        "311",
+        "321",
+        "9"
+      ]
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇬node-50",
       "server": "8.219.88.115",
       "server_port": 8443,
       "uuid": "aaaf53ab-27da-4957-b136-ccf2414db0a4",
@@ -1250,12 +1684,12 @@
       "_sub_ids": [
         "10"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "SG"
     },
     {
       "type": "vmess",
-      "tag": "🇸🇬node-40",
+      "tag": "🇸🇬node-51",
       "server": "sg2.spread-dev.com",
       "server_port": 8443,
       "uuid": "aaaf53ab-27da-4957-b136-ccf2414db0a4",
@@ -1278,19 +1712,62 @@
         "1",
         "100",
         "104",
+        "110",
+        "20",
         "201",
         "26",
         "29",
         "300",
         "4",
-        "6"
+        "6",
+        "9"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "SG"
     },
     {
       "type": "vmess",
-      "tag": "🇺🇸node-41",
+      "tag": "🇹🇭node-52",
+      "server": "8.213.195.38",
+      "server_port": 31674,
+      "uuid": "59cb4547-90df-4a42-80a9-f610d15b0323",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/111"
+      },
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "TH"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇭node-53",
+      "server": "8.213.195.38",
+      "server_port": 31674,
+      "uuid": "59cb4547-90df-4a42-80a9-f610d15b0323",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/111"
+      },
+      "_sub_ids": [
+        "10",
+        "104",
+        "108",
+        "109",
+        "110",
+        "26",
+        "29",
+        "311",
+        "8",
+        "9"
+      ],
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "TH"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇺🇸node-54",
       "server": "129.146.77.248",
       "server_port": 39495,
       "uuid": "f836c736-87fc-4fde-aabc-00857ecdff3e",
@@ -1299,7 +1776,7 @@
         "type": "ws",
         "path": "/cctv13.m3u8"
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "US",
       "_sub_ids": [
         "1",
@@ -1336,7 +1813,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇺🇸node-42",
+      "tag": "🇺🇸node-55",
       "server": "129.146.77.248",
       "server_port": 39495,
       "uuid": "f836c736-87fc-4fde-aabc-00857ecdff3e",
@@ -1348,7 +1825,7 @@
           "Host": "129.146.77.248"
         }
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "US",
       "_sub_ids": [
         "1",
@@ -1361,7 +1838,60 @@
     },
     {
       "type": "vmess",
-      "tag": "🇺🇸node-43",
+      "tag": "🇺🇸node-56",
+      "server": "186.241.112.32",
+      "server_port": 13012,
+      "uuid": "badf3dad-9700-43d5-bc9f-83be7d9371e0",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/test"
+      },
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "US"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇺🇸node-57",
+      "server": "186.241.112.32",
+      "server_port": 13012,
+      "uuid": "badf3dad-9700-43d5-bc9f-83be7d9371e0",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/test"
+      },
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "US",
+      "_sub_ids": [
+        "10",
+        "100",
+        "102",
+        "104",
+        "108",
+        "109",
+        "110",
+        "14",
+        "20",
+        "201",
+        "21",
+        "26",
+        "29",
+        "311",
+        "313",
+        "319",
+        "321",
+        "9"
+      ],
+      "tls": {
+        "enabled": true,
+        "server_name": "186.241.112.32",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇺🇸node-58",
       "server": "199.181.197.1",
       "server_port": 8443,
       "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
@@ -1378,7 +1908,7 @@
         "server_name": "v2ray1.dozapp.xyz",
         "insecure": false
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "US",
       "_sub_ids": [
         "1",
@@ -1402,40 +1932,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇺🇸node-44",
-      "server": "216.167.38.175",
-      "server_port": 8443,
-      "uuid": "dc59711e-f5c9-4c4f-a5e7-502a0c785561",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vm8ws",
-        "headers": {
-          "Host": "216-167-38-175.sslip.io"
-        }
-      },
-      "_dedup_key": "216.167.38.175:8443:dc59711e-f5c9-4c4f-a5e7-502a0c785561:/vm8ws",
-      "tls": {
-        "enabled": true,
-        "server_name": "216-167-38-175.sslip.io",
-        "insecure": false
-      },
-      "_dedup_rank": 1,
-      "_sub_ids": [
-        "1",
-        "104",
-        "110",
-        "26",
-        "29",
-        "300",
-        "9"
-      ],
-      "_last_ok_ts": 1798872624.049344,
-      "_country": "US"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇺🇸node-45",
+      "tag": "🇺🇸node-59",
       "server": "38.175.217.73",
       "server_port": 8443,
       "uuid": "eff07cca-65bc-4606-a5f2-7c80f39813f6",
@@ -1449,12 +1946,53 @@
       "_sub_ids": [
         "102"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "US"
     },
     {
       "type": "vmess",
-      "tag": "🇺🇸node-46",
+      "tag": "🇺🇸node-60",
+      "server": "38.84.201.53",
+      "server_port": 32080,
+      "uuid": "2d8f4b86-93e5-449d-834e-fd026ad38579",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/QQqun-737805443"
+      },
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "US"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇺🇸node-61",
+      "server": "38.84.201.53",
+      "server_port": 32080,
+      "uuid": "2d8f4b86-93e5-449d-834e-fd026ad38579",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/QQqun-737805443"
+      },
+      "_sub_ids": [
+        "10",
+        "104",
+        "108",
+        "109",
+        "110",
+        "13",
+        "22",
+        "26",
+        "29",
+        "8",
+        "9"
+      ],
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "US"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇺🇸node-62",
       "server": "64.177.41.66",
       "server_port": 10001,
       "uuid": "9d2e1b4f-b18b-4532-bf91-6001da02cc07",
@@ -1468,12 +2006,12 @@
       "_sub_ids": [
         "102"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "US"
     },
     {
       "type": "vmess",
-      "tag": "🇺🇸node-47",
+      "tag": "🇺🇸node-63",
       "server": "96.9.214.66",
       "server_port": 22000,
       "uuid": "03a95d4a-94bc-4b8f-ae7f-8bd1909d5e7f",
@@ -1482,13 +2020,30 @@
         "type": "ws",
         "path": "/vynox-uk-vmess-76d7de1b"
       },
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
+      "_country": "US",
+      "_sub_ids": [
+        "26"
+      ]
+    },
+    {
+      "type": "vmess",
+      "tag": "🇺🇸node-64",
+      "server": "uk.vpn.guardxvpn.com",
+      "server_port": 22000,
+      "uuid": "03a95d4a-94bc-4b8f-ae7f-8bd1909d5e7f",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/vynox-uk-vmess-76d7de1b"
+      },
+      "_last_ok_ts": 1798909099.943066,
       "_country": "US"
     },
     {
       "type": "vmess",
-      "tag": "🇺🇸node-48",
-      "server": "96.9.214.66",
+      "tag": "🇺🇸node-65",
+      "server": "uk.vpn.guardxvpn.com",
       "server_port": 22000,
       "uuid": "03a95d4a-94bc-4b8f-ae7f-8bd1909d5e7f",
       "security": "auto",
@@ -1497,9 +2052,24 @@
         "path": "/vynox-uk-vmess-76d7de1b"
       },
       "_sub_ids": [
-        "26"
+        "1",
+        "100",
+        "104",
+        "108",
+        "109",
+        "110",
+        "19",
+        "20",
+        "201",
+        "21",
+        "26",
+        "29",
+        "300",
+        "318",
+        "4",
+        "9"
       ],
-      "_last_ok_ts": 1798872624.049344,
+      "_last_ok_ts": 1798909099.943066,
       "_country": "US"
     }
   ]
