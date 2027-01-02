@@ -350889,6 +350889,113 @@
             "path": "/vm"
           }
         }
+      },
+      {
+        "key": "38.175.217.73:8443:eff07cca-65bc-4606-a5f2-7c80f39813f6:/vmess",
+        "node": {
+          "type": "vmess",
+          "tag": "node-56",
+          "server": "38.175.217.73",
+          "server_port": 8443,
+          "uuid": "eff07cca-65bc-4606-a5f2-7c80f39813f6",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/vmess"
+          }
+        }
+      },
+      {
+        "key": "8.219.88.115:8443:aaaf53ab-27da-4957-b136-ccf2414db0a4:/a596c1dbbd730/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-92",
+          "server": "8.219.88.115",
+          "server_port": 8443,
+          "uuid": "aaaf53ab-27da-4957-b136-ccf2414db0a4",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/a596c1dbbd730/",
+            "headers": {
+              "Host": "sg2.spread-dev.com"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "sg2.spread-dev.com",
+            "insecure": false
+          }
+        }
+      },
+      {
+        "key": "47.242.24.123:8443:d23d9d73-a57e-4545-8751-384fac1b5e7d:/d7f600c1ba76/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-55",
+          "server": "47.242.24.123",
+          "server_port": 8443,
+          "uuid": "d23d9d73-a57e-4545-8751-384fac1b5e7d",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/d7f600c1ba76/",
+            "headers": {
+              "Host": "hk2.spread-dev.com"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "hk2.spread-dev.com",
+            "insecure": false
+          }
+        }
+      },
+      {
+        "key": "sg2.spread-dev.com:8443:aaaf53ab-27da-4957-b136-ccf2414db0a4:/a596c1dbbd730/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-105",
+          "server": "sg2.spread-dev.com",
+          "server_port": 8443,
+          "uuid": "aaaf53ab-27da-4957-b136-ccf2414db0a4",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/a596c1dbbd730/",
+            "headers": {
+              "Host": "sg2.spread-dev.com"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "sg2.spread-dev.com",
+            "insecure": false
+          }
+        }
+      },
+      {
+        "key": "ven.spread-dev.com:8566:213c7cab-7214-4dbd-bb39-3fc149c6787a:/b27d73a/",
+        "node": {
+          "type": "vmess",
+          "tag": "node-117",
+          "server": "ven.spread-dev.com",
+          "server_port": 8566,
+          "uuid": "213c7cab-7214-4dbd-bb39-3fc149c6787a",
+          "security": "auto",
+          "transport": {
+            "type": "ws",
+            "path": "/b27d73a/",
+            "headers": {
+              "Host": "ven.spread-dev.com"
+            }
+          },
+          "tls": {
+            "enabled": true,
+            "server_name": "ven.spread-dev.com",
+            "insecure": false
+          }
+        }
       }
     ],
     "vmess_httpupgrade": [
@@ -356421,5 +356528,5 @@
       }
     ]
   },
-  "updated": "2027-01-02T05:56:14Z"
+  "updated": "2027-01-02T06:51:26Z"
 }
